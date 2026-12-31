@@ -26,7 +26,7 @@ price: null
 currency: ""
 location: ""
 contact_info: "{}"
-notes: "Abstract seen via WebFetch of Civilica page (title/abstract show كam - typographical quirks from OCR). No free PDF; Civilica sells full text. pdf_available=false."
+notes: "Abstract seen via WebFetch of the Civilica page (title/abstract show OCR-type typographical quirks). No free PDF; Civilica sells the full text. pdf_available=false."
 quote: "فرت بافی گرچه مانند حریربافی یزد شهرت ملی ندارد، اما در این منطقه کاملا شناخته شده است و جزء مشاغل خانگی به شمار می آید"
 summary_fa: "مقاله کنفرانسی ۱۴۰۳ به قلم بتول دادخواه (موسسه آموزش عالی وحدت تربت جام) و منیره مشمول درباره تکنیک‌های بافت فرت تربت جام و به‌کارگیری آن در طراحی پوشاک زنانه."
 related_entities: ["موسسه آموزش عالی وحدت تربت جام", "تربت جام"]

@@ -3894,7 +3894,7 @@
     "currency": "",
     "location": "",
     "contact_info": {},
-    "notes": "Quote is the opening sentence of the صنایع دستی section (~20 words). Aroundحموله‌بافی and چادرشب listed; فرت absent from entire article (grep count 0).",
+    "notes": "Quote is the opening sentence of the صنایع دستی section (~20 words). Towel-weaving (حوله‌بافی) and چادرشب are among the listed crafts; فرت absent from the entire article (grep count 0).",
     "quote": "صنایع دستی شهرستان تربت جام را، جق دوزی، قالی‌بافی، قالیچه‌بافی، کرباس‌بافی، حوله بافی پلاس‌بافی، جوالبافی، بافتن دستمال و چادرشب و ظروف سفالین تشکیل می‌دهد",
     "summary_fa": "مقاله ویکی‌پدیای فارسی درباره تربت جام؛ بخش صنایع دستی آن جقه‌دوزی، قالی‌بافی، قالیچه‌بافی، کرباس‌بافی، حوله‌بافی، پلاس‌بافی، جوال‌بافی، بافتن دستمال و چادرشب و ظروف سفالین را نام می‌برد اما واژه «فرت» در کل مقاله نیامده است.",
     "related_entities": [
@@ -4022,7 +4022,7 @@
     "currency": "",
     "location": "",
     "contact_info": {},
-    "notes": "Abstract seen via WebFetch of Civilica page (title/abstract show كam - typographical quirks from OCR). No free PDF; Civilica sells full text. pdf_available=false.",
+    "notes": "Abstract seen via WebFetch of the Civilica page (title/abstract show OCR-type typographical quirks). No free PDF; Civilica sells the full text. pdf_available=false.",
     "quote": "فرت بافی گرچه مانند حریربافی یزد شهرت ملی ندارد، اما در این منطقه کاملا شناخته شده است و جزء مشاغل خانگی به شمار می آید",
     "summary_fa": "مقاله کنفرانسی ۱۴۰۳ به قلم بتول دادخواه (موسسه آموزش عالی وحدت تربت جام) و منیره مشمول درباره تکنیک‌های بافت فرت تربت جام و به‌کارگیری آن در طراحی پوشاک زنانه.",
     "related_entities": [
@@ -4108,7 +4108,7 @@
     "contact_info": {},
     "notes": "Metadata-only verification per task rules; no media downloaded.",
     "quote": "Colorful Handwoven Textiles | Traditional HandLoom Weaving in Iran",
-    "summary_fa": "ویدیوی种子 درباره بافت سنتی با دار دستی در ایران از کانال FromEveryWhere؛ مشخصات عنوان و کانال از طریق oEmbed یوتیوب تأیید شد اما محتوای ویدیو مشاهده نشده و اثبات نمی‌کند که فرت‌بافی تربت جام را نشان می‌دهد.",
+    "summary_fa": "ویدیویی درباره بافت سنتی با دار دستی در ایران از کانال FromEveryWhere؛ مشخصات عنوان و کانال از طریق oEmbed یوتیوب تأیید شد اما محتوای ویدیو مشاهده نشده و اثبات نمی‌کند که فرت‌بافی تربت جام را نشان می‌دهد.",
     "related_entities": [
       "Faraat weaving",
       "Torbat Jam"
@@ -4234,7 +4234,7 @@
     "contact_info": {},
     "notes": "magiran.com returns 403 to curl; content seen only as search snippet. Date/paper unknown - left blank rather than guessed.",
     "quote": "در حوزه صنایع دستی و اقتصاد خلاق، توسعه «فرت بافی» به عنوان یک محرک اقتصادی کلیدی مورد توجه قرار گرفت که منجر به تصویب اعطای تسهیلات برای خرید 5000 دستگاه دار",
-    "summary_fa": "یادداشت مطبوعاتی موجود در optargan Mightگیران گزارش می‌دهد در حوزه صنایع دستی و اقتصاد خلاق، توسعه فرت‌بافی محرک اقتصادی کلیدی تلقی شده و اعطای تسهیلات برای خرید ۵٬۰۰۰ دستگاه دار تصویب شده است.",
+    "summary_fa": "یادداشت مطبوعاتی یافت‌شده در آرشیو مگیران گزارش می‌دهد که در حوزه صنایع دستی و اقتصاد خلاق، توسعه فرت‌بافی محرک اقتصادی کلیدی تلقی شده و اعطای تسهیلات برای خرید ۵٬۰۰۰ دستگاه دار تصویب شده است.",
     "related_entities": [
       "خراسان رضوی",
       "فرت بافی"

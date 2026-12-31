@@ -28,7 +28,7 @@ location: ""
 contact_info: "{}"
 notes: "Metadata-only verification per task rules; no media downloaded."
 quote: "Colorful Handwoven Textiles | Traditional HandLoom Weaving in Iran"
-summary_fa: "ویدیوی种子 درباره بافت سنتی با دار دستی در ایران از کانال FromEveryWhere؛ مشخصات عنوان و کانال از طریق oEmbed یوتیوب تأیید شد اما محتوای ویدیو مشاهده نشده و اثبات نمی‌کند که فرت‌بافی تربت جام را نشان می‌دهد."
+summary_fa: "ویدیویی درباره بافت سنتی با دار دستی در ایران از کانال FromEveryWhere؛ مشخصات عنوان و کانال از طریق oEmbed یوتیوب تأیید شد اما محتوای ویدیو مشاهده نشده و اثبات نمی‌کند که فرت‌بافی تربت جام را نشان می‌دهد."
 related_entities: ["Faraat weaving", "Torbat Jam"]
 ---
 
@@ -39,7 +39,7 @@ related_entities: ["Faraat weaving", "Torbat Jam"]
 
 ## خلاصه
 
-ویدیوی种子 درباره بافت سنتی با دار دستی در ایران از کانال FromEveryWhere؛ مشخصات عنوان و کانال از طریق oEmbed یوتیوب تأیید شد اما محتوای ویدیو مشاهده نشده و اثبات نمی‌کند که فرت‌بافی تربت جام را نشان می‌دهد.
+ویدیویی درباره بافت سنتی با دار دستی در ایران از کانال FromEveryWhere؛ مشخصات عنوان و کانال از طریق oEmbed یوتیوب تأیید شد اما محتوای ویدیو مشاهده نشده و اثبات نمی‌کند که فرت‌بافی تربت جام را نشان می‌دهد.
 
 ## Abstract snippet
 

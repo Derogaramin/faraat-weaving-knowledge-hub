@@ -26,7 +26,7 @@ price: null
 currency: ""
 location: ""
 contact_info: "{}"
-notes: "Quote is the opening sentence of the صنایع دستی section (~20 words). Aroundحموله‌بافی and چادرشب listed; فرت absent from entire article (grep count 0)."
+notes: "Quote is the opening sentence of the صنایع دستی section (~20 words). Towel-weaving (حوله‌بافی) and چادرشب are among the listed crafts; فرت absent from the entire article (grep count 0)."
 quote: "صنایع دستی شهرستان تربت جام را، جق دوزی، قالی‌بافی، قالیچه‌بافی، کرباس‌بافی، حوله بافی پلاس‌بافی، جوالبافی، بافتن دستمال و چادرشب و ظروف سفالین تشکیل می‌دهد"
 summary_fa: "مقاله ویکی‌پدیای فارسی درباره تربت جام؛ بخش صنایع دستی آن جقه‌دوزی، قالی‌بافی، قالیچه‌بافی، کرباس‌بافی، حوله‌بافی، پلاس‌بافی، جوال‌بافی، بافتن دستمال و چادرشب و ظروف سفالین را نام می‌برد اما واژه «فرت» در کل مقاله نیامده است."
 related_entities: ["تربت جام", "حوله‌بافی", "چادرشب"]

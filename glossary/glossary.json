@@ -1,0 +1,170 @@
+[
+  {
+    "term": "فرت",
+    "translit": "farat",
+    "definition_fa": "پارچه و هنر بافت محلی تربت جام که با نقوش ساده روستایی شناخته می‌شود.",
+    "definition_en": "The locally woven cloth (and, by extension, the craft) of Torbat Jam, known for its simple rural motifs.",
+    "source_url": "https://civilica.com/doc/1494941",
+    "notes": "Abstract of Farbad & Rezaeian 1392: weaving art in Torbat Jam is known by the name فرت بافی or بافت پارچه."
+  },
+  {
+    "term": "فرت‌بافی",
+    "translit": "farat-bafi",
+    "definition_fa": "بافت پارچه سنتی تربت جام؛ شغل خانگی با نقش مهم در اشتغال زنان منطقه.",
+    "definition_en": "Traditional cloth weaving of Torbat Jam; a home-based occupation with a significant role in women's employment.",
+    "source_url": "https://civilica.com/doc/1494941",
+    "notes": "Compared in the abstract to Yazd silk (حریربافی), Nishapur بردبافی and Gilan گلیمچه‌بافی - it lacks their national fame."
+  },
+  {
+    "term": "بافت پارچه",
+    "translit": "bāft-e pārche",
+    "definition_fa": "نام دیگر فرت‌بافی در گویش منطقه تربت جام.",
+    "definition_en": "Alternate local name for Faraat weaving used in Torbat Jam.",
+    "source_url": "https://civilica.com/doc/1494941",
+    "notes": "Given as synonym in the article abstract."
+  },
+  {
+    "term": "دستگاه فرت‌بافی",
+    "translit": "dastgāh-e farat-bāfi",
+    "definition_fa": "دار/دستگاه چوبی بافت فرت که قطعات و ابزارهای آن نام‌های قدیمی بومی دارد.",
+    "definition_en": "The (historically simple, wooden) loom used for Faraat weaving; its parts carry old local names.",
+    "source_url": "https://www.chtn.ir/news/1405081200899/",
+    "notes": "CHTN Nasrabad training-course snippet: 'شناخت دستگاه فرت بافی و نام قدیمی قطعات و ابزارهای آن'. Farbad & Rezaeian describe the primitive loom made from materials in the weavers' surroundings."
+  },
+  {
+    "term": "چله‌کشی",
+    "translit": "chele-keshi",
+    "definition_fa": "آماده‌سازی دستگاه و کشیدن تار (چله) پیش از بافت پارچه.",
+    "definition_en": "Preparing the loom and stretching the warp (chele) before weaving.",
+    "source_url": "https://www.chtn.ir/news/1405081200899/",
+    "notes": "Listed in the same training-course curriculum: 'آماده‌سازی دستگاه و چله کشی و نحوه بافت پارچه'."
+  },
+  {
+    "term": "تار",
+    "translit": "tār",
+    "definition_fa": "نخ‌های طولی که با پود در هم تنیده می‌شوند؛ استعاره هویت در عنوان گزارش ایرنا.",
+    "definition_en": "The longitudinal warp threads interlaced with the weft; used metaphorically ('warp and weft of identity') in IRNA's headline.",
+    "source_url": "https://www.irna.ir/news/86178414/",
+    "notes": "Appears in the IRNA feature title «روایت تار و پود هویت»."
+  },
+  {
+    "term": "پود",
+    "translit": "pud",
+    "definition_fa": "نخ عرضی که از میان تارها گذشته و پارچه را شکل می‌دهد.",
+    "definition_en": "The transverse weft thread passed between the warp threads to form the cloth.",
+    "source_url": "https://www.irna.ir/news/86178414/",
+    "notes": "Pair term with تار in the same IRNA headline."
+  },
+  {
+    "term": "حوله",
+    "translit": "howle",
+    "definition_fa": "محصول اصلی فرت‌بافی: حوله دست و صورت، حوله استحمام و انواع حوله.",
+    "definition_en": "Towel - the flagship Faraat product: hand/face towels, bath towels and variants.",
+    "source_url": "https://www.chtn.ir/news/1405032402077/",
+    "notes": "Taybad article lists حوله دست و صورت و حوله استحمام among products; fa.wikipedia lists حوله‌بافی among Torbat Jam handicrafts."
+  },
+  {
+    "term": "شال",
+    "translit": "shāl",
+    "definition_fa": "شال‌های مردانه و زنانه از محصولات فرت‌بافی تایباد و تربت جام.",
+    "definition_en": "Men's and women's shawls woven as Faraat products.",
+    "source_url": "https://www.chtn.ir/news/1405032402077/",
+    "notes": "Listed among products in the Taybad 650-workshops report."
+  },
+  {
+    "term": "چادرشب",
+    "translit": "chādor-shab",
+    "definition_fa": "پارچه روختی شب که با فرت بافته می‌شود؛ از صنایع‌دستی سنتی تربت جام.",
+    "definition_en": "Night bed-cover cloth woven on the Faraat loom; a traditional Torbat Jam craft product.",
+    "source_url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A8%D8%AA_%D8%AC%D8%A7%D9%85",
+    "notes": "Listed in fa.wikipedia's صنایع دستی section and in the CHTN Taybad product list."
+  },
+  {
+    "term": "تن‌پوش",
+    "translit": "tan-push",
+    "definition_fa": "پوشاک (لباس) بافته‌شده از پارچه فرت.",
+    "definition_en": "Body clothing/garment made from Faraat cloth.",
+    "source_url": "https://www.chtn.ir/news/1405032402077/",
+    "notes": "Product list of the Taybad workshops article."
+  },
+  {
+    "term": "ملحفه",
+    "translit": "molhafe",
+    "definition_fa": "روبشر و روتختی؛ از محصولات بافته‌شده در کارگاه‌های فرت‌بافی.",
+    "definition_en": "Sheet/bed-linen product of Faraat workshops.",
+    "source_url": "https://www.chtn.ir/news/1405032402077/",
+    "notes": "Product list of the Taybad workshops article."
+  },
+  {
+    "term": "رومیزی",
+    "translit": "ru-mizi",
+    "definition_fa": "روپوش میز، از محصولات فرت‌بافی.",
+    "definition_en": "Tablecloth, one of the woven Faraat products.",
+    "source_url": "https://www.chtn.ir/news/1405032402077/",
+    "notes": "Product list of the Taybad workshops article."
+  },
+  {
+    "term": "کرباس‌بافی",
+    "translit": "karbās-bāfi",
+    "definition_fa": "بافت کرباس (پارچه کنواس درشت)؛ از صنایع دستی شهرستان تربت جام.",
+    "definition_en": "Canvas/coarse-cloth weaving, listed among Torbat Jam county handicrafts.",
+    "source_url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A8%D8%AA_%D8%AC%D8%A7%D9%85",
+    "notes": "fa.wikipedia صنایع دستی list."
+  },
+  {
+    "term": "پلاس‌بافی",
+    "translit": "palās-bāfi",
+    "definition_fa": "بافت پلاس (بافت مسطح درشت)؛ از صنایع دستی تربت جام.",
+    "definition_en": "Palas coarse flat-weave, listed among Torbat Jam handicrafts.",
+    "source_url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A8%D8%AA_%D8%AC%D8%A7%D9%85",
+    "notes": "fa.wikipedia صنایع دستی list."
+  },
+  {
+    "term": "جوال‌بافی",
+    "translit": "juvāl-bāfi",
+    "definition_fa": "بافت جوال (کیسه درشت)؛ از صنایع دستی سنتی تربت جام.",
+    "definition_en": "Sack weaving, listed among Torbat Jam handicrafts.",
+    "source_url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A8%D8%AA_%D8%AC%D8%A7%D9%85",
+    "notes": "fa.wikipedia صنایع دستی list (جوالبافی)."
+  },
+  {
+    "term": "جقه‌دوزی",
+    "translit": "joqhe-duzi",
+    "definition_fa": "دوزی تزئینی جقه؛ نخستین صنعت دستی فهرست‌شده برای تربت جام.",
+    "definition_en": "Decorative joqhe embroidery, the first craft listed for Torbat Jam.",
+    "source_url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A8%D8%AA_%D8%AC%D8%A7%D9%85",
+    "notes": "fa.wikipedia صنایع دستی list (جق دوزی)."
+  },
+  {
+    "term": "قدیفه‌بافی",
+    "translit": "qadifeh-bāfi",
+    "definition_fa": "بافت قدیفه، دست‌یافته سنتی تربت جام که نقوش آن از نمادهای زیست‌بوم هنرمندان بافته می‌شود.",
+    "definition_en": "Qadifeh (quilted/piled) weaving of Torbat Jam whose motifs are woven from ecosystem symbols.",
+    "source_url": "https://www.noormags.ir/view/fa/articlepage/2333055/",
+    "notes": "NoorMags record of the 3rd national conference on local/traditional culture and art paper (1404)."
+  },
+  {
+    "term": "عنصر پرنده",
+    "translit": "ʿonsor-e parande",
+    "definition_fa": "نگاره پرنده، عنصر پرکاربرد مشترک نقوش دست‌بافته‌ها و موسیقی مقامی تربت‌جام.",
+    "definition_en": "The bird element, found frequently in both Torbat Jam handwoven motifs and local maqam music.",
+    "source_url": "https://hgj.imamreza.ac.ir/article_214706.html",
+    "notes": "From the Hosseini Kumleh & Darvishi 1403 abstract (frequent use of the bird element as shared feature)."
+  },
+  {
+    "term": "اشترخجو",
+    "translit": "ashtarkhju",
+    "definition_fa": "از فرم‌ها/جایگاه‌های نام‌برده مشترک میان موسیقی مقامی و دست‌بافته‌های تربت‌جام.",
+    "definition_en": "One of the named positions/forms cited as common to local maqam music and handwoven forms in Torbat Jam.",
+    "source_url": "https://hgj.imamreza.ac.ir/article_214706.html",
+    "notes": "Cited with 'Maqam Jal' in the English abstract of the hgj article. Music-related term included for cross-arts context."
+  },
+  {
+    "term": "تُن‌بافی (تن بافی)",
+    "translit": "ton-bafi",
+    "definition_fa": "واژه‌ای هم‌معنا با فرت‌بافی که در متن رسمی پایگاه اطلاعاتی بازارگاه گردشگری و صنایع‌دستی وزارت میراث‌فرهنگی، گردشگری و صنایع‌دستی ایران (ویزیت‌ایران) در کنار «فَرَت بافی» برای این رشته به‌کار رفته است؛ در همان صفحه توضیح داده شده که فرت‌بافی نوعی بافت پارچه‌های محلی زیبا و رنگارنگ برای حوله، شال، روسری، بقچه، چادرشب، پیژامه و زیرپیراهنی است.",
+    "definition_en": "A synonym for Faraat-bafi used by VisitIran, the official handicrafts portal of Iran's Ministry of Cultural Heritage, Tourism and Handicrafts, which describes the craft as weaving colorful local cloth for towels, shawls, scarves, bundle-cloths (boqche), night-chadors, pajamas and undershirts.",
+    "source_url": "https://visitiran.ir/index.php/fa/handicraft/%D9%81%D9%8E%D8%B1%D9%8E%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C-(%D8%AA%D9%8F%D9%86-%D8%A8%D8%A7%D9%81%DB%8C)",
+    "notes": "Attestation verified in the fetched page (13 occurrences); added during QA by the coordinator on 2026-12-31."
+  }
+]

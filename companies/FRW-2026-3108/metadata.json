@@ -1,0 +1,44 @@
+{
+  "id": "FRW-2026-3108",
+  "title": "Nikkhah carpet-weaving academy, Torbat Jam",
+  "title_fa": "آموزشگاه فرش نیکخواه تربت جام",
+  "type": "company_profile",
+  "category": "company-brand",
+  "language": "fa",
+  "source_url": "https://danamand.com/academy.php?scode=94666751",
+  "source_name": "دانامند (Danamand business directory)",
+  "source_platform": "danamand.com",
+  "author": "",
+  "publisher": "دانامند",
+  "entity_name": "آموزشگاه فرش نیکخواه تربت جام",
+  "entity_type": "company",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© respective owner — public profile data recorded for research",
+  "redistributable": false,
+  "tags": [
+    "training-center",
+    "carpet-weaving",
+    "torbat-jam",
+    "related-khorasan-textile",
+    "snippet-only"
+  ],
+  "description": "A carpet-weaving academy in Torbat Jam listed in the Danamand directory with practical classes and experienced masters; included as a related Khorasan textile actor (carpet, not farat).",
+  "stored_path": "companies/FRW-2026-3108/profile.md",
+  "collected_by": "Derogaramin",
+  "access": "snippet-only",
+  "price": null,
+  "currency": "",
+  "location": "تربت جام، صالح‌آباد، خیابان ۲۲ بهمن",
+  "contact_info": {
+    "phone_public": [
+      "09361351818"
+    ],
+    "address": "تربت جام - صالح آباد - خیابان 22 بهمن - 22"
+  },
+  "notes": "SNIPPET-ONLY: danamand.com unreachable from sandbox. Carpet weaving is a distinct craft from farat weaving — tagged related-khorasan-textile.",
+  "quote": "«کلاس‌های عملی، اساتید مجرب»",
+  "summary_fa": "آموزشگاه فرش نیکخواه در تربت جام و در دایرکتوری دانامند ثبت شده و کلاس‌های عملی فرش‌بافی با اساتید مجرب برگزار می‌کند؛ به‌عنوان بازیگر مرتبط با نساجی سنتی خراسان (نه فرت) ثبت شده است.",
+  "related_entities": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "FRW-2026-3309",
+  "title": "rugsnet.ir — Khorasan handwovens network site (unreachable)",
+  "title_fa": "سایت rugsnet.ir — شبکه دست‌بافته‌های خراسان (غیرقابل دسترس)",
+  "type": "website_snapshot",
+  "category": "website-blog",
+  "language": "fa",
+  "source_url": "https://rugsnet.ir",
+  "source_name": "rugsnet.ir (search + Aparat snippets)",
+  "source_platform": "web",
+  "author": "",
+  "publisher": "",
+  "entity_name": "شبکه توسعه کمی و کیفی دست‌بافته‌های داری و دستگاهی",
+  "entity_type": "institution",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© respective owner — public profile data recorded for research",
+  "redistributable": false,
+  "tags": [
+    "website",
+    "rugsnet-network",
+    "farat-weaving",
+    "related-khorasan-textile",
+    "blocked"
+  ],
+  "description": "Website of the Khorasan Razavi handwovens development network (rugsnet.ir), active in supporting farat and other traditional weaves; direct fetches failed from the research environment, so the site is documented via its Aparat channel and search snippets.",
+  "stored_path": "websites/FRW-2026-3309-item/notes.md",
+  "collected_by": "Derogaramin",
+  "access": "snippet-only",
+  "price": null,
+  "currency": "",
+  "location": "خراسان رضوی",
+  "contact_info": {},
+  "notes": "BLOCKED for direct fetch (connection failure). Aparat channel data saved in raw JSON as substitute evidence.",
+  "quote": "«شبکه توسعه کمی و کیفی دست بافته های داری و دستگاهی»",
+  "summary_fa": "سایت شبکه توسعه دست‌بافته‌های داری و دستگاهی خراسان رضوی که در حمایت از فرت و دیگر دست‌بافته‌ها فعالیت دارد؛ دریافت مستقیم آن از محیط پژوهش ممکن نشد و از طریق کانال آپارات و نتایج جستجو مستند شد.",
+  "related_entities": [
+    "شبکه rugsnet.ir (FRW-2026-3106)"
+  ]
+}

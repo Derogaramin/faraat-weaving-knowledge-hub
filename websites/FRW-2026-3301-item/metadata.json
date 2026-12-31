@@ -1,0 +1,42 @@
+{
+  "id": "FRW-2026-3301",
+  "title": "faraat.ir — cooperative website (unreachable)",
+  "title_fa": "سایت faraat.ir — وب‌سایت شرکت تعاونی (غیرقابل دسترس)",
+  "type": "website_snapshot",
+  "category": "website-blog",
+  "language": "fa",
+  "source_url": "https://www.faraat.ir",
+  "source_name": "faraat.ir",
+  "source_platform": "web",
+  "author": "",
+  "publisher": "",
+  "entity_name": "شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام",
+  "entity_type": "cooperative",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© respective owner — public profile data recorded for research",
+  "redistributable": false,
+  "tags": [
+    "website",
+    "farat-weaving",
+    "cooperative",
+    "seed-url",
+    "blocked"
+  ],
+  "description": "The official website of the Naghshineh Baft Torbat Jam cooperative (domain faraat.ir, matching its Instagram handle and Telegram channel); the site could not be fetched from the research environment — curl connections timed out and the HTML converter failed.",
+  "stored_path": "websites/FRW-2026-3301-item/notes.md",
+  "collected_by": "Derogaramin",
+  "access": "blocked",
+  "price": null,
+  "currency": "",
+  "location": "Torbat Jam",
+  "contact_info": {},
+  "notes": "BLOCKED: multiple curl attempts (https and http) returned connection failure (HTTP 000); WebFetch returned \"Html Convert Error\". Balad listing names faraat.ir as the shop website. No snapshot could be saved.",
+  "quote": "",
+  "summary_fa": "وب‌سایت رسمی شرکت تعاونی نقشینه بافت تربت جام روی دامنه faraat.ir است؛ این سایت از محیط پژوهش قابل دریافت نبود (اتصال تایم‌اوت شد) و تنها وجود آن از طریق بیو اینستاگرام و ثبت بلد تأیید می‌شود.",
+  "related_entities": [
+    "شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام (FRW-2026-3101)",
+    "Instagram @faraat.ir (FRW-2026-3201)"
+  ]
+}

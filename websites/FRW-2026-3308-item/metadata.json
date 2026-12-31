@@ -1,0 +1,41 @@
+{
+  "id": "FRW-2026-3308",
+  "title": "torbatjam.ir — Torbat Jam municipality website",
+  "title_fa": "سایت شهرداری تربت جام",
+  "type": "website_snapshot",
+  "category": "website-blog",
+  "language": "fa",
+  "source_url": "https://torbatjam.ir",
+  "source_name": "شهرداری تربت جام",
+  "source_platform": "web",
+  "author": "",
+  "publisher": "شهرداری تربت جام",
+  "entity_name": "شهرداری تربت جام",
+  "entity_type": "institution",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© respective owner — public profile data recorded for research",
+  "redistributable": false,
+  "tags": [
+    "website",
+    "municipality",
+    "torbat-jam",
+    "official",
+    "fetched"
+  ],
+  "description": "The official website of the Torbat Jam municipality, publishing city news, tenders, budgets and financial-transparency documents; retrieved as the city's primary official web presence for the archive.",
+  "stored_path": "websites/FRW-2026-3308-item/notes.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "",
+  "location": "Torbat Jam",
+  "contact_info": {},
+  "notes": "Snapshot of homepage saved (151 KB). No farat-specific page found on the retrieved homepage; heritage matters sit with the county heritage office (see FRW-2026-3011).",
+  "quote": "",
+  "summary_fa": "وب‌سایت رسمی شهرداری تربت جام که اخبار شهری، مناقصه‌ها، بودجه و اسناد شفافیت مالی را منتشر می‌کند.",
+  "related_entities": [
+    "کانال روابط عمومی تربت جام (FRW-2026-3206)"
+  ]
+}

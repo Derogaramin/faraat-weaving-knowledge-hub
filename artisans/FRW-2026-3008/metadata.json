@@ -1,0 +1,40 @@
+{
+  "id": "FRW-2026-3008",
+  "title": "Omid Darougar, contact of Naghshineh Baft cooperative",
+  "title_fa": "امید دروگر، رابط شرکت تعاونی نقشینه بافت",
+  "type": "artisan_profile",
+  "category": "artisan-community",
+  "language": "fa",
+  "source_url": "https://www.jooyeshgar.com/en/company/det-28910",
+  "source_name": "Jooyeshgar B2B directory",
+  "source_platform": "jooyeshgar.com",
+  "author": "",
+  "publisher": "جویشگر (Jooyeshgar)",
+  "entity_name": "امید دروگر",
+  "entity_type": "artisan",
+  "date_created": "2020-12-14",
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© respective owner — public profile data recorded for research",
+  "redistributable": false,
+  "tags": [
+    "farat-weaving",
+    "cooperative",
+    "torbat-jam",
+    "contact-person"
+  ],
+  "description": "Omid Darougar is listed as the verified contact person of the Torbat Jam Textile Handicrafts Production Cooperative Co. (Naghshineh Baft) on its Jooyeshgar B2B profile; the family name also appears in the cooperative's shop address on Taavonkadeh.",
+  "stored_path": "artisans/FRW-2026-3008/profile.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "",
+  "location": "Torbat Jam",
+  "contact_info": {},
+  "notes": "Taavonkadeh address mentions \"شرکت ... نقشینه بافت تربت جام دروگر\" suggesting a family-linked shop name. Public business phone of the cooperative (not personal) recorded under the company item FRW-2026-3101.",
+  "quote": "",
+  "summary_fa": "امید دروگر به‌عنوان فرد رابط شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام در پروفایل جویشگر ثبت شده و نام خانوادگی او در نشانی فروشگاه تعاونی در تعاونکده نیز آمده است.",
+  "related_entities": [
+    "شرکت تعاونی نقشینه بافت تربت جام (FRW-2026-3101)"
+  ]
+}

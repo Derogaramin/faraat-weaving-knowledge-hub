@@ -1,0 +1,41 @@
+{
+  "id": "FRW-2026-3001",
+  "title": "Fariba Naseri, farat weaver in Torbat Jam",
+  "title_fa": "فریبا ناصری، بافنده فرت تربت جام",
+  "type": "artisan_profile",
+  "category": "artisan-community",
+  "language": "fa",
+  "source_url": "https://www.pana.ir/%D8%A8%D8%AE%D8%B4-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-36/1546322-%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C-%D9%86%DA%AF%DB%8C%D9%86-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D8%AF%D8%B3%D8%AA%DB%8C-%D8%AA%D8%B1%D8%A8%D8%AA-%D8%AC%D8%A7%D9%85-%D8%A7%D8%B3%D8%AA",
+  "source_name": "Pana (خبرگزاری پانا)",
+  "source_platform": "pana.ir",
+  "author": "امیرحسین استاد (خبرنگار پانا در تربت جام)",
+  "publisher": "خبرگزاری پانا",
+  "entity_name": "فریبا ناصری",
+  "entity_type": "artisan",
+  "date_created": "2025-02-23",
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© respective owner — public profile data recorded for research",
+  "redistributable": false,
+  "tags": [
+    "farat-weaving",
+    "artisan",
+    "torbat-jam",
+    "woman-artisan",
+    "weaver"
+  ],
+  "description": "Fariba Naseri is a farat weaver in Torbat Jam who has practiced the craft for 15 years and sells her handwoven fabrics from a handicraft booth in the Robat Jam historical complex, including online orders from across Iran.",
+  "stored_path": "artisans/FRW-2026-3001/profile.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "",
+  "location": "Torbat Jam (خراسان رضوی)",
+  "contact_info": {},
+  "notes": "Article dated ۰۴ اسفند ۱۴۰۳. She reports switching from in-person-only sales to online customers across the country and asks officials to expand the market for local arts.",
+  "quote": "«۱۵ سال است که به هنر فرت بافی مشغول هستم و این کار را با ظرافت دست انجام می‌دهم»",
+  "summary_fa": "فریبا ناصری بافنده فرت در تربت جام است که پانزده سال در این شغل فعالیت کرده و محصولات دست‌بافت خود را از غرفه صنایع دستی رباط جام و نیز به‌صورت اینترنتی به سراسر کشور می‌فروشد.",
+  "related_entities": [
+    "رباط جام (بازارچه صنایع دستی)"
+  ]
+}

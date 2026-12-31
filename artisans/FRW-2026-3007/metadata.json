@@ -1,0 +1,42 @@
+{
+  "id": "FRW-2026-3007",
+  "title": "Sarkar Khanom Somayeh Nari, Abgineh Jam collection",
+  "title_fa": "سرکار خانم سمیه نری، مجموعه آبگینه جام",
+  "type": "artisan_profile",
+  "category": "artisan-community",
+  "language": "fa",
+  "source_url": "https://www.aparat.com/v/i009516",
+  "source_name": "Aparat / rugsnet.ir network",
+  "source_platform": "aparat.com",
+  "author": "",
+  "publisher": "شبکه توسعه کمی و کیفی دست‌بافته‌های داری و دستگاهی (@rugsnet.ir)",
+  "entity_name": "سمیه نری",
+  "entity_type": "artisan",
+  "date_created": "2019-07-22",
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© respective owner — public profile data recorded for research",
+  "redistributable": false,
+  "tags": [
+    "farat-weaving",
+    "artisan",
+    "torbat-jam",
+    "producer",
+    "aparat"
+  ],
+  "description": "Somayeh Nari is the public contact person of the Abgineh Jam collection in Torbat Jam, a member of the Khorasan Razavi handwoven-textiles development network producing carpets, farat, gelim and ribbon work.",
+  "stored_path": "artisans/FRW-2026-3007/profile.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "",
+  "location": "Torbat Jam",
+  "contact_info": {},
+  "notes": "Named in the video description of the rugsnet network introduction video (2019). No further biographical details in source.",
+  "quote": "«تماس با سرکار خانم سمیه نری»",
+  "summary_fa": "سمیه نری فرد رابط «مجموعه آبگینه جام» در شهر تربت جام است؛ مجموعه‌ای عضو شبکه توسعه دست‌بافته‌های خراسان رضوی که تولیدکننده قالی، فرت، گلیم و نواردوزی است.",
+  "related_entities": [
+    "مجموعه آبگینه جام (FRW-2026-3103)",
+    "شبکه rugsnet.ir (FRW-2026-3106)"
+  ]
+}

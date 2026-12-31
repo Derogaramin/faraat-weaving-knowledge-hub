@@ -271,7 +271,7 @@ class Intake:
 
     def emit_website(self, it):
         slug = slugify(it.get("entity_name") or it.get("title"))
-        folder = f"websites/{slug}"
+        folder = f"websites/{it['id']}-{slug}"
         raw = (it.get("raw_file") or "").strip()
         snap_rel = None
         if raw:
@@ -321,9 +321,9 @@ class Intake:
         return rel
 
     def emit_image(self, it):
-        # images are handled in bulk via credits; here we only catalog
-        rel = f"images/{(it.get('raw_file') or '').split('/')[-1]}"
-        meta = catalog_meta(it, rel, self.date_added)
+        fname = (it.get("raw_file") or "").split("/")[-1]
+        rel = f"images/{fname}" if fname else "images/_credits.md"
+        self.index_row("images", it, rel)
         return rel
 
     # ---------- routing ----------
@@ -353,6 +353,8 @@ class Intake:
             self.maybe_ad(it, "social-media")
         elif t == "website_snapshot" or cat == "website-blog":
             stored = self.emit_website(it)
+        elif t == "image":
+            stored = self.emit_image(it)
         elif t in ("document", "reference", "video", "audio") or cat == "heritage-research":
             stored = self.emit_doclike(it)
         else:
@@ -363,12 +365,11 @@ class Intake:
         return stored
 
     def maybe_ad(self, it, channel):
-        """Derive an advertisement record from promotional artifacts."""
+        """Derive an advertisement record only when an actual promotional text
+        (listing copy / bio claim) was captured — no editorializing."""
         quote = (it.get("quote") or "").strip()
         promo_tags = [tg for tg in (it.get("tags") or []) if tg in ("promo", "ad", "promotional")]
-        title = it.get("title_fa") or it.get("_title")
-        is_promo_social = channel == "social-media" and bool(it.get("summary_fa"))
-        if not (quote or promo_tags or is_promo_social):
+        if not (quote or promo_tags):
             return
         iid = f"FRW-2026-9{len(self.ads) + 1:03d}"
         self.ads.append({

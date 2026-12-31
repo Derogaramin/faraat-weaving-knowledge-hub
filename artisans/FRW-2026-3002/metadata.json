@@ -1,0 +1,41 @@
+{
+  "id": "FRW-2026-3002",
+  "title": "Ostad Halimeh Karimi, noted farat-weaving instructor",
+  "title_fa": "استاد حلیمه کریمی، مدرس فرت‌بافی",
+  "type": "artisan_profile",
+  "category": "artisan-community",
+  "language": "fa",
+  "source_url": "https://www.aparat.com/v/k247muw",
+  "source_name": "Aparat / پیشه (سامانه جامع خدمات کسب و کار پیشه)",
+  "source_platform": "aparat.com",
+  "author": "",
+  "publisher": "سامانه پیشه (کانال آپارات @Pishe)",
+  "entity_name": "حلیمه کریمی",
+  "entity_type": "artisan",
+  "date_created": "2020-04-20",
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© respective owner — public profile data recorded for research",
+  "redistributable": false,
+  "tags": [
+    "farat-weaving",
+    "artisan",
+    "instructor",
+    "aparat",
+    "video-training"
+  ],
+  "description": "Halimeh Karimi is described in the Pishe business platform video series as one of the well-known instructors of farat weaving in Iran; she teaches the craft step by step in a five-part video series on Aparat.",
+  "stored_path": "artisans/FRW-2026-3002/profile.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "",
+  "location": "Iran (not specified in sources)",
+  "contact_info": {},
+  "notes": "Series: قسمت دوم k247muw، سوم c34352b، چهارم UfZil، پنجم c33y84a — آپلود فروردین-اردیبهشت ۱۳۹۹، هزاران بازدید (۷۴۱۱ برای قسمت سوم). نام کامل و شهر محل سکونت در منابع ذکر نشده.",
+  "quote": "«استاد حلیمه کریمی یکی از مدرسان به نام آموزش فرت بافی در کشور هستند»",
+  "summary_fa": "حلیمه کریمی در مجموعه ویدئویی آموزشی سامانه «پیشه» از مدرسان شناخته‌شده فرت‌بافی در کشور معرفی شده و مراحل مختلف این هنر را در یک دوره پنج‌قسمتی روی آپارات آموزش می‌دهد.",
+  "related_entities": [
+    "سامانه خدمات کسب‌وکار پیشه (@Pishe)"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "FRW-2026-3110",
+  "title": "Ivar (Kuh Sabz) farat-weaving workshop",
+  "title_fa": "کارگاه فرت‌بافی روستای ایور (کوهسرخ)",
+  "type": "company_profile",
+  "category": "company-brand",
+  "language": "fa",
+  "source_url": "https://www.aparat.com/v/uor589q",
+  "source_name": "Aparat / خراسان آنلاین",
+  "source_platform": "aparat.com",
+  "author": "",
+  "publisher": "خراسان آنلاین (@Khorasanonlinenews)",
+  "entity_name": "کارگاه فرت‌بافی روستای ایور",
+  "entity_type": "workshop",
+  "date_created": "2025-06-15",
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© respective owner — public profile data recorded for research",
+  "redistributable": false,
+  "tags": [
+    "farat-weaving",
+    "workshop",
+    "ivar",
+    "kuhsabaz",
+    "related-khorasan-textile",
+    "aparat"
+  ],
+  "description": "Khorasan Online News published a June 2025 video report on what it calls the largest farat-weaving workshop in the country, located in Ivar village of the Kuh Sabz (کوهسرخ) area; the same workshop appears in a 2023 Aparat video by channel @fret1402.",
+  "stored_path": "companies/FRW-2026-3110/profile.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "",
+  "location": "روستای ایور، کوهسرخ",
+  "contact_info": {},
+  "notes": "Kuh Sabz is a district of Torbat Jam county; the location attribution comes from the video title only, so the item is tagged related-khorasan-textile rather than asserted as Torbat Jam. No owner/director named in the sources.",
+  "quote": "«بزرگترین کارگاه فرت بافی کشور در روستای ایور کوهسرخ»",
+  "summary_fa": "خبرگزاری خراسان آنلاین در گزارش ویدئویی تیر ۱۴۰۴ از بزرگ‌ترین کارگاه فرت‌بافی کشور در روستای ایورِ کوهسرخ خبر داده؛ ویدئویی دیگر از همین کارگاه در ۱۴۰۲ در کانال آپارات fret1402 منتشر شده است.",
+  "related_entities": [
+    "کانال @fret1402 (FRW-2026-3210)"
+  ]
+}

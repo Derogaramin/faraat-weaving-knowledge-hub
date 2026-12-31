@@ -1,0 +1,42 @@
+{
+  "id": "FRW-2026-3306",
+  "title": "Wikipedia (FA) — Torbat Jam",
+  "title_fa": "ویکی‌پدیای فارسی — تربت جام",
+  "type": "website_snapshot",
+  "category": "website-blog",
+  "language": "fa",
+  "source_url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A8%D8%AA_%D8%AC%D8%A7%D9%85",
+  "source_name": "Wikipedia",
+  "source_platform": "wikipedia",
+  "author": "",
+  "publisher": "Wikimedia Foundation",
+  "entity_name": "تربت جام",
+  "entity_type": "institution",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© respective owner — public profile data recorded for research",
+  "redistributable": false,
+  "tags": [
+    "website",
+    "wikipedia",
+    "torbat-jam",
+    "context",
+    "seed-url",
+    "fetched"
+  ],
+  "description": "The Persian Wikipedia article on Torbat Jam city and county, used as geographic context for the farat ecosystem; the retrieved revision did not contain a farat-weaving passage.",
+  "stored_path": "websites/FRW-2026-3306-item/notes.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "",
+  "location": "Torbat Jam",
+  "contact_info": {},
+  "notes": "Snapshot saved (337 KB). CC BY-SA content per Wikipedia licensing; recorded here as reference only.",
+  "quote": "",
+  "summary_fa": "مدخل تربت جام در ویکی‌پدیای فارسی که به‌عنوان منبع جغرافیایی برای بستر اکوسیستم فرت ثبت شد؛ در نسخه دریافت‌شده توضیح مستقیمی درباره فرت‌بافی دیده نشد.",
+  "related_entities": [
+    "تربت جام"
+  ]
+}

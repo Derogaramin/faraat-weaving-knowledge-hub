@@ -1,0 +1,40 @@
+{
+  "id": "FRW-2026-3012",
+  "title": "Mohammad Sadeq Farbod, researcher of farat weaving",
+  "title_fa": "محمد صادق فربد، پژوهشگر فرت‌بافی",
+  "type": "artisan_profile",
+  "category": "artisan-community",
+  "language": "fa",
+  "source_url": "https://visitiran.ir/index.php/fa/handicraft/%D9%81%D9%8E%D8%B1%D9%8E%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C-%28%D8%AA%D9%8F%D9%86-%D8%A8%D8%A7%D9%81%DB%8C%29",
+  "source_name": "VisitIran (وزارت میراث فرهنگی)",
+  "source_platform": "visitiran.ir",
+  "author": "",
+  "publisher": "وزارت میراث فرهنگی، گردشگری و صنایع دستی (VisitIran)",
+  "entity_name": "محمد صادق فربد",
+  "entity_type": "artisan",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© respective owner — public profile data recorded for research",
+  "redistributable": false,
+  "tags": [
+    "researcher",
+    "farat-weaving",
+    "torbat-jam",
+    "related-khorasan-textile"
+  ],
+  "description": "Mohammad Sadeq Farbod is co-author of the anthropological study \"Analysis of the folk art of farat weaving: case study Torbat Jam\" (Khorasan Cultural-Social Studies Quarterly, 7(4), 1392/2013), the source cited by the Ministry's VisitIran encyclopedia entry on farat weaving.",
+  "stored_path": "artisans/FRW-2026-3012/profile.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "",
+  "location": "Torbat Jam / Khorasan Razavi (study area)",
+  "contact_info": {},
+  "notes": "Researcher, not a weaver. Cited on VisitIran as: محمد صادق فربد، عالیه رضاییان، (1392). تحلیل مردم شناختی هنر فرت بافی مطالعه موردی: تربت جام، فصلنامه مطالعات فرهنگی اجتماعی خراسان, 7(4), 81.",
+  "quote": "",
+  "summary_fa": "محمد صادق فربد پژوهشگر و هم‌نویسنده مقاله «تحلیل مردم‌شناختی هنر فرت‌بافی؛ مطالعه موردی: تربت جام» (فصلنامه مطالعات فرهنگی اجتماعی خراسان، ۱۳۹۲) است که منبع اصلی مدخل فرت‌بافی در دانشنامه ویزیت‌ایران به شمار می‌رود.",
+  "related_entities": [
+    "عالیه رضاییان (FRW-2026-3013)"
+  ]
+}

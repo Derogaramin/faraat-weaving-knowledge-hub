@@ -1,0 +1,43 @@
+{
+  "id": "FRW-2026-3311",
+  "title": "bazideraz1404.ir — Bazd village news site (geo-blocked)",
+  "title_fa": "سایت bazideraz1404.ir — خبرگزاری روستای بزد (محدود جغرافیایی)",
+  "type": "website_snapshot",
+  "category": "website-blog",
+  "language": "fa",
+  "source_url": "https://bazideraz1404.ir/index.php/news/242806/%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C-%D9%87%D9%86%D8%B1%DB%8C-%D8%B2%D9%86%D8%AF%D9%87-%D8%A8%D8%A7-%DB%B4%DB%B0%DB%B0-%D8%B3%D8%A7%D9%84-%D9%82%D8%AF%D9%85%D8%AA-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%DB%8C-%D8%A8%D8%B2%D8%AF-%D8%AA%D8%B1%D8%A8%D8%AA-%D8%AC%D8%A7%D9%85",
+  "source_name": "bazideraz1404.ir (search snippet + 403 page)",
+  "source_platform": "web",
+  "author": "",
+  "publisher": "",
+  "entity_name": "خبرگزاری/سایت خبری روستای بزد",
+  "entity_type": "institution",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© respective owner — public profile data recorded for research",
+  "redistributable": false,
+  "tags": [
+    "website",
+    "local-news",
+    "bazd-village",
+    "farat-weaving",
+    "blocked",
+    "geo-block"
+  ],
+  "description": "A local news site dedicated to Bazd village (bazideraz1404.ir) whose article \"فرت بافی؛ هنری زنده با ۴۰۰ سال قدمت در روستای بزد تربت جام\" republishes the heritage chief's 400-year research claim; the site returned HTTP 403 with an explicit geo/IP-block message.",
+  "stored_path": "websites/FRW-2026-3311-item/notes.md",
+  "collected_by": "Derogaramin",
+  "access": "blocked",
+  "price": null,
+  "currency": "",
+  "location": "روستای بزد، تربت جام",
+  "contact_info": {},
+  "notes": "BLOCKED: HTTP 403 \"Access Denied ... blocked from your IP or your location\". The same story was captured via ISNA syndication on khabarfarsi.com (raw/khabarfarsi-faribafi-400sal.html).",
+  "quote": "«هنری زنده با ۴۰۰ سال قدمت در روستای بزد تربت جام»",
+  "summary_fa": "سایت خبری محلی روستای بزد که مطلب «فرت بافی؛ هنری زنده با ۴۰۰ سال قدمت در روستای بزد تربت جام» را بازنشر کرده است؛ سایت پیام خطای ۴۰۳ با متن صریح محدودیت IP/منطقه جغرافیایی برگرداند.",
+  "related_entities": [
+    "روستای بزد",
+    "فرامرز صابرمقدم (FRW-2026-3011)"
+  ]
+}

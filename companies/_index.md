@@ -1,0 +1,17 @@
+# Index — companies
+
+> 8 items. Maintained by [Amin Derogar](https://github.com/Derogaramin).
+
+| ID | Title | Source | Entity | File |
+|---|---|---|---|---|
+| FRW-2026-3104 | سیمرغ بافت نیشابور، مرکز آموزش فرت‌بافی پیشرفته | Aparat / برترین مشاغل ad | سیمرغ بافت نیشابور | [profile.md](companies/FRW-2026-3104/profile.md) |
+| FRW-2026-3105 | اقامتگاه بوم‌گردی پلکان موفقیت جام | Aparat @Pelekan1395 | اقامتگاه بوم‌گردی و گردشگری پلکان موفقیت جام | [profile.md](companies/FRW-2026-3105/profile.md) |
+| FRW-2026-3106 | شبکه توسعه کمی و کیفی دست‌بافته‌های داری و دستگاهی خراسان رضوی | Aparat @rugsnet.ir | شبکه توسعه کمی و کیفی دست‌بافته‌های داری و دستگاهی | [profile.md](companies/FRW-2026-3106/profile.md) |
+| FRW-2026-3107 | کارگاه فرت‌بافی بانوان بسیجی بخش نصرآباد تربت جام | خبرگزاری بسیج (Basij News) | کارگاه فرت‌بافی بانوان بسیجی نصرآباد | [profile.md](companies/FRW-2026-3107/profile.md) |
+| FRW-2026-3108 | آموزشگاه فرش نیکخواه تربت جام | دانامند (Danamand business directory) | آموزشگاه فرش نیکخواه تربت جام | [profile.md](companies/FRW-2026-3108/profile.md) |
+| FRW-2026-3109 | صنایع نساجی نقشینه بافت | Search snippet of naghshinehtextile.com | صنایع نساجی نقشینه بافت | [profile.md](companies/FRW-2026-3109/profile.md) |
+| FRW-2026-3110 | کارگاه فرت‌بافی روستای ایور (کوهسرخ) | Aparat / خراسان آنلاین | کارگاه فرت‌بافی روستای ایور | [profile.md](companies/FRW-2026-3110/profile.md) |
+| — | Sellers overview (market sweep) | market sweep |  | [sellers-overview.md](companies/sellers-overview.md) |
+
+---
+*Maintained by [Amin Derogar](https://github.com/Derogaramin) — Faraat Weaving Knowledge Hub*

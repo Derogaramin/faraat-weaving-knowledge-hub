@@ -1,0 +1,18 @@
+# Index — marketplaces
+
+> 9 items. Maintained by [Amin Derogar](https://github.com/Derogaramin).
+
+| ID | Title | Source | Entity | File |
+|---|---|---|---|---|
+| — | basalam: 4 listings | basalam |  | [_findings.md](marketplaces/basalam/_findings.md) |
+| — | esam: 3 listings | esam |  | [_findings.md](marketplaces/esam/_findings.md) |
+| — | jooyeshgar: 2 listings | jooyeshgar |  | [_findings.md](marketplaces/jooyeshgar/_findings.md) |
+| — | taavonkadeh: 1 listings | taavonkadeh |  | [_findings.md](marketplaces/taavonkadeh/_findings.md) |
+| — | torob: 1 listings | torob |  | [_findings.md](marketplaces/torob/_findings.md) |
+| — | sheypoor: 1 listings | sheypoor |  | [_findings.md](marketplaces/sheypoor/_findings.md) |
+| — | balad: 1 listings | balad |  | [_findings.md](marketplaces/balad/_findings.md) |
+| — | digikala: 3 listings | digikala |  | [_findings.md](marketplaces/digikala/_findings.md) |
+| — | threads: 1 listings | threads |  | [_findings.md](marketplaces/threads/_findings.md) |
+
+---
+*Maintained by [Amin Derogar](https://github.com/Derogaramin) — Faraat Weaving Knowledge Hub*

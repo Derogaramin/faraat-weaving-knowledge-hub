@@ -1,0 +1,41 @@
+{
+  "id": "FRW-2026-3004",
+  "title": "Ms. Salehi, farat weaver of Bazd village",
+  "title_fa": "خانم صالحی، بافنده فرت اهل روستای بزد",
+  "type": "artisan_profile",
+  "category": "artisan-community",
+  "language": "fa",
+  "source_url": "https://khorasannews.com/news/39297",
+  "source_name": "روزنامه خراسان (khorasannews.com)",
+  "source_platform": "khorasannews.com",
+  "author": "رضا اعلمی",
+  "publisher": "روزنامه خراسان",
+  "entity_name": "خانم صالحی",
+  "entity_type": "artisan",
+  "date_created": "2025-09-25",
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© respective owner — public profile data recorded for research",
+  "redistributable": false,
+  "tags": [
+    "farat-weaving",
+    "artisan",
+    "bazd-village",
+    "torbat-jam",
+    "woman-artisan"
+  ],
+  "description": "A weaver from Bazd village quoted in Khorasan newspaper: she has worked at the farat loom since childhood, holds a university degree, weaves at home, and says teenagers in Bazd start farat weaving alongside their mothers.",
+  "stored_path": "artisans/FRW-2026-3004/profile.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "",
+  "location": "روستای بزد، تربت جام",
+  "contact_info": {},
+  "notes": "Published پنجشنبه ۳ مهر ۱۴۰۴ (issue 5702, p. 4). She names raw-material price rises, lack of a proper market and middlemen as main problems; says products currently sell only domestically.",
+  "quote": "«فرزندان هنگامی که به سن نوجوانی می‌رسند، فرت‌بافی را پا به پای مادران آغاز می‌کنند»",
+  "summary_fa": "یکی از بافندگان روستای بزد که از کودکی با دستگاه فرت‌بافی آشنا شده، تحصیلات دانشگاهی دارد و کار را در منزل انجام می‌دهد؛ به گفته او نوجوانان بزد این هنر را هم‌زمان با مادرانشان آغاز می‌کنند.",
+  "related_entities": [
+    "روستای بزد"
+  ]
+}

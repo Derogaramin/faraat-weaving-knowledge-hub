@@ -1,0 +1,43 @@
+{
+  "id": "FRW-2026-3307",
+  "title": "Wikipedia (EN) — Torbat-e Jam",
+  "title_fa": "ویکی‌پدیای انگلیسی — تربت جام",
+  "type": "website_snapshot",
+  "category": "website-blog",
+  "language": "en",
+  "source_url": "https://en.wikipedia.org/wiki/Torbat-e_Jam",
+  "source_name": "Wikipedia",
+  "source_platform": "wikipedia",
+  "author": "",
+  "publisher": "Wikimedia Foundation",
+  "entity_name": "Torbat-e Jam",
+  "entity_type": "institution",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© respective owner — public profile data recorded for research",
+  "redistributable": false,
+  "tags": [
+    "website",
+    "wikipedia",
+    "torbat-jam",
+    "handicrafts",
+    "context",
+    "seed-url",
+    "fetched"
+  ],
+  "description": "The English Wikipedia article on Torbat-e Jam; its Handicrafts section lists carpet weaving, canvas weaving, towel weaving, nomadic tent weaving, handkerchief weaving, traditional cloth weaving and pottery — towel and cloth weaving being the industrial-scale analogues of farat.",
+  "stored_path": "websites/FRW-2026-3307-torbat-e-jam/notes.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "",
+  "location": "Torbat Jam",
+  "contact_info": {},
+  "notes": "Also mentions Bezd village among the county's villages. Snapshot saved (278 KB). CC BY-SA reference.",
+  "quote": "",
+  "summary_fa": "مدخل انگلیسی تربت جام در ویکی‌پدیا که در بخش صنایع دستی از قالی‌بافی، بافت کاربافت (چیت)، حوله‌بافی، پارچه‌بافی سنتی و سفالگری این شهر نام می‌برد.",
+  "related_entities": [
+    "تربت جام"
+  ]
+}

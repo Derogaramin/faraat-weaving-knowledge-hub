@@ -48,7 +48,7 @@
 | faraat.ir (سایت تعاونی) | 🔴 از دسترس | DNS lame delegation — سایت رهبر صنعت مرده است |
 | Instagram (صفحات) | 🟠 snippet-only | دیوار ورود برای دسترسی خودکار |
 | Torob | 🟠 مسدود | کپچای ۴۹۰ حتی با مرورگر headless |
-| Magiran / SID / ف体外هرنگخراسان / ایرنا (curl) / Civilica / Noormags | 🟠 دیوار ضدربات | از مسیرهای جایگزین (WebFetch/آینه) محتوای کلیدی استخراج شد |
+| Magiran / SID / فرهنگ‌خراسان / ایرنا (curl) / Civilica / Noormags | 🟠 دیوار ضدربات | از مسیرهای جایگزین (WebFetch/آینه) محتوای کلیدی استخراج شد |
 | Emalls (429)، khorasancht.ir (DNS)، bazideraz1404.ir (بلوک جغرافیایی)، naghshinehtextile.com | 🟠 | جزئیات در `metadata/manifests/` |
 | ابزار جست‌وجوی وب (سهمیه مشترک) | 🟠 محدودیت نرخ | موج کتاب‌ها ناقص ماند — شکاف مستند |
 

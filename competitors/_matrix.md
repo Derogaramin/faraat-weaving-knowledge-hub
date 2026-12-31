@@ -12,6 +12,7 @@
 | FRW-CMP-0006 | غرفه اُرس تربت جام (ors-torbat-jam) | related-textile storefront | استخراج نشد (snippet-only) | باسلام [basalam.com/ors-torbat-jam](http |
 | FRW-CMP-0007 | محسن سکه (غرفه ای‌سام sekeha) — بازار دست‌دوم | vintage/antique reseller | قیمت فروش شال: ۷٬۳۱۵٬۰۰۰ (واحد مبهم IRR/تومان — ثبت‌شده به‌صورت خام، تبدیل نشد)؛ ماکو قجری | ای‌سام [esam.ir (غرفه sekeha)](https://e |
 | FRW-CMP-0008 | فروشگاه فرت تربت جام (خرده‌فروشی حضوری) | physical retail (likely the cooperative's outlet) | بدون قیمت آنلاین (فروشگاه دایرکتوری بلد) | حضوری + دایرکتوری [balad.ir](https://bal |
+| FRW-CMP-0009 | فروشگاه هوگون (hogonshop.ir) | online retailer + equipment supplier + training provider | قیمت‌ها در صفحه مقاله بررسی‌شده نمایش داده نشد؛ نیازمند بررسی ویترین فروشگاه | وب‌سایت [hogonshop.ir](https://hogonshop |
 
 ## بازیگران مرتبط/جانشینی بالقوه
 

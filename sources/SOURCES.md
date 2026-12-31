@@ -51,6 +51,7 @@ This file tracks **every source** researched and harvested by the AI agent and m
 | Aparat / rugsnet.ir network | https://www.aparat.com/v/i009516 | — | artisan-community | harvested | per-item | 2026-12-31 | 2 items |
 | Aparat | https://www.aparat.com/v/d17fdac | — | artisan-community | harvested | per-item | 2026-12-31 | 2 items |
 | Wikipedia | https://fa.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A8%D8%AA_%D8%AC%D8%A7%D9%85 | — | website-blog | harvested | per-item | 2026-12-31 | 2 items |
+| Hogon Shop (hogonshop.ir) | https://hogonshop.ir/%D9%85%D8%B1%D8%A7%D8%AD%D9%84-%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C | — | company-brand | harvested | per-item | 2026-12-31 | 2 items |
 | خبرگزاری میراث آریا | https://www.chtn.ir/news/1405091701343/ | — | news-press | harvested | per-item | 2026-12-31 | 2 items |
 | IRNA | https://www.irna.ir/news/86178414/ | — | news-press | harvested | per-item | 2026-12-31 | 1 items |
 | Vista.ir (reprint of CHTN/Mirath Arya) | https://vista.ir/2606/219/gi8vr/%D9%87%D9%86%D8%B1-%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%DB%8C-%DA%A9%D9%87%D9%86-%D8%A8%D8%B2%D8%AF-%D8%AA%D8%B1%D8%A8%D8%AA-%D8%AC%D8%A7%D9%85-%D8%AB%D8%A8%D8%AA-%D9%85%D9%84%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF | — | news-press | harvested | per-item | 2026-12-31 | 1 items |
@@ -104,3 +105,5 @@ This file tracks **every source** researched and harvested by the AI agent and m
 | YouTube (channel: handicraftiran) | https://www.youtube.com/watch?v=CSWZBl6dWXQ | — | video-audio | harvested | per-item | 2026-12-31 | 1 items |
 | آپارات | https://www.aparat.com/search?q=فرت بافی | — | video-audio | harvested | per-item | 2026-12-31 | 1 items |
 | ویکیمدیا کامانز | https://commons.wikimedia.org/wiki/File:Jajim_bafi_in_iran_2.jpg | — | other | harvested | per-item | 2026-12-31 | 1 items |
+| Khayyamnameh (Nishapur local news) | https://www.khayyamnameh.ir/?p=13692 | — | other | harvested | per-item | 2026-12-31 | 1 items |
+| سازمان فنی و آموزش حرفه‌ای کشور (IRANTVTO) | http://irantvto.ir/uploads/1_566_64_2.pdf | — | other | harvested | per-item | 2026-12-31 | 1 items |

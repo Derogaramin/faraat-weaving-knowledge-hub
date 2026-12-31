@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>بررسی امنیتی</title>
+<style>*{box-sizing:border-box}body{font-family:Vazirmatn,Tahoma,"Segoe UI",Arial,sans-serif;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#f5f7fb;color:#1d2433}
+.w{max-width:520px;width:92%}.h{font-size:30px;font-weight:700;direction:ltr;text-align:left;margin:0 0 6px}
+.s{font-size:20px;font-weight:600;margin:0 0 8px}.d{color:#4a5468;font-size:14.5px;line-height:1.9;margin:0 0 18px}.en{direction:ltr;text-align:left;color:#8a93a6;font-size:12.5px;line-height:1.6;margin:-10px 0 18px}
+.box{background:#fff;border:1px solid #dfe4ec;border-radius:10px;padding:14px 16px;display:flex;align-items:center;gap:14px;box-shadow:0 1px 3px rgba(0,0,0,.04);direction:ltr}
+.t{position:relative;flex:1;height:48px;background:#eef2f8;border-radius:24px;user-select:none;-webkit-user-select:none;touch-action:none;overflow:hidden}
+.p{position:absolute;left:0;top:0;bottom:0;width:48px;border-radius:24px;background:#cfe0ff}
+.l{position:absolute;inset:0;line-height:48px;text-align:center;color:#6b7588;font-size:13.5px;padding-left:44px;pointer-events:none}
+.k{position:absolute;left:3px;top:3px;width:42px;height:42px;border-radius:50%;background:#1f63e0;cursor:grab;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(31,99,224,.4)}
+.k:focus{outline:3px solid #9fc0ff}.t.ok .p{background:#c9f0dc}.t.ok .k{background:#14904f}
+.lg{font-size:11px;color:#8a93a6;text-align:center;line-height:1.3;white-space:nowrap}.lg b{display:block;color:#1f63e0;font-size:12px}
+#st{min-height:22px;font-size:13px;color:#14904f;margin-top:10px}</style></head><body><div class="w">
+<p class="h">www.farhangekhorasan.ir</p>
+<p class="s">بررسی امنیتی</p>
+<p class="d">برای اینکه مطمئن شویم شما انسان هستید، دکمهٔ آبی را تا انتها به سمت راست بکشید.</p>
+<p class="en">Slide the blue button all the way to the right to verify you are human.</p>
+<div class="box"><div class="t" id="t"><div class="p" id="p"></div><div class="l" id="l">بکشید ← Slide to verify</div>
+<div class="k" id="k" tabindex="0" role="slider" aria-label="Slide to verify" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></div>
+<div class="lg"><b>Sinaweb</b>Security</div></div>
+<div id="st"></div>
+<form id="f" method="post" action="/.sw-captcha/verify"><input type="hidden" name="c" value="1798709641.0.3ufLdnGBK285PByREVT5W3WjUck"><input type="hidden" name="b" value="/article_154662.html">
+<input type="hidden" name="n" id="n"><input type="hidden" name="m" id="m"><input type="hidden" name="d" id="d"><input type="hidden" name="p" value=""></form>
+</div>
+<script>(function(){
+function sha1(m){var H=[1732584193,4023233417,2562383102,271733878,3285377520],b=unescape(encodeURIComponent(m)),l=b.length,w=[],i,j;
+for(i=0;i<l;i++)w[i>>2]|=b.charCodeAt(i)<<(24-(i%4)*8);w[l>>2]|=128<<(24-(l%4)*8);w[((l+8>>6)+1)*16-1]=l*8;
+for(i=0;i<w.length;i+=16){var a=H[0],c=H[1],d=H[2],e=H[3],f=H[4],W=[];for(j=0;j<80;j++){W[j]=j<16?(w[i+j]|0):((W[j-3]^W[j-8]^W[j-14]^W[j-16])<<1|(W[j-3]^W[j-8]^W[j-14]^W[j-16])>>>31);
+var t=((a<<5|a>>>27)+f+W[j]+(j<20?(c&d|~c&e)+1518500249:j<40?(c^d^e)+1859775393:j<60?(c&d|c&e|d&e)-1894007588:(c^d^e)-899497514))|0;f=e;e=d;d=c<<30|c>>>2;c=a;a=t}
+H[0]=H[0]+a|0;H[1]=H[1]+c|0;H[2]=H[2]+d|0;H[3]=H[3]+e|0;H[4]=H[4]+f|0}return H[0]>>>0}
+var C="1798709641.0.3ufLdnGBK285PByREVT5W3WjUck",N=-1,want=false;
+setTimeout(function(){for(var i=0;i<5000000;i++){if(sha1(C+":"+i)<32768){N=i;break}}if(want)sub()},30);
+function sub(){document.getElementById("n").value=N;document.getElementById("f").submit()}
+var t=document.getElementById("t"),k=document.getElementById("k"),p=document.getElementById("p"),l=document.getElementById("l"),st=document.getElementById("st");
+var drag=false,x0=0,pos=0,max=0,moves=0,t0=0,done=false;
+function setp(v){pos=Math.max(0,Math.min(max,v));k.style.left=(3+pos)+"px";p.style.width=(48+pos)+"px";k.setAttribute("aria-valuenow",Math.round(pos*100/max))}
+function sz(){max=t.clientWidth-48}
+function cx(e){return (e.touches?e.touches[0]:e).clientX}
+function st0(e){if(done)return;sz();drag=true;x0=cx(e)-pos;t0=t0||Date.now();e.preventDefault()}
+function mv(e){if(!drag||done)return;e.preventDefault();moves++;setp(cx(e)-x0);if(pos>=max-2)fin()}
+function en(){if(drag&&!done){drag=false;setp(0)}}
+function fin(){done=true;drag=false;t.className="t ok";l.textContent="\u2713";st.textContent="درست است، در حال باز کردن سایت… / Verified, opening…";
+document.getElementById("m").value=moves;setTimeout(function(){document.getElementById("d").value=Math.max(900,Date.now()-t0);want=true;if(N>=0)sub()},Math.max(0,900-(Date.now()-t0)))}
+k.addEventListener("mousedown",st0);k.addEventListener("touchstart",st0,{passive:false});
+document.addEventListener("mousemove",mv);document.addEventListener("touchmove",mv,{passive:false});
+document.addEventListener("mouseup",en);document.addEventListener("touchend",en);
+k.addEventListener("keydown",function(e){if(done)return;if(e.key==="ArrowRight"||e.key==="End"){sz();t0=t0||Date.now();moves+=5;setp(e.key==="End"?max:pos+max/8);if(pos>=max-2)fin();e.preventDefault()}});
+})();</script></body></html>

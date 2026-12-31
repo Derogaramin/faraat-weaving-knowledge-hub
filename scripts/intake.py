@@ -307,6 +307,13 @@ class Intake:
         t = it.get("type")
         folder = "references" if t == "reference" else ("video" if t == "video" else ("audio" if t == "audio" else "docs"))
         rel = f"{folder}/{iid}-{slug}.md"
+        raw = (it.get("raw_file") or "").strip()
+        if raw and "search" not in raw:
+            src = Path(raw) if Path(raw).is_absolute() else (self.work / it["area"] / raw)
+            if src.exists() and src.stat().st_size < 2_000_000:
+                p = REPO / folder / f"{iid}-{src.name}"
+                p.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy(src, p)
         meta = catalog_meta(it, rel, self.date_added)
         facts = it.get("facts") or {}
         extra = facts.get("extra") or {}

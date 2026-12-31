@@ -1,7 +1,7 @@
 # گزارش ماتریس رقبا — Competitor Matrix
 
-**تاریخ:** ۲۰۲۶-۱۲-۳۱ | **ماتریس کامل:** [`competitors/_matrix.md`](../../competitors/_matrix.md) | **پروفایل‌ها:** ۸ رقیب + ۳ بازیگر مرتبط
-**English abstract:** Eight direct market actors were profiled with full evidence trails (FRW-CMP-0001…0008). The paradox of this market: the industry leader (Naghshineh Baft cooperative) has the weakest digital presence (≈169 Instagram followers, website offline, zero online prices), while a small saffron vendor is the only seller with transparent pricing. Competitive advantage is currently defined by *trust signals* (quality mark, sales history, "first" claims) rather than by digital execution.
+**تاریخ:** ۲۰۲۶-۱۲-۳۱ | **ماتریس کامل:** [`competitors/_matrix.md`](../../competitors/_matrix.md) | **پروفایل‌ها:** ۹ رقیب + ۳ بازیگر مرتبط
+**English abstract:** Nine direct market actors were profiled with full evidence trails (FRW-CMP-0001…0009). The paradox of this market: the industry leader (Naghshineh Baft cooperative) has the weakest digital presence (≈169 Instagram followers, website offline, zero online prices), while a small saffron vendor is the only seller with transparent pricing. Competitive advantage is currently defined by *trust signals* (quality mark, sales history, "first" claims) rather than by digital execution.
 
 ---
 
@@ -17,6 +17,7 @@
 | اُرس تربت جام `CMP-0006` | منسوج مرتبط | نامشخص | باسلام | — |
 | محسن سکه `CMP-0007` | بازار عتیقه | ۷.۳M (فروش‌رفته) | ای‌سام | ۲۵K+ فروش موفق |
 | فروشگاه فرت `CMP-0008` | خرده‌فروشی حضوری | ❌ | بلد/حضوری | موقعیت میدان قدس |
+| هوگون `CMP-0009` | فروشگاه آنلاین + فروش دار + آموزش | در صفحه مقاله نمایش نداد | hogonshop.ir | مدرک فنی‌وحرفه‌ای؛ از ۱۳۹۰ |
 
 ## ۲. پنج یافته کلیدی
 

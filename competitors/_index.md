@@ -1,6 +1,6 @@
 # Index — competitors
 
-> 8 competitor profiles + 3 related actors. Maintained by [Amin Derogar](https://github.com/Derogaramin).
+> 9 competitor profiles + 3 related actors. Maintained by [Amin Derogar](https://github.com/Derogaramin).
 
 | ID | Entity | Type | Files |
 |---|---|---|---|
@@ -12,6 +12,7 @@
 | FRW-CMP-0006 | غرفه اُرس تربت جام (ors-torbat-jam) | related-textile storefront | [profile](FRW-CMP-0006/profile.md) · [swot](FRW-CMP-0006/swot.md) · [sources](FRW-CMP-0006/sources.md) |
 | FRW-CMP-0007 | محسن سکه (غرفه ای‌سام sekeha) — بازار دست‌دوم | vintage/antique reseller | [profile](FRW-CMP-0007/profile.md) · [swot](FRW-CMP-0007/swot.md) · [sources](FRW-CMP-0007/sources.md) |
 | FRW-CMP-0008 | فروشگاه فرت تربت جام (خرده‌فروشی حضوری) | physical retail (likely the cooperative's outlet) | [profile](FRW-CMP-0008/profile.md) · [swot](FRW-CMP-0008/swot.md) · [sources](FRW-CMP-0008/sources.md) |
+| FRW-CMP-0009 | فروشگاه هوگون (hogonshop.ir) | online retailer + equipment supplier + training provider | [profile](FRW-CMP-0009/profile.md) · [swot](FRW-CMP-0009/swot.md) · [sources](FRW-CMP-0009/sources.md) |
 
 Comparison: [_matrix.md](_matrix.md)
 

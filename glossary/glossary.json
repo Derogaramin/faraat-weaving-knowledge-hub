@@ -166,5 +166,45 @@
     "definition_en": "A synonym for Faraat-bafi used by VisitIran, the official handicrafts portal of Iran's Ministry of Cultural Heritage, Tourism and Handicrafts, which describes the craft as weaving colorful local cloth for towels, shawls, scarves, bundle-cloths (boqche), night-chadors, pajamas and undershirts.",
     "source_url": "https://visitiran.ir/index.php/fa/handicraft/%D9%81%D9%8E%D8%B1%D9%8E%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C-(%D8%AA%D9%8F%D9%86-%D8%A8%D8%A7%D9%81%DB%8C)",
     "notes": "Attestation verified in the fetched page (13 occurrences); added during QA by the coordinator on 2026-12-31."
+  },
+  {
+    "term": "گله‌چینی",
+    "translit": "geleh-chini",
+    "definition_fa": "مرحله دوم: عبور نخ‌های پود میان تارها با ماکو.",
+    "definition_en": "Second stage: passing the weft threads between the warps using the shuttle.",
+    "source_url": "https://hogonshop.ir/%D9%85%D8%B1%D8%A7%D8%AD%D9%84-%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C",
+    "notes": ""
+  },
+  {
+    "term": "کوبیدن (با دفت)",
+    "translit": "kubidan (bā daft)",
+    "definition_fa": "مرحله سوم: کوبیدن پود به پایین با ابزاری به نام دفت تا بافت فشرده شود.",
+    "definition_en": "Third stage: beating the weft down with the reed/beater (daft) to compact the weave.",
+    "source_url": "https://hogonshop.ir/%D9%85%D8%B1%D8%A7%D8%AD%D9%84-%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C",
+    "notes": ""
+  },
+  {
+    "term": "طرح‌گذاری",
+    "translit": "tarh-gozāri",
+    "definition_fa": "مرحله چهارم: ایجاد طرح با تغییر رنگ یا جابه‌جایی نخ‌های پود.",
+    "definition_en": "Fourth stage: creating the pattern by changing colors or displacing weft threads.",
+    "source_url": "https://hogonshop.ir/%D9%85%D8%B1%D8%A7%D8%AD%D9%84-%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C",
+    "notes": ""
+  },
+  {
+    "term": "گره‌زدن",
+    "translit": "gereh-zadan",
+    "definition_fa": "مرحله پنجم و پایانی: گره‌زدن سرهای تار و پود برای جلوگیری از بازشدن بافت.",
+    "definition_en": "Final stage: knotting warp and weft ends to prevent the weave from unravelling.",
+    "source_url": "https://hogonshop.ir/%D9%85%D8%B1%D8%A7%D8%AD%D9%84-%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C",
+    "notes": ""
+  },
+  {
+    "term": "فرَت (واژه‌شناسی)",
+    "translit": "faraat (etymology)",
+    "definition_fa": "به گزارش مقاله خیام‌نامه، «فرَت» در فرهنگ معین به معنای تار و پود به کار رفته است؛ مقاله فرت‌بافی را هنری چندصدساله در خراسان بزرگ معرفی می‌کند.",
+    "definition_en": "Per a Khayyamnameh feature, 'faraat' is glossed in the Moein Persian dictionary as warp and weft; the craft is described as centuries-old across Greater Khorasan.",
+    "source_url": "https://www.khayyamnameh.ir/?p=13692",
+    "notes": "Snippet-only attestation (article body unreachable at retrieval); recorded per no-fabrication rules."
   }
 ]

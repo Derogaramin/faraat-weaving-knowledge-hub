@@ -1,6 +1,6 @@
 # Index — companies
 
-> 11 items. Maintained by [Amin Derogar](https://github.com/Derogaramin).
+> 12 items. Maintained by [Amin Derogar](https://github.com/Derogaramin).
 
 | ID | Title | Source | Entity | File |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@
 | FRW-2026-3108 | آموزشگاه فرش نیکخواه تربت جام | دانامند (Danamand business directory) | آموزشگاه فرش نیکخواه تربت جام | [profile.md](companies/FRW-2026-3108/profile.md) |
 | FRW-2026-3109 | صنایع نساجی نقشینه بافت | Search snippet of naghshinehtextile.com | صنایع نساجی نقشینه بافت | [profile.md](companies/FRW-2026-3109/profile.md) |
 | FRW-2026-3110 | کارگاه فرت‌بافی روستای ایور (کوهسرخ) | Aparat / خراسان آنلاین | کارگاه فرت‌بافی روستای ایور | [profile.md](companies/FRW-2026-3110/profile.md) |
+| FRW-2026-3111 | فروشگاه هوگون — فروشنده منسوجات دستباف و دستگاه فرت‌بافی | Hogon Shop (hogonshop.ir) | فروشگاه هوگون | [profile.md](companies/FRW-2026-3111/profile.md) |
 | — | Sellers overview (market sweep) | market sweep |  | [sellers-overview.md](companies/sellers-overview.md) |
 
 ---

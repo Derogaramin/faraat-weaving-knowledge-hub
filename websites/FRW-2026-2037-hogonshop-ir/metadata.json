@@ -1,0 +1,40 @@
+{
+  "id": "FRW-2026-2037",
+  "title": "Hogonshop article: 'هنر فرت بافی: نگین اصالت و خلاقیت ایرانی'",
+  "title_fa": "هنر فرت بافی: نگین اصالت و خلاقیت ایرانی — هوگون شاپ",
+  "type": "website_snapshot",
+  "category": "website-blog",
+  "language": "fa",
+  "source_url": "https://hogonshop.ir/%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C/",
+  "source_name": "Hogonshop (هوگون شاپ)",
+  "source_platform": "Hogonshop",
+  "author": "",
+  "publisher": "Hogonshop (هوگون شاپ)",
+  "entity_name": "هوگون شاپ (Hogonshop)",
+  "entity_type": "retailer",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© Hogonshop (هوگون شاپ) — recorded for research",
+  "redistributable": false,
+  "tags": [
+    "article",
+    "frat-bafi",
+    "hogonshop",
+    "geo-blocked"
+  ],
+  "description": "Hogonshop's Persian article introducing فرت‌بافی as a traditional Iranian art created by women's hands; the shop also sells فرت looms — site geo-blocked, content recorded from search snippets.",
+  "stored_path": "websites/FRW-2026-2037-hogonshop-ir/notes.md",
+  "collected_by": "Derogaramin",
+  "access": "snippet-only",
+  "price": null,
+  "currency": "IRT",
+  "location": "",
+  "contact_info": {},
+  "notes": "hogonshop.ir resolves (45.156.184.35) but all TCP connections time out from this sandbox — Iranian server geo-blocking. Snippet also shows parallel archive pages at /content_types/فرت-بافی and /tag/فرت-بافی. Same-shop loom prices recorded under FRW-2026-2063.",
+  "quote": "هنر فرت بافی هنری اصیل و سنتی است که در تار و پود آن، بوی تاریخ و فرهنگ ایرانی نهفته",
+  "summary_fa": "مقاله هوگون شاپ درباره هنر فرت‌بافی؛ این فروشگاه دستگاه فرت‌بافی هم می‌فروشد. دسترسی مستقیم مسدود بود و از قطعات جستجو ثبت شد.",
+  "related_entities": [
+    "هوگون شاپ (قیمت دستگاه‌های فرت)"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "FRW-2026-2038",
+  "title": "Hogonshop فرت‌بافی content archive page",
+  "title_fa": "بایگانی‌های فرت بافی — هوگون شاپ",
+  "type": "website_snapshot",
+  "category": "website-blog",
+  "language": "fa",
+  "source_url": "https://hogonshop.ir/content_types/%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C/",
+  "source_name": "Hogonshop (هوگون شاپ)",
+  "source_platform": "Hogonshop",
+  "author": "",
+  "publisher": "Hogonshop (هوگون شاپ)",
+  "entity_name": "هوگون شاپ (Hogonshop)",
+  "entity_type": "retailer",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© Hogonshop (هوگون شاپ) — recorded for research",
+  "redistributable": false,
+  "tags": [
+    "archive",
+    "frat-bafi",
+    "hogonshop",
+    "geo-blocked"
+  ],
+  "description": "Hogonshop's content-type archive page collecting its فرت‌بافی articles; geo-blocked, captured as snippet.",
+  "stored_path": "websites/FRW-2026-2038-hogonshop-ir/notes.md",
+  "collected_by": "Derogaramin",
+  "access": "snippet-only",
+  "price": null,
+  "currency": "IRT",
+  "location": "",
+  "contact_info": {},
+  "notes": "Search snippets show the archive page carries the same intro text as the فرت‌بافی article page. A /tag/فرت-بافی archive also exists.",
+  "quote": "",
+  "summary_fa": "صفحه بایگانی مطالب فرت‌بافی هوگون شاپ؛ دسترسی مسدود، ثبت از قطعات جستجو.",
+  "related_entities": [
+    "هوگون شاپ"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "FRW-2026-2047",
+  "title": "Kashan Shaneh (کاشان شانه) — industrial weaving reeds, heddles and combs maker",
+  "title_fa": "کاشان شانه — تولیدکننده شانه‌های بافندگی و نخ هارنیش",
+  "type": "website_snapshot",
+  "category": "company-brand",
+  "language": "fa",
+  "source_url": "https://www.kashanshaneh.com/index.php/fa/",
+  "source_name": "kashanshaneh.com",
+  "source_platform": "kashanshaneh.com",
+  "author": "",
+  "publisher": "kashanshaneh.com",
+  "entity_name": "کاشان شانه",
+  "entity_type": "company",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© kashanshaneh.com — recorded for research",
+  "redistributable": false,
+  "tags": [
+    "loom-comb",
+    "shaneh",
+    "reed",
+    "manufacturer",
+    "supply-chain"
+  ],
+  "description": "Founded 1371 (1992) in Kashan, this company produces weaving reeds/combs (شانه بافندگی) for machine-made-carpet looms and rapier/projectile weaving machines (carbon or stainless steel, up to 600 dents per 10 cm), plus heddle yarns, bobbins, comberboards and harpoons.",
+  "stored_path": "websites/FRW-2026-2047-kashanshaneh-com/notes.md",
+  "collected_by": "Derogaramin",
+  "access": "snippet-only",
+  "price": null,
+  "currency": "IRT",
+  "location": "کاشان، بلوار قطب راوندی، بلوار نگارستان (خیابان حکمت ۳۳)",
+  "contact_info": {
+    "phone": [
+      "+98 31 55535260"
+    ],
+    "email": [
+      "info@kashanshaneh.com",
+      "info@kashanheddle.com"
+    ],
+    "instagram": "kashanshaneh"
+  },
+  "notes": "Site geo-blocked (TCP timeout to 217.144.107.183); facts from search snippets of kashanshaneh.com pages (home, product gallery, rapier/projectile reeds, about, contact). The word شنه/شانه (loom comb) appears in the فرت context as the weaver's comb — this firm is the industrial-scale producer of the same component class.",
+  "quote": "تولیدکننده انواع شانه های فرش ماشینی، میلمیلک و فنر، نخ هارنیش، قرقره، کمبربورد و هارپون",
+  "summary_fa": "کاشان شانه (تأسیس ۱۳۷۱) تولیدکننده شانه‌های بافندگی فرش ماشینی و شانه راپیری/پروژکتایل با نوار کربن یا استیل تا تراکم ۶۰۰ دندانه در ۱۰ سانتی‌متر.",
+  "related_entities": [
+    "شرکت تولیدی قطعات نساجی غلامرضاپور"
+  ]
+}

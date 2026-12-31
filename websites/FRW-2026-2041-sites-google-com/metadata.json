@@ -1,0 +1,40 @@
+{
+  "id": "FRW-2026-2041",
+  "title": "sites.google.com/site/naghshinehbaft — retired Google Sites, now Drive login",
+  "title_fa": "سایت گوگل نقشینه بافت — به ورود گوگل‌درایو منتقل شده",
+  "type": "website_snapshot",
+  "category": "website-blog",
+  "language": "fa",
+  "source_url": "https://sites.google.com/site/naghshinehbaft",
+  "source_name": "Google Sites",
+  "source_platform": "Google Sites",
+  "author": "",
+  "publisher": "Google Sites",
+  "entity_name": "شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام",
+  "entity_type": "cooperative",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© Google Sites — recorded for research",
+  "redistributable": false,
+  "tags": [
+    "google-sites",
+    "dead-site",
+    "cooperative",
+    "login-wall"
+  ],
+  "description": "The Naghshineh Baft cooperative's classic Google Sites website now redirects to a Google Drive sign-in page (classic Sites retired) — login-walled, content not publicly retrievable.",
+  "stored_path": "websites/FRW-2026-2041-sites-google-com/notes.md",
+  "collected_by": "Derogaramin",
+  "access": "blocked",
+  "price": null,
+  "currency": "IRT",
+  "location": "تربت جام",
+  "contact_info": {},
+  "notes": "Both curl and headless browser land on accounts.google.com ServiceLogin (service=wise). Screenshot shows the Drive login page. With the cooperative's faraat.ir dead (DNS, per earlier batch) and this Google Site retired, all three known web presences are offline; the live profile page is naghshinehtextile.com (catalogued in earlier batch).",
+  "quote": "",
+  "summary_fa": "سایت گوگل کلاسیک تعاونی نقشینه بافت اکنون به صفحه ورود گوگل‌درایو منتقل می‌شود؛ بدون حساب گوگل قابل مشاهده نیست.",
+  "related_entities": [
+    "شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام"
+  ]
+}

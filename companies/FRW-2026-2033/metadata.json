@@ -1,0 +1,41 @@
+{
+  "id": "FRW-2026-2033",
+  "title": "Rasmio company profile — Naghshineh Baft cooperative (national ID 10980120989)",
+  "title_fa": "شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام — رسمیو",
+  "type": "company_profile",
+  "category": "company-brand",
+  "language": "fa",
+  "source_url": "https://rasmio.com/company/10980120989/",
+  "source_name": "Rasmio (رسمیو)",
+  "source_platform": "Rasmio",
+  "author": "",
+  "publisher": "Rasmio (رسمیو)",
+  "entity_name": "شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام",
+  "entity_type": "cooperative",
+  "date_created": "2022-02-17",
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© Rasmio (رسمیو) — recorded for research",
+  "redistributable": false,
+  "tags": [
+    "registry",
+    "rasmio",
+    "cooperative",
+    "torbat-jam",
+    "farat"
+  ],
+  "description": "Rasmio registry page for the Naghshineh Baft Torbat Jam cooperative (national ID 10980120989): registered 1400/11/28 (Feb 2022), with tax-credit rating data; site geo-blocked from sandbox, facts captured from search snippets.",
+  "stored_path": "companies/FRW-2026-2033/profile.md",
+  "collected_by": "Derogaramin",
+  "access": "snippet-only",
+  "price": null,
+  "currency": "IRT",
+  "location": "تربت جام",
+  "contact_info": {},
+  "notes": "Direct fetch impossible: rasmio.com resolves (46.245.80.2) but TCP connections time out from this sandbox (Iranian geo-block); curl and headless browser both fail. Search snippet of the rasmio page states registration date 1400/11/28 and shows an اعتبار مالیاتی (tax credit) field for the company. Canonical page title: شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام.",
+  "quote": "",
+  "summary_fa": "صفحه استعلام رسمیو برای شرکت تعاونی نقشینه بافت تربت جام با شناسه ملی ۱۰۹۸۰۱۲۰۹۸۹؛ ثبت ۱۴۰۰/۱۱/۲۸؛ دسترسی مستقیم مسدود بود.",
+  "related_entities": [
+    "شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "FRW-2026-1041",
+  "title": "Fart (Faraat) — Golvani blog post (blocked)",
+  "title_fa": "فرت — پست وبلاگ گلوانی (مسدود)",
+  "type": "news",
+  "category": "news-press",
+  "language": "fa",
+  "source_url": "https://golvani.ir/1399/10/%D9%81%D8%B1%D8%AA/",
+  "source_name": "Golvani.ir blog",
+  "source_platform": "web",
+  "author": "",
+  "publisher": "",
+  "entity_name": "پست فرت گلوانی",
+  "entity_type": "article",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© publisher — all rights reserved",
+  "redistributable": false,
+  "tags": [
+    "فرت",
+    "گلوانی",
+    "وبلاگ",
+    "403"
+  ],
+  "description": "Golvani.ir blog post on 'fart' (Faraat) — server returns 403 Forbidden to curl, browser, and fetch tools; only the URL and site identity are known.",
+  "stored_path": "news/FRW-2026-1041/summary.md",
+  "collected_by": "Derogaramin",
+  "access": "snippet-only",
+  "price": null,
+  "currency": "",
+  "location": "",
+  "contact_info": {},
+  "notes": "BLOCKED: 403 Forbidden on all three methods (curl, browser, WebFetch). URL path implies Dey 1399 (Dec 2019-Jan 2020). No content retrieved.",
+  "quote": "",
+  "summary_fa": "پیوند پست «فرت» در وبلاگ گلوانی (golvani.ir، مهر ۱۳۹۹ طبق ساختار URL) با خطای ۴۰۳ Forbidden مسدود شد؛ curl کد ۴۰۳، مرورگر بدون‌سر صفحه 403 Forbidden، و ابزار واکشی وب خطای تبدیل HTML داد. محتوای پست قابل دستیابی نیست. گلوانی وبلاگی با موضوعات فرهنگی-گیاهی است؛ جزئیات محتوایی این پست مشخص نیست.",
+  "related_entities": [
+    "گلوانی"
+  ]
+}

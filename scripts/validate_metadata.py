@@ -41,7 +41,7 @@ def main():
         if it.get("collected_by") != "Derogaramin":
             errors.append(f"{iid}: collected_by must be the maintainer's GitHub username")
         su = it.get("source_url") or ""
-        if not su.startswith(("http://", "https://")):
+        if it.get("type") != "dataset" and not su.startswith(("http://", "https://")):
             errors.append(f"{iid}: source_url must be an http(s) URL")
         sp = REPO / str(it.get("stored_path") or "___")
         if it.get("stored_path") and not sp.exists():

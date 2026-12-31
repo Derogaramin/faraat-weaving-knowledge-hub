@@ -1,0 +1,44 @@
+{
+  "id": "FRW-2026-2031",
+  "title": "Naghshineh Baft cooperative — Balad producer listing (Eqbal Lahouri 153, Torbat Jam)",
+  "title_fa": "شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام — بلد",
+  "type": "company_profile",
+  "category": "company-brand",
+  "language": "fa",
+  "source_url": "https://balad.ir/p/%D8%B4%D8%B1%DA%A9%D8%AA-%D8%AA%D8%B9%D8%A7%D9%88%D9%86%DB%8C-%D8%AA%D9%88%D9%84%DB%8C%D8%AF%DB%8C-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D8%AF%D8%B3%D8%AA%DB%8C-%D9%86%D9%82%D8%B4%DB%8C%D9%86%D9%87-%D8%A8%D8%A7%D9%81%D8%AA-%D8%AA%D8%B1%D8%A8%D8%AA-%D8%AC%D8%A7%D9%85-torbat-jam_shopping-mall-76r5rvhHVNvIuj",
+  "source_name": "Balad (نقشه و مسیریاب بلد)",
+  "source_platform": "Balad",
+  "author": "",
+  "publisher": "Balad (نقشه و مسیریاب بلد)",
+  "entity_name": "شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام",
+  "entity_type": "cooperative",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© Balad (نقشه و مسیریاب بلد) — recorded for research",
+  "redistributable": false,
+  "tags": [
+    "cooperative",
+    "balad",
+    "torbat-jam",
+    "farat",
+    "physical-shop"
+  ],
+  "description": "Balad listing for the Torbat Jam Faraat textile production cooperative, categorized under Torbat Jam manufacturers/producers, at Yahya-abad, Eqbal Lahouri St, no. 153.",
+  "stored_path": "companies/FRW-2026-2031/profile.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "IRT",
+  "location": "تربت جام، یحیی آباد، خ اقبال لاهوری، پلاک ۱۵۳",
+  "contact_info": {
+    "address": "تربت جام، یحیی آباد، خیابان اقبال لاهوری، پلاک ۱۵۳"
+  },
+  "notes": "Balad breadcrumb: تربت جام / لیست تولیدی‌های تربت جام. Address here پلاک ۱۵۳; the separate Balad entry «فروشگاه فرت تربت جام» (already catalogued) shows پلاک ۱۲۵ — two adjacent listings (production HQ vs retail shop). A behtarino snippet additionally gives روستای باغ سنگان سفلی for the cooperative. All addresses recorded as displayed per source.",
+  "quote": "تربت جام، یحیی آباد، خ اقبال لاهوری، پ ۱۵۳",
+  "summary_fa": "مورد بلد برای شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام در دسته تولیدی‌های شهر، نشانی یحیی‌آباد، خیابان اقبال لاهوری، پلاک ۱۵۳.",
+  "related_entities": [
+    "فروشگاه فرت تربت جام",
+    "basalam.com/faraat"
+  ]
+}

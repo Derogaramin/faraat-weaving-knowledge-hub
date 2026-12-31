@@ -1,0 +1,49 @@
+{
+ "retrieved": "2026-12-31",
+ "method": "headless browser (agent-browser) page read + DOM extraction; SPA page, API endpoint unavailable",
+ "url": "https://www.aparat.com/playlist/691918/",
+ "title": "حلقوی تاری",
+ "channel": "KnittingForEveryone",
+ "visibility": "عمومی",
+ "total_views": "12.4 هزار بازدید کل",
+ "video_count": 6,
+ "members": [
+  {
+   "uid": "o947563",
+   "title": "چله پیچی برای بافندگی تاری",
+   "duration": "03:37",
+   "views": "1.5 هزار"
+  },
+  {
+   "uid": "a33xo6w",
+   "title": "نخ کشی ماشین بافندگی حلقوی تاری",
+   "duration": "01:32",
+   "views": "3.1 هزار"
+  },
+  {
+   "uid": "z189c62",
+   "title": "تشکیل حلقه در ماشین بافندگی حلقوی تاری تریکو (کتن)",
+   "duration": "00:20",
+   "views": "1.4 هزار"
+  },
+  {
+   "uid": "k95q85u",
+   "title": "تشکیل حلقه در ماشین بافندگی حلقوی تاری راشل دو میله سوزن",
+   "duration": "00:33",
+   "views": "2.2 هزار"
+  },
+  {
+   "uid": "Ei5uv",
+   "title": "حرکت قطعات در ماشین بافندگی تریکو (کتن)",
+   "duration": "01:37",
+   "views": "1.5 هزار"
+  },
+  {
+   "uid": "s89pz60",
+   "title": "ماشین بافندگی تریکو (کتن) Karl Mayer",
+   "duration": "01:14",
+   "views": "2.6 هزار"
+  }
+ ],
+ "note": "members 2-6 are industrial warp-knitting machine clips, out of scope for the faraat archive"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "FRW-2026-1051",
+  "title": "MFA economic portal page 153 (404)",
+  "title_fa": "صفحه ۱۵۳ پورتال کارشناسان اقتصادی وزارت امور خارجه (۴۰۴)",
+  "type": "reference",
+  "category": "news-press",
+  "language": "fa",
+  "source_url": "https://economic.mfa.gov.ir/portal/economicexperts/153",
+  "source_name": "Ministry of Foreign Affairs — Economic portal",
+  "source_platform": "web",
+  "author": "",
+  "publisher": "",
+  "entity_name": "MFA economic portal item 153",
+  "entity_type": "portal-page",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© publisher — all rights reserved",
+  "redistributable": false,
+  "tags": [
+    "mfa",
+    "economic experts",
+    "404",
+    "غیرمرتبط"
+  ],
+  "description": "Page 153 of the MFA 'economic experts' portal returns the portal's own 404 Not Found after passing an ArvanCloud cookie check; no Faraat content exists at this address.",
+  "stored_path": "news/FRW-2026-1051/summary.md",
+  "collected_by": "Derogaramin",
+  "access": "blocked",
+  "price": null,
+  "currency": "",
+  "location": "",
+  "contact_info": {},
+  "notes": "BLOCKED/dead: server 307 cookie-check then 404 (page not found). No browser screenshot attempted beyond curl (error page). Honest record: nothing at this URL.",
+  "quote": "",
+  "summary_fa": "پیوند economic.mfa.gov.ir/portal/economicexperts/153 (پورتال کارشناسان اقتصادی وزارت امور خارجه، آیتم ۱۵۳) پس از عبور از بررسی کوکی ابرآروان، در نهایت صفحه خطای «404 Not Found» خود پورتال را نشان می‌دهد؛ یعنی این آیتم حذف شده یا هرگز وجود نداشته است. ابزار واکشی وب نیز زمان‌بندی (Error 408) داد. هیچ محتوایی درباره فرت‌بافی، تربت جام یا صنایع‌دستی در این نشانی وجود ندارد.",
+  "related_entities": [
+    "وزارت امور خارجه ایران"
+  ]
+}

@@ -42,17 +42,28 @@ This file tracks **every source** researched and harvested by the AI agent and m
 
 | Source | URL | Type | Category | Status | License / Access | First Harvested | Notes |
 |---|---|---|---|---|---|---|---|
+| Aparat | https://www.aparat.com/v/d17fdac | — | artisan-community | harvested | per-item | 2026-12-31 | 62 items |
 | CHTN / Mirath Arya News Agency | https://www.chtn.ir/news/1405032301949/ | — | news-press | harvested | per-item | 2026-12-31 | 18 items |
+| Basalam | https://basalam.com/vahed_zaffron/product/935735 | — | marketplace | harvested | per-item | 2026-12-31 | 13 items |
 | Aparat (API) | https://www.aparat.com/taavonkadeh.com | — | social-media | harvested | per-item | 2026-12-31 | 10 items |
-| Basalam | https://basalam.com/vahed_zaffron/product/935735 | — | marketplace | harvested | per-item | 2026-12-31 | 4 items |
+| ISNA | https://www.isna.ir/news/1402042415252/ | — | news-press | harvested | per-item | 2026-12-31 | 7 items |
+| Instagram | https://www.instagram.com/reel/CidYkhUjUpR/ | — | social-media | harvested | per-item | 2026-12-31 | 6 items |
+| chap.roshd.ir (Ministry of Education textbook portal) | http://chap.roshd.ir/books/14567 | — | heritage-research | harvested | per-item | 2026-12-31 | 5 items |
 | Instagram (search snippet) | https://www.instagram.com/faraat.ir | — | social-media | harvested | per-item | 2026-12-31 | 4 items |
+| Meidoun (میدون) | https://meidoun.ir/home/connectionitem/30660 | — | other | harvested | per-item | 2026-12-31 | 4 items |
 | Esam | https://esam.ir/item/39416463/ | — | marketplace | harvested | per-item | 2026-12-31 | 3 items |
 | Jooyeshgar | https://www.jooyeshgar.com/product/det-463622 | — | product-catalog | harvested | per-item | 2026-12-31 | 3 items |
+| CHTN (Miras Arya) | https://www.chtn.ir/news/1404051801089/ | — | news-press | harvested | per-item | 2026-12-31 | 3 items |
+| Balad (نقشه و مسیریاب بلد) | https://balad.ir/p/%D9%81%D8%B1%D9%88%D8%B4%DA%AF%D8%A7%D9%87-%D8%AD%D8%B1%DB%8C%D8%B2-%D9%BE%D8%B4%D8%AA%D9%87_homecraft-workshop-3IsOVIz3tiRjnE | — | company-brand | harvested | per-item | 2026-12-31 | 3 items |
+| Hogonshop (هوگون شاپ) | https://hogonshop.ir/%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C/ | — | website-blog | harvested | per-item | 2026-12-31 | 3 items |
+| Digikala | https://www.digikala.com/search/?q=%D9%81%D8%B1%D8%AA | — | marketplace | harvested | per-item | 2026-12-31 | 2 items |
 | Aparat / rugsnet.ir network | https://www.aparat.com/v/i009516 | — | artisan-community | harvested | per-item | 2026-12-31 | 2 items |
-| Aparat | https://www.aparat.com/v/d17fdac | — | artisan-community | harvested | per-item | 2026-12-31 | 2 items |
 | Wikipedia | https://fa.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A8%D8%AA_%D8%AC%D8%A7%D9%85 | — | website-blog | harvested | per-item | 2026-12-31 | 2 items |
 | Hogon Shop (hogonshop.ir) | https://hogonshop.ir/%D9%85%D8%B1%D8%A7%D8%AD%D9%84-%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C | — | company-brand | harvested | per-item | 2026-12-31 | 2 items |
 | خبرگزاری میراث آریا | https://www.chtn.ir/news/1405091701343/ | — | news-press | harvested | per-item | 2026-12-31 | 2 items |
+| Mehr News Agency | https://www.mehrnews.com/news/6056458/ | — | news-press | harvested | per-item | 2026-12-31 | 2 items |
+| Honar Iran (نمایشگاه هنر ایران) | https://honariran.org/%D9%87%D9%86%D8%B1-%D9%81%D8%B1%D8%AA%D8%A8%D8%A7%D9%81%DB%8C-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DA%86%D9%87%D8%8C-%D9%88%DB%8C%DA%98%DA%AF%DB%8C%D9%87%D8%A7%D8%8C-%DA%A9%D8%A7%D8%B1/ | — | other | harvested | per-item | 2026-12-31 | 2 items |
+| torbatejam.com | https://torbatejam.com/%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C/ | — | website-blog | harvested | per-item | 2026-12-31 | 2 items |
 | IRNA | https://www.irna.ir/news/86178414/ | — | news-press | harvested | per-item | 2026-12-31 | 1 items |
 | Vista.ir (reprint of CHTN/Mirath Arya) | https://vista.ir/2606/219/gi8vr/%D9%87%D9%86%D8%B1-%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%DB%8C-%DA%A9%D9%87%D9%86-%D8%A8%D8%B2%D8%AF-%D8%AA%D8%B1%D8%A8%D8%AA-%D8%AC%D8%A7%D9%85-%D8%AB%D8%A8%D8%AA-%D9%85%D9%84%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF | — | news-press | harvested | per-item | 2026-12-31 | 1 items |
 | Atrak Daily (reprint from ISNA) | https://atrakdaily.ir/fa/main/detail/3645/ | — | news-press | harvested | per-item | 2026-12-31 | 1 items |
@@ -62,7 +73,6 @@ This file tracks **every source** researched and harvested by the AI agent and m
 | Torob | https://torob.com/p/7c97ac25-dd61-40ff-94f9-89c34acb456e/ | — | marketplace | harvested | per-item | 2026-12-31 | 1 items |
 | Sheypoor | https://www.sheypoor.com/v/%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C-470652804.html | — | marketplace | harvested | per-item | 2026-12-31 | 1 items |
 | Balad | https://balad.ir/p/%D9%85%D8%B1%DA%A9%D8%B2-%D8%AE%D8%B1%DB%8C%D8%AF-%D9%81%D8%B1%D9%88%D8%B4-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D9%88-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1-%D8%A2%D9%84%D8%A7%D8%AA-%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C-torbat-jam_shopping-mall-2xEeugEpRc5951 | — | marketplace | harvested | per-item | 2026-12-31 | 1 items |
-| Digikala | https://www.digikala.com/search/?q=%D9%81%D8%B1%D8%AA | — | marketplace | harvested | per-item | 2026-12-31 | 1 items |
 | Threads (via web search snippet) | https://www.threads.com/@tajifar_jam | — | marketplace | harvested | per-item | 2026-12-31 | 1 items |
 | Pana (خبرگزاری پانا) | https://www.pana.ir/%D8%A8%D8%AE%D8%B4-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-36/1546322-%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C-%D9%86%DA%AF%DB%8C%D9%86-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D8%AF%D8%B3%D8%AA%DB%8C-%D8%AA%D8%B1%D8%A8%D8%AA-%D8%AC%D8%A7%D9%85-%D8%A7%D8%B3%D8%AA | — | artisan-community | harvested | per-item | 2026-12-31 | 1 items |
 | Aparat / پیشه (سامانه جامع خدمات کسب و کار پیشه) | https://www.aparat.com/v/k247muw | — | artisan-community | harvested | per-item | 2026-12-31 | 1 items |
@@ -107,3 +117,48 @@ This file tracks **every source** researched and harvested by the AI agent and m
 | ویکیمدیا کامانز | https://commons.wikimedia.org/wiki/File:Jajim_bafi_in_iran_2.jpg | — | other | harvested | per-item | 2026-12-31 | 1 items |
 | Khayyamnameh (Nishapur local news) | https://www.khayyamnameh.ir/?p=13692 | — | other | harvested | per-item | 2026-12-31 | 1 items |
 | سازمان فنی و آموزش حرفه‌ای کشور (IRANTVTO) | http://irantvto.ir/uploads/1_566_64_2.pdf | — | other | harvested | per-item | 2026-12-31 | 1 items |
+| Ensani.ir (Humanities portal) | https://ensani.ir/file/download/article/6704d416af0f5-10795-1402-45.pdf | — | heritage-research | harvested | per-item | 2026-12-31 | 1 items |
+| NoorMags | https://www.noormags.ir/view/fa/articlepage/1030728/ | — | heritage-research | harvested | per-item | 2026-12-31 | 1 items |
+| Sobh-e Toos News Agency | https://sobhtoos.ir/post/%D9%81%D8%B1%D8%AA%E2%80%8C%D8%A8%D8%A7%D9%81%DB%8C-%D9%BE%D8%B4%D8%AA%D9%87-%D8%A7%D8%B2-%D9%87%D9%86%D8%B1-%D8%A8%D9%88%D9%85%DB%8C-%D8%AA%D8%B1%D8%A8%D8%AA-%D8%AC%D9%85/ | — | news-press | harvested | per-item | 2026-12-31 | 1 items |
+| Shayantech Blogfa blog | https://shayantech.blogfa.com/category/11 | — | other | harvested | per-item | 2026-12-31 | 1 items |
+| Younesi88 Blogfa blog | https://younesi88.blogfa.com/post/5583 | — | other | harvested | per-item | 2026-12-31 | 1 items |
+| Golvani.ir blog | https://golvani.ir/1399/10/%D9%81%D8%B1%D8%AA/ | — | news-press | harvested | per-item | 2026-12-31 | 1 items |
+| Asrarnameh (Khorasan News reprint) | http://asrarnameh.com/interviews/22133 | — | news-press | harvested | per-item | 2026-12-31 | 1 items |
+| DocTV (IRIB Documentary Channel) | https://doctv.ir/program/152848 | — | video-audio | harvested | per-item | 2026-12-31 | 1 items |
+| INHB.ir (Iran National Handicrafts Body?) | http://inhb.ir/film/1 | — | video-audio | harvested | per-item | 2026-12-31 | 1 items |
+| Donya-ye Safar (World of Travel) | https://www.donyayesafar.com/n/13823 | — | news-press | harvested | per-item | 2026-12-31 | 1 items |
+| Beytoote | https://www.beytoote.com/art/handicrafts/firth-art2-weaving.html | — | other | harvested | per-item | 2026-12-31 | 1 items |
+| Tazehaye-e Ruz blog | https://tazehayeroz.ir/%D9%87%D9%86%D8%B1-%D9%81%D8%B1%D8%B4%D8%A8%D8%A7%D9%81%DB%8C-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AA%D8%B1%DA%A9%DB%8C%D8%A8%DB%8C-%D8%A7%D8%B2-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE/ | — | other | harvested | per-item | 2026-12-31 | 1 items |
+| Iran Antiq (ایران آنتیک) | https://iranantiq.com/handicraft/textile/handwoven-textiles/forat-weaving | — | heritage-research | harvested | per-item | 2026-12-31 | 1 items |
+| Ministry of Foreign Affairs — Economic portal | https://economic.mfa.gov.ir/portal/economicexperts/153 | — | news-press | harvested | per-item | 2026-12-31 | 1 items |
+| Parnoun (پرنون handicrafts e-shop) | https://www.parnoun.com/blog/art/textile | — | other | harvested | per-item | 2026-12-31 | 1 items |
+| Yazd Memento blog | https://yazdmemento.com/what-is-zari-bafi-a-complete-introduction-to-the-art-of-zarbaft/ | — | other | harvested | per-item | 2026-12-31 | 1 items |
+| Asr Iran | https://www.asriran.com/fa/news/662889/ | — | news-press | harvested | per-item | 2026-12-31 | 1 items |
+| Behtarino | https://behtarino.com/r/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%DA%86%D9%87/%D8%AA%D8%B1%D8%A8%D8%AA-%D8%AC%D8%A7%D9%85 | — | marketplace | harvested | per-item | 2026-12-31 | 1 items |
+| Senf.ir | https://senf.ir/ListCompany/255/%D8%AA%D8%B1%D8%A8%D8%AA-%D8%AC%D8%A7%D9%85 | — | marketplace | harvested | per-item | 2026-12-31 | 1 items |
+| Rasmio (رسمیو) | https://rasmio.com/company/10980120989/ | — | company-brand | harvested | per-item | 2026-12-31 | 1 items |
+| Shahrnegar (شهرنگار) | https://www.shahrnegar.com/product/gashtposti-torbatjam | — | marketplace | harvested | per-item | 2026-12-31 | 1 items |
+| 8n8.ir | http://farat.8n8.ir/ | — | website-blog | harvested | per-item | 2026-12-31 | 1 items |
+| Google Sites | https://sites.google.com/site/naghshinehbaft | — | website-blog | harvested | per-item | 2026-12-31 | 1 items |
+| noubaft.com | https://noubaft.com/ | — | company-brand | harvested | per-item | 2026-12-31 | 1 items |
+| soomak.com | https://www.soomak.com/ | — | product-catalog | harvested | per-item | 2026-12-31 | 1 items |
+| shane-bafandegi.com | https://www.shane-bafandegi.com/fa/ | — | company-brand | harvested | per-item | 2026-12-31 | 1 items |
+| nasajikhosravi.ir | https://nasajikhosravi.ir/ | — | company-brand | harvested | per-item | 2026-12-31 | 1 items |
+| shimibaft.com | https://shimibaft.com/en/introduction-of-products/ | — | company-brand | harvested | per-item | 2026-12-31 | 1 items |
+| kashanshaneh.com | https://www.kashanshaneh.com/index.php/fa/ | — | company-brand | harvested | per-item | 2026-12-31 | 1 items |
+| ebrahimico.com | http://www.ebrahimico.com/ | — | product-catalog | harvested | per-item | 2026-12-31 | 1 items |
+| ormack.ir | https://ormack.ir/%d9%88%db%8c%d8%af%db%8c%d9%88-%d9%87%d8%a7/ | — | company-brand | harvested | per-item | 2026-12-31 | 1 items |
+| torbatjam.razavichto.ir | https://torbatjam.razavichto.ir/Handicrafts%20Torbatejam.aspx | — | website-blog | harvested | per-item | 2026-12-31 | 1 items |
+| Eitaa (ایتا) | https://eitaa.com/ebrahimi_yazd/ | — | social-media | harvested | per-item | 2026-12-31 | 1 items |
+| telegramcanal.ir | https://telegramcanal.ir/telegram-channel/%D8%B4%D8%B1%DA%A9%D8%AA-%D8%AA%D8%B9%D8%A7%D9%88%D9%86%DB%8C-%D8%AA%D9%88%D9%84%DB%8C%D8%AF%DB%8C-%D8%B5%D9%86%D8%A7%DB%8C%D8%B9-%D8%AF%D8%B3%D8%AA%DB%8C-%D9%86%D9%82%D8%B4%DB%8C%D9%86%D9%87-%D8%A8/ | — | social-media | harvested | per-item | 2026-12-31 | 1 items |
+| Rubika (روبیکا) | https://rubika.ir/joing/JCJJIBDB0OLHORPLCDVRBOOKBXHBKGDO | — | social-media | harvested | per-item | 2026-12-31 | 1 items |
+| Zingapp (اپلیکیشن زینگ) | https://www.zingapp.ir/content/?id=13701 | — | social-media | harvested | per-item | 2026-12-31 | 1 items |
+| YouTube | https://www.youtube.com/channel/UCj4IVpGBw8GOo8B29xcQf_g | — | social-media | harvested | per-item | 2026-12-31 | 1 items |
+| «فرت بافی نگین صنایع دستی تربت جام است» — خبرگزاری پانا | https://www.pana.ir/%D8%A8%D8%AE%D8%B4-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-36/1546322 | — | artisan-community | harvested | per-item | 2026-12-31 | 1 items |
+| «فَرت بافی هنری درآمدزا» — قدس‌آنلاین | https://www.qudsonline.ir/news/763375/%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C-%D9%87%D9%86%D8%B1%DB%8C-%D8%AF%D8%B1%D8%A2%D9%85%D8%AF%D8%B2%D8%A7 | — | artisan-community | harvested | per-item | 2026-12-31 | 1 items |
+| کانال آپارات رضا اختر (@honaravaranetoos) | https://www.aparat.com/honaravaranetoos | — | artisan-community | harvested | per-item | 2026-12-31 | 1 items |
+| پروفایل شرکت تعاونی نقشینه بافت — جویشگر (B2B) | https://www.jooyeshgar.com/company/det-28910 | — | artisan-community | harvested | per-item | 2026-12-31 | 1 items |
+| «افتتاح کارگاه فرت‌بافی در شهرستان کوهسرخ روستای کریز» — خبرگزاری میراث آریا | https://www.chtn.ir/news/1403061000624/ | — | artisan-community | harvested | per-item | 2026-12-31 | 1 items |
+| «هنر فرت بافی روستای کهن بزد تربت جام ثبت ملی می‌شود» — خبرگزاری میراث آریا | https://www.chtn.ir/news/1405032301949/ | — | artisan-community | harvested | per-item | 2026-12-31 | 1 items |
+| لینکا — صفحهٔ سوابق شرکتی ام‌البنین قربانی هفت‌سوئی (قطعهٔ جست‌وجو) | https://linka.ir/person/1269967/%D8%A7%D9%85-%D8%A7%D9%84%D8%A8%D9%86%DB%8C%D9%86-%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C-%D9%87%D9%81%D8%AA-%D8%B3%D9%88%D8%A6%DB%8C | — | artisan-community | harvested | per-item | 2026-12-31 | 1 items |
+| Owner-provided registries A (673 rows), B (713 rows), C (317 rows) | owner-provided (see notes) | — | artisan-community | harvested | per-item | 2026-12-31 | 1 items |

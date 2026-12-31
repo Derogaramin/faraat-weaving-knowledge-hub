@@ -26,7 +26,7 @@ price: null
 currency: ""
 location: ""
 contact_info: "{}"
-notes: "Journal site (farhangekhorasan.ir) behind anti-bot check; abstract confirmed via search snippets and Civilica doc page 1494941 and NoorMags keyword listing. Rank: علمی-ترویجی/ISC per NoorMags."
+notes: "FULL TEXT STORED: docs/academic-papers/FAKH_Volume 7_Issue 4_Pages 81-114.pdf (7.4MB, provided by the repository owner 2026-12-31). Abstract earlier confirmed via Civilica/NoorMags."
 quote: "فرت بافی گرچه مانند ابریشم یا حریربافی یزد، بردبافی نیشابور و گلیمچه بافی گیلان شهرت ملی ندارد؛ اما در این منطقه کاملا شناخته شده است"
 summary_fa: "مقاله ۱۳۹۲ فربد و رضاییان در فصلنامه مطالعات فرهنگی اجتماعی خراسان (دوره ۷، شماره ۴/شماره پیاپی ۲۸، صص ۸۱–۱۱۴) هنر فرت‌بافی تربت جام را با دارهای ساده بومی و نقوش روستایی ساده تحلیل می‌کند؛ شغل خانگی با نقش مهم در اشتغال زنان."
 related_entities: ["تربت جام"]

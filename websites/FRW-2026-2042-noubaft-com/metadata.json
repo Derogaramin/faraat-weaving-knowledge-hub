@@ -1,0 +1,51 @@
+{
+  "id": "FRW-2026-2042",
+  "title": "Iran Noubafat (ایران نوبافت) — large industrial fiber/yarn/fabric producer",
+  "title_fa": "ایران نوبافت — بزرگترین واحد تولیدکننده محصولات نساجی در ایران",
+  "type": "website_snapshot",
+  "category": "company-brand",
+  "language": "fa",
+  "source_url": "https://noubaft.com/",
+  "source_name": "noubaft.com",
+  "source_platform": "noubaft.com",
+  "author": "",
+  "publisher": "noubaft.com",
+  "entity_name": "ایران نوبافت (Iran Noubafat Group)",
+  "entity_type": "company",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© noubaft.com — recorded for research",
+  "redistributable": false,
+  "tags": [
+    "industrial",
+    "yarn",
+    "fabric",
+    "polyester",
+    "supplier",
+    "competitor"
+  ],
+  "description": "Iran Noubafat, active since 1360 (1981), produces polyester fiber, ring/open-end and combed yarns, woven fabric (incl. digital printing, dyeing, finishing) and apparel — one of Iran's largest textile producers; HQ Tehran, factory Isfahan.",
+  "stored_path": "websites/FRW-2026-2042-noubaft-com/notes.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "IRT",
+  "location": "تهران (دفتر) / اصفهان (کارخانه)",
+  "contact_info": {
+    "phone": [
+      "021-88947286",
+      "031-33801260",
+      "031-33804888",
+      "0912 433 1612",
+      "09134022502"
+    ],
+    "address": "دفتر مرکزی: تهران، خیابان ولیعصر، جنوب میدان ولیعصر، ساختمان ۶۳۷، طبقه ۷، واحد ۷۰۳"
+  },
+  "notes": "No prices online (B2B). Relevant as the industrial-scale backdrop of Iran's yarn/fabric supply: handweavers' cotton/viscose yarns compete with industrial spinning output. No فرت connection claimed.",
+  "quote": "بزرگترین واحد تولید کننده محصولات نساجی در ایران",
+  "summary_fa": "ایران نوبافت با فعالیت از ۱۳۶۰ تولیدکننده الیاف پلی‌استر، انواع نخ، پارچه (چاپ دیجیتال، رنگرزی، تکمیل) و پوشاک؛ دفتر تهران، کارخانه اصفهان.",
+  "related_entities": [
+    "نخریسی و نساجی خسروی خراسان"
+  ]
+}

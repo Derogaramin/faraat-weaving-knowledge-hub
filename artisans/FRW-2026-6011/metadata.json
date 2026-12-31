@@ -1,0 +1,43 @@
+{
+  "id": "FRW-2026-6011",
+  "title": "Biography — Faramarz Sabermoghadam",
+  "title_fa": "بیوگرافی — فرامرز صابرمقدم",
+  "type": "artisan_profile",
+  "category": "artisan-community",
+  "language": "fa",
+  "source_url": "https://www.chtn.ir/news/1405032301949/",
+  "source_name": "«هنر فرت بافی روستای کهن بزد تربت جام ثبت ملی می‌شود» — خبرگزاری میراث آریا",
+  "source_platform": "chtn.ir",
+  "author": "محمدعلی علی‌نژاد",
+  "publisher": "خبرگزاری میراث آریا (CHTN)",
+  "entity_name": "فرامرز صابرمقدم",
+  "entity_type": "official",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© sources; compiled biography CC BY 4.0 (original content)",
+  "redistributable": true,
+  "tags": [
+    "biography",
+    "faraat-weaving",
+    "official",
+    "heritage-registration",
+    "researcher"
+  ],
+  "description": "Faramarz Sabermoghadam heads the Cultural Heritage, Tourism and Handicrafts Office of Torbat Jam and is a published researcher of the Sheikh Jam shrine complex (three works 1383-1401); he leads the national intangible-heritage inscription file for Bazd farat weaving (~1,600 weavers, 60 documented motifs).",
+  "stored_path": "artisans/FRW-2026-6011/profile.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "",
+  "location": "Torbat Jam, Razavi Khorasan",
+  "contact_info": {},
+  "notes": "semi-public official (privacy level 2): professional/institutional info only; conflicting craft-age figures (150/400/2,000 years) and weaver counts (1,600/1,670/1,700) documented as unresolved; earliest verifiable evidence of his office dates to 1403. NEW (search 2026-12-31): academic dimension verified via ensani.ir author page (fetched) — 3 publications incl. sole-authored 1383 work; Mehr/CHTN restoration announcement (27 Mordad 1404) and ISNA branding interview recorded from snippets.",
+  "quote": "«روستای کوهستانی بزد... در حال حاضر حدود ۱۶۰۰ نفر بافنده فرت در آن زندگی می‌کنند.»",
+  "summary_fa": "فرامرز صابرمقدم رئیس ادارهٔ میراث‌فرهنگی، گردشگری و صنایع‌دستی تربت‌جام و پژوهشگر مجموعهٔ شیخ احمد جام (سه اثر علمی ۱۳۸۳-۱۴۰۱) است؛ او چهرهٔ اصلی پروندهٔ ثبت ملی فرت‌بافی بزد بوده، از حدود ۱۶۰۰ بافنده و ۶۰ طرح مستندشده خبر داده و تربت‌جام را «کانون فرت‌بافی خراسان رضوی» می‌خواند. تعارض ارقام قدمت (۱۵۰/۴۰۰/۲۰۰۰ سال) در بیانات او مستند شده است.",
+  "related_entities": [
+    "ادارهٔ میراث‌فرهنگی، گردشگری و صنایع‌دستی تربت‌جام",
+    "روستای بزد",
+    "مجموعهٔ آرامگاهی شیخ احمد جام"
+  ]
+}

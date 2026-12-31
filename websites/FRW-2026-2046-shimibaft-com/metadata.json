@@ -1,0 +1,45 @@
+{
+  "id": "FRW-2026-2046",
+  "title": "Shimi Baft Petrochemical (پتروشیمی شیمی بافت) — NOT a textile handweaver (name-only match)",
+  "title_fa": "شرکت پتروشیمی شیمی بافت — مرتبط با نساجی دستباف نیست",
+  "type": "website_snapshot",
+  "category": "company-brand",
+  "language": "fa",
+  "source_url": "https://shimibaft.com/en/introduction-of-products/",
+  "source_name": "shimibaft.com",
+  "source_platform": "shimibaft.com",
+  "author": "",
+  "publisher": "shimibaft.com",
+  "entity_name": "شرکت پتروشیمی شیمی بافت",
+  "entity_type": "company",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© shimibaft.com — recorded for research",
+  "redistributable": false,
+  "tags": [
+    "petrochemical",
+    "false-positive",
+    "not-textile"
+  ],
+  "description": "Despite 'baft' (weave) in its name, Shimi Baft is a petrochemical company (est. 1373/1994): Iran's second MTBE producer, sole Raffinate-II producer and only Middle-East MEK maker — recorded as a false positive for the textile supply chain.",
+  "stored_path": "websites/FRW-2026-2046-shimibaft-com/notes.md",
+  "collected_by": "Derogaramin",
+  "access": "snippet-only",
+  "price": null,
+  "currency": "IRT",
+  "location": "تهران (دفتر) / ماهشهر (کارخانه)",
+  "contact_info": {
+    "phone": [
+      "021-88676814",
+      "061-52117392"
+    ],
+    "email": [
+      "info@shimibaft.com"
+    ]
+  },
+  "notes": "URL geo-blocked from sandbox (connection time out); facts from search snippets of shimibaft.com/en and /introduction-of-products. Included for honesty: this is what the URL actually is. Units 1&2: 45,000 t/y MTBE each (1381/1385).",
+  "quote": "Iran's second MTBE producer, sole producer of Raffinate II and the only MEK manufacturer in the Middle East",
+  "summary_fa": "شرکت پتروشیمی شیمی بافت به‌رغم نام «بافت»، تولیدکننده MTBE و MEK پتروشیمی است و به بافندگی دستباف مربوط نمی‌شود.",
+  "related_entities": []
+}

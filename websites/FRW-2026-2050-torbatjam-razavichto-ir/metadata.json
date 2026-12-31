@@ -1,0 +1,46 @@
+{
+  "id": "FRW-2026-2050",
+  "title": "Torbat Jam Cultural Heritage office site (razavichto) — Handicrafts page unreachable",
+  "title_fa": "سایت اداره میراث فرهنگی تربت جام — صفحه صنایع دستی در دسترس نیست",
+  "type": "website_snapshot",
+  "category": "website-blog",
+  "language": "fa",
+  "source_url": "https://torbatjam.razavichto.ir/Handicrafts%20Torbatejam.aspx",
+  "source_name": "torbatjam.razavichto.ir",
+  "source_platform": "torbatjam.razavichto.ir",
+  "author": "",
+  "publisher": "torbatjam.razavichto.ir",
+  "entity_name": "اداره میراث فرهنگی، صنایع دستی و گردشگری تربت جام",
+  "entity_type": "institution",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© torbatjam.razavichto.ir — recorded for research",
+  "redistributable": false,
+  "tags": [
+    "government",
+    "cultural-heritage",
+    "torbat-jam",
+    "official",
+    "dead-dns"
+  ],
+  "description": "The official Cultural Heritage, Handicrafts & Tourism office page for Torbat Jam (Khorasan Razavi directorate sub-site) — its Handicrafts page could not be reached (DNS SERVFAIL: the razavichto.ir nameservers do not answer); office contact details captured from directory snippets.",
+  "stored_path": "websites/FRW-2026-2050-torbatjam-razavichto-ir/notes.md",
+  "collected_by": "Derogaramin",
+  "access": "blocked",
+  "price": null,
+  "currency": "IRT",
+  "location": "تربت جام، بلوار امام خمینی، خیابان بهشتی، خیابان کوثری",
+  "contact_info": {
+    "phone": [
+      "05152524790"
+    ],
+    "address": "تربت جام، بلوار امام خمینی، خیابان بهشتی، خیابان کوثری"
+  },
+  "notes": "Both torbatjam.razavichto.ir and razavichto.ir return SERVFAIL via Google and Cloudflare DoH — broken/delegated nameservers, likely reachable only from Iranian networks. Directory snippets (Balad, mindtrip) give the office address and phone 05152524790, hours ~7:30–14 (Sun–Wed pattern). Public statements by the office head (press, found via search) cite 1,600+ active weavers in Torbat Jam county and national-registration moves for the بزد village فرت‌بافی — but the Handicrafts page itself remains unfetchable.",
+  "quote": "",
+  "summary_fa": "سایت رسمی اداره میراث فرهنگی، صنایع دستی و گردشگری تربت جام؛ صفحه صنایع دستی قابل دریافت نبود (DNS SERVFAIL) و مشخصات اداره از قطعات راهنما ثبت شد.",
+  "related_entities": [
+    "شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام"
+  ]
+}

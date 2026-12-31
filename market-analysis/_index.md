@@ -15,6 +15,7 @@
 | [2026-12-opportunities.md](reports/2026-12-opportunities.md) | ۱۰ فرصت رتبه‌بندی‌شده + ۳ فرصت شخصی صاحب مخزن |
 | [2026-12-threats.md](reports/2026-12-threats.md) | ۶ تهدید سیستمی مستند + ریسک‌های غیرمستقیم |
 | [2026-12-recommendations.md](reports/2026-12-recommendations.md) | ۱۰ پیشنهاد راهبردی + نقشه راه ۹۰ روزه |
+| [2027-01-wave2-findings.md](reports/2027-01-wave2-findings.md) | یافته‌های موج دوم: قیمت دار، حریر پشته، زنجیره تأمین، رجیستری ۹۴۹نفره، چهره‌ها |
 
 ## charts/
 

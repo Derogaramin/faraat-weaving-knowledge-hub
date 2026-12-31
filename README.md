@@ -72,28 +72,30 @@ This is a **non-exhaustive** list. The AI agent is expected to **discover additi
 
 ```
 faraat-weaving-knowledge-hub/
-├── docs/                  # Documents, articles, reports, theses
-├── data/                  # Structured datasets (CSV, JSON, etc.)
-├── images/                # Photographs and visual materials
+├── docs/                  # Documents, articles, reports (primary-sources/, academic-papers/, files/)
+├── data/                  # Structured datasets + artisan-registry/ (949-person merged registry)
+├── images/                # Photographs (har-sweep/ 649 images, article-photos/ with captions, product-photos/)
+├── faces/                 # Face archive: crops/ (111 VLM-verified faces), _index.md, privacy protocol
 ├── audio/                 # Podcasts, radio, interviews
-├── video/                 # Documentaries, clips, Aparat/YouTube downloads
+├── video/                 # Aparat archive: 60 catalogued videos, files/ (45 downloaded MP4s), screenshots/
 ├── references/            # Bibliographies and citation lists
-├── glossary/              # Terminology and definitions
+├── glossary/              # Terminology and definitions (26 sourced terms)
 ├── maps/                  # Geographic and distribution data
-├── artisans/              # Profiles of artisans, workshops, cooperatives
-├── companies/             # Profiles of companies, brands, producers, retailers
-├── competitors/           # Competitor tracking (products, pricing, positioning)
-├── advertisements/        # Ads archive (print, digital, social, marketplace)
+├── artisans/              # Artisan profiles + 12 verified biographies (skills-based pipeline)
+├── companies/             # Companies, brands, producers, retailers
+├── competitors/           # 9 competitor profiles with SWOT + comparison matrix
+├── advertisements/        # Ads archive (41 records from captured promotional copy)
 ├── products/              # Product catalogs, images, specs, prices
 ├── social-media/          # Archived social media pages and posts
 ├── websites/              # Archived websites and blogs (snapshots)
-├── marketplaces/          # Marketplace listings (Digikala, Basalam, Torob, ...)
+├── marketplaces/          # Marketplace listings (Basalam, Esam, Digikala, ...)
 ├── pricing/               # Price tracking data over time
-├── news/                  # Archived news articles (with source + date)
-├── market-analysis/       # Analysis reports, summaries, insights
-├── metadata/              # Schema, data dictionaries, provenance
+├── news/                  # Archived news articles (with source + date + screenshots)
+├── market-analysis/       # 11 analytical reports + charts
+├── skills/                # Owner-provided skills: ai-book-orchestration, biography-researcher-writer
+├── metadata/              # Schema, catalog (258 items), manifests, provenance
 ├── sources/               # Source registry (see SOURCES.md)
-├── scripts/               # Harvesting and validation scripts
+├── scripts/               # Harvesting, intake, face-detection and validation scripts
 ├── ETHICS.md              # Ethical and legal statement
 ├── CITATION.cff           # Citation metadata
 ├── CONTRIBUTING.md

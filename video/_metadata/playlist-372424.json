@@ -1,0 +1,44 @@
+{
+ "retrieved": "2026-12-31",
+ "method": "headless browser (agent-browser) page read + DOM extraction; SPA page, API endpoint unavailable",
+ "url": "https://www.aparat.com/playlist/372424/",
+ "title": "فرت بافی",
+ "description": "فرت بافی یا پارچه‌ بافی سنتی، یکی از انواع صنایع دستی در شاخه دستبافته‌ ها است. در این مجموعه آموزشی 5 قسمتی می‌توانید این هنر را یاد بگیرید و از آن کسب در آمد کنید.",
+ "channel": "سامانه جامع خدمات کسب و کار پیشه",
+ "channel_username": "Pishe",
+ "visibility": "عمومی",
+ "total_views": "31.3 هزار بازدید کل",
+ "video_count": 5,
+ "members": [
+  {
+   "uid": "0PtGb",
+   "title": "آموزش بافت فرت - قسمت اول",
+   "duration": "27:45",
+   "views": "8 هزار"
+  },
+  {
+   "uid": "k247muw",
+   "title": "آموزش فرت بافی - قسمت دوم",
+   "duration": "31:25",
+   "views": "4.6 هزار"
+  },
+  {
+   "uid": "c34352b",
+   "title": "آموزش فرت بافی - قسمت سوم",
+   "duration": "33:06",
+   "views": "7.4 هزار"
+  },
+  {
+   "uid": "UfZil",
+   "title": "آموزش فرت بافی- قسمت چهارم",
+   "duration": "28:06",
+   "views": "5.2 هزار"
+  },
+  {
+   "uid": "c33y84a",
+   "title": "آموزش فرت بافی- قسمت پنجم",
+   "duration": "17:14",
+   "views": "6 هزار"
+  }
+ ]
+}

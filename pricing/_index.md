@@ -4,7 +4,7 @@
 
 | ID | Title | Source | Entity | File |
 |---|---|---|---|---|
-| — | 13 price records | market sweep |  | [_price-history.csv](pricing/_price-history.csv) |
+| — | 32 price records | market sweep |  | [_price-history.csv](pricing/_price-history.csv) |
 
 ---
 *Maintained by [Amin Derogar](https://github.com/Derogaramin) — Faraat Weaving Knowledge Hub*

@@ -1,6 +1,6 @@
 # Index — products
 
-> 15 items. Maintained by [Amin Derogar](https://github.com/Derogaramin).
+> 31 items. Maintained by [Amin Derogar](https://github.com/Derogaramin).
 
 | ID | Title | Source | Entity | File |
 |---|---|---|---|---|
@@ -19,6 +19,22 @@
 | FRW-2026-2014 | فروشگاه فرت تربت جام (بلاد) | Balad | فروشگاه فرت تربت جام | [FRW-2026-2014-physical-shop-faraat-torbat-jam-on-balad-directo.md](products/FRW-2026-2014-physical-shop-faraat-torbat-jam-on-balad-directo.md) |
 | FRW-2026-2015 | هسته فریت مدل TRF-10m بسته 16 عددی | Digikala | دیجی‌کالا (فروشندگان بازارکالا) | [FRW-2026-2015-ferrite-core-trf-10m-16-pack-digikala-search.md](products/FRW-2026-2015-ferrite-core-trf-10m-16-pack-digikala-search.md) |
 | FRW-2026-2018 | جَلَک جام — تولیدکننده حوله‌های نخی دستبافت فرت بافی | Threads (via web search snippet) | جَلَک جام (tajifar_jam) | [FRW-2026-2018-producer-jalak-jam-handwoven-faraat-cotton-towel.md](products/FRW-2026-2018-producer-jalak-jam-handwoven-faraat-cotton-towel.md) |
+| FRW-2026-2019 | حوله حمام رنگی | Basalam | دستبافته‌های حریر پشته (Basalam vendor harirposhtehir, id 268871) | [FRW-2026-2019-handwoven-bath-towel-200x115-viscose-harir-posht.md](products/FRW-2026-2019-handwoven-bath-towel-200x115-viscose-harir-posht.md) |
+| FRW-2026-2020 | حوله آشپزخانه | Basalam | محصولات کوهستان سوران (Basalam vendor labani_kuhestan, id 88797) | [FRW-2026-2020-handwoven-cotton-kitchen-towel-92x52-souran-kouh.md](products/FRW-2026-2020-handwoven-cotton-kitchen-towel-92x52-souran-kouh.md) |
+| FRW-2026-2021 | حوله حمام | Basalam | بهین بافت کویر (Basalam vendor rismalleh, id 112093) | [FRW-2026-2021-handwoven-cotton-bath-towel-110x200-behin-baft-k.md](products/FRW-2026-2021-handwoven-cotton-bath-towel-110x200-behin-baft-k.md) |
+| FRW-2026-2022 | حوله مناسب برای موهای شما | Basalam | بهین بافت کویر (Basalam vendor rismalleh, id 112093) | [FRW-2026-2022-handwoven-cotton-towel-for-hair-60x90-behin-baft.md](products/FRW-2026-2022-handwoven-cotton-towel-for-hair-60x90-behin-baft.md) |
+| FRW-2026-2023 | حوله های دست بافت دست و صورت گروه نساجی سنتی جلک | Basalam | گروه نساجی سنتی جلک شهرستان نهبندان (Basalam vendor handicrafts_jalak, id 110320) | [FRW-2026-2023-handwoven-hand-face-towels-jalak-traditional-tex.md](products/FRW-2026-2023-handwoven-hand-face-towels-jalak-traditional-tex.md) |
+| FRW-2026-2024 | دستمال رنگی | Basalam | Galeri narmine (Basalam vendor galeri_narmine, id 114942) | [FRW-2026-2024-handwoven-cotton-multi-purpose-cloth-70x40-galer.md](products/FRW-2026-2024-handwoven-cotton-multi-purpose-cloth-70x40-galer.md) |
+| FRW-2026-2025 | دستمال آشپزخانه نانو دورو ضخیم 5 جین 12 عددی | Basalam | خواروبار فروشی رشیدی (Basalam vendor banehkala2000, id 40043) | [FRW-2026-2025-factory-nano-kitchen-towels-pack-of-12-not-handw.md](products/FRW-2026-2025-factory-nano-kitchen-towels-pack-of-12-not-handw.md) |
+| FRW-2026-2026 | حوله حمام بزرگ نخی  | Basalam | منسوجات یزد آنا (Basalam vendor hole_milani, id 531525) | [FRW-2026-2026-large-cotton-bath-towel-traditional-yazd-design-.md](products/FRW-2026-2026-large-cotton-bath-towel-traditional-yazd-design-.md) |
+| FRW-2026-2027 | دستمال و حوله دستبافت — دسته‌بندی دیجی‌کالا | Digikala | Digikala (marketplace category) | [FRW-2026-2027-digikala-category-handmade-towels-80-products.md](products/FRW-2026-2027-digikala-category-handmade-towels-80-products.md) |
+| FRW-2026-2028 | بازارچه‌های تربت جام — بهترینو | Behtarino | Behtarino (local business directory) | [FRW-2026-2028-behtarino-directory-for-torbat-jam-geo-blocked-s.md](products/FRW-2026-2028-behtarino-directory-for-torbat-jam-geo-blocked-s.md) |
+| FRW-2026-2030 | مراکز خرید تربت جام — دسته‌بندی بلد | Balad (نقشه و مسیریاب بلد) | Balad (map directory) | [FRW-2026-2030-balad-category-shopping-centers-of-torbat-jam-14.md](products/FRW-2026-2030-balad-category-shopping-centers-of-torbat-jam-14.md) |
+| FRW-2026-2032 | بانک اطلاعاتی اصناف و مشاغل تربت جام — صنف آی‌آر | Senf.ir | Senf.ir (بانک اطلاعات اصناف ایران) | [FRW-2026-2032-senf-ir-guild-business-database-torbat-jam-21-91.md](products/FRW-2026-2032-senf-ir-guild-business-database-torbat-jam-21-91.md) |
+| FRW-2026-2034 | نقشه شیپ فایل گشت کدپستی شهر تربت جام — شهرنگار | Shahrnegar (شهرنگار) | Shahrnegar (GIS data shop) | [FRW-2026-2034-torbat-jam-postal-district-gis-shapefile-shahrne.md](products/FRW-2026-2034-torbat-jam-postal-district-gis-shapefile-shahrne.md) |
+| FRW-2026-2043 | سوماک — تولیدکننده دستگاه بافت پارچه، چله‌کشی، شانه بافت و ماکو | soomak.com | سوماک (Soomak) | [FRW-2026-2043-soomak-handweaving-looms-warping-machines-combs-.md](products/FRW-2026-2043-soomak-handweaving-looms-warping-machines-combs-.md) |
+| FRW-2026-2048 | بافندگی ابراهیمی یزد — تولیدکننده حوله یزدی، تن‌پوش و شمد | ebrahimico.com | بافندگی ابراهیمی یزد | [FRW-2026-2048-ebrahimi-yazd-weaving-traditional-yazd-towel-shm.md](products/FRW-2026-2048-ebrahimi-yazd-weaving-traditional-yazd-towel-shm.md) |
+| FRW-2026-2062 | غرفه باسلام «faraat» — شرکت تعاونی نقشینه بافت تربت جام | Basalam | شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام | [FRW-2026-2062-basalam-storefront-faraat-of-the-naghshineh-baft.md](products/FRW-2026-2062-basalam-storefront-faraat-of-the-naghshineh-baft.md) |
 
 ---
 *Maintained by [Amin Derogar](https://github.com/Derogaramin) — Faraat Weaving Knowledge Hub*

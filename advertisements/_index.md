@@ -1,6 +1,6 @@
 # Index — advertisements
 
-> 18 items. Maintained by [Amin Derogar](https://github.com/Derogaramin).
+> 41 items. Maintained by [Amin Derogar](https://github.com/Derogaramin).
 
 | ID | Title | Source | Entity | File |
 |---|---|---|---|---|
@@ -22,6 +22,29 @@
 | FRW-2026-9016 | unknown (reel author) — social-media | instagram | unknown (reel author) | [FRW-2026-9016-unknown-reel-author.md](advertisements/social-media/FRW-2026-9016-unknown-reel-author.md) |
 | FRW-2026-9017 | unknown (course organizer) — social-media | instagram | unknown (course organizer) | [FRW-2026-9017-unknown-course-organizer.md](advertisements/social-media/FRW-2026-9017-unknown-course-organizer.md) |
 | FRW-2026-9018 | وزارت میراث فرهنگی، گردشگری و صنایع دستی — social-media | aparat | وزارت میراث فرهنگی، گردشگری و صنایع دستی | [FRW-2026-9018-item.md](advertisements/social-media/FRW-2026-9018-item.md) |
+| FRW-2026-9019 | دستبافته‌های حریر پشته (Basalam vendor harirposhtehir, id 268871) — marketplace | Basalam | دستبافته‌های حریر پشته (Basalam vendor harirposhtehir, id 268871) | [FRW-2026-9019-basalam-vendor-harirposhtehir-id-268871.md](advertisements/marketplace/FRW-2026-9019-basalam-vendor-harirposhtehir-id-268871.md) |
+| FRW-2026-9020 | محصولات کوهستان سوران (Basalam vendor labani_kuhestan, id 88797) — marketplace | Basalam | محصولات کوهستان سوران (Basalam vendor labani_kuhestan, id 88797) | [FRW-2026-9020-basalam-vendor-labani-kuhestan-id-88797.md](advertisements/marketplace/FRW-2026-9020-basalam-vendor-labani-kuhestan-id-88797.md) |
+| FRW-2026-9021 | بهین بافت کویر (Basalam vendor rismalleh, id 112093) — marketplace | Basalam | بهین بافت کویر (Basalam vendor rismalleh, id 112093) | [FRW-2026-9021-basalam-vendor-rismalleh-id-112093.md](advertisements/marketplace/FRW-2026-9021-basalam-vendor-rismalleh-id-112093.md) |
+| FRW-2026-9022 | بهین بافت کویر (Basalam vendor rismalleh, id 112093) — marketplace | Basalam | بهین بافت کویر (Basalam vendor rismalleh, id 112093) | [FRW-2026-9022-basalam-vendor-rismalleh-id-112093.md](advertisements/marketplace/FRW-2026-9022-basalam-vendor-rismalleh-id-112093.md) |
+| FRW-2026-9023 | گروه نساجی سنتی جلک شهرستان نهبندان (Basalam vendor handicrafts_jalak, id 110320) — marketplace | Basalam | گروه نساجی سنتی جلک شهرستان نهبندان (Basalam vendor handicrafts_jalak, id 110320) | [FRW-2026-9023-basalam-vendor-handicrafts-jalak-id-110320.md](advertisements/marketplace/FRW-2026-9023-basalam-vendor-handicrafts-jalak-id-110320.md) |
+| FRW-2026-9024 | Galeri narmine (Basalam vendor galeri_narmine, id 114942) — marketplace | Basalam | Galeri narmine (Basalam vendor galeri_narmine, id 114942) | [FRW-2026-9024-galeri-narmine-basalam-vendor-galeri-narmine-id-.md](advertisements/marketplace/FRW-2026-9024-galeri-narmine-basalam-vendor-galeri-narmine-id-.md) |
+| FRW-2026-9025 | خواروبار فروشی رشیدی (Basalam vendor banehkala2000, id 40043) — marketplace | Basalam | خواروبار فروشی رشیدی (Basalam vendor banehkala2000, id 40043) | [FRW-2026-9025-basalam-vendor-banehkala2000-id-40043.md](advertisements/marketplace/FRW-2026-9025-basalam-vendor-banehkala2000-id-40043.md) |
+| FRW-2026-9026 | منسوجات یزد آنا (Basalam vendor hole_milani, id 531525) — marketplace | Basalam | منسوجات یزد آنا (Basalam vendor hole_milani, id 531525) | [FRW-2026-9026-basalam-vendor-hole-milani-id-531525.md](advertisements/marketplace/FRW-2026-9026-basalam-vendor-hole-milani-id-531525.md) |
+| FRW-2026-9027 | Digikala (marketplace category) — marketplace | Digikala | Digikala (marketplace category) | [FRW-2026-9027-digikala-marketplace-category.md](advertisements/marketplace/FRW-2026-9027-digikala-marketplace-category.md) |
+| FRW-2026-9028 | Senf.ir (بانک اطلاعات اصناف ایران) — marketplace | Senf.ir | Senf.ir (بانک اطلاعات اصناف ایران) | [FRW-2026-9028-senf-ir.md](advertisements/marketplace/FRW-2026-9028-senf-ir.md) |
+| FRW-2026-9029 | Shahrnegar (GIS data shop) — marketplace | Shahrnegar | Shahrnegar (GIS data shop) | [FRW-2026-9029-shahrnegar-gis-data-shop.md](advertisements/marketplace/FRW-2026-9029-shahrnegar-gis-data-shop.md) |
+| FRW-2026-9030 | سوماک (Soomak) — marketplace | soomak.com | سوماک (Soomak) | [FRW-2026-9030-soomak.md](advertisements/marketplace/FRW-2026-9030-soomak.md) |
+| FRW-2026-9031 | بافندگی ابراهیمی یزد — marketplace | ebrahimico.com | بافندگی ابراهیمی یزد | [FRW-2026-9031-item.md](advertisements/marketplace/FRW-2026-9031-item.md) |
+| FRW-2026-9032 | بافندگی ابراهیمی یزد — social-media | Eitaa | بافندگی ابراهیمی یزد | [FRW-2026-9032-item.md](advertisements/social-media/FRW-2026-9032-item.md) |
+| FRW-2026-9033 | صنایع دستی حریر پشته — social-media | Rubika | صنایع دستی حریر پشته | [FRW-2026-9033-item.md](advertisements/social-media/FRW-2026-9033-item.md) |
+| FRW-2026-9034 | دستبافته‌های حریر پشته — social-media | YouTube | دستبافته‌های حریر پشته | [FRW-2026-9034-item.md](advertisements/social-media/FRW-2026-9034-item.md) |
+| FRW-2026-9035 | sivard_loom (سیورد) — social-media | Instagram | sivard_loom (سیورد) | [FRW-2026-9035-sivard-loom.md](advertisements/social-media/FRW-2026-9035-sivard-loom.md) |
+| FRW-2026-9036 | دستبافته‌های حریر پشته — social-media | Instagram | دستبافته‌های حریر پشته | [FRW-2026-9036-item.md](advertisements/social-media/FRW-2026-9036-item.md) |
+| FRW-2026-9037 | rokh.artspace — social-media | Instagram | rokh.artspace | [FRW-2026-9037-rokh-artspace.md](advertisements/social-media/FRW-2026-9037-rokh-artspace.md) |
+| FRW-2026-9038 | شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام — social-media | Instagram | شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام | [FRW-2026-9038-item.md](advertisements/social-media/FRW-2026-9038-item.md) |
+| FRW-2026-9039 | شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام — social-media | Instagram | شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام | [FRW-2026-9039-item.md](advertisements/social-media/FRW-2026-9039-item.md) |
+| FRW-2026-9040 | شرکت نقشینه بافت گرمسار — social-media | Instagram | شرکت نقشینه بافت گرمسار | [FRW-2026-9040-item.md](advertisements/social-media/FRW-2026-9040-item.md) |
+| FRW-2026-9041 | شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام — marketplace | Basalam | شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام | [FRW-2026-9041-item.md](advertisements/marketplace/FRW-2026-9041-item.md) |
 
 ---
 *Maintained by [Amin Derogar](https://github.com/Derogaramin) — Faraat Weaving Knowledge Hub*

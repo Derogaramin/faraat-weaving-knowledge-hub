@@ -1,9 +1,12 @@
 # Index — companies
 
-> 12 items. Maintained by [Amin Derogar](https://github.com/Derogaramin).
+> 15 items. Maintained by [Amin Derogar](https://github.com/Derogaramin).
 
 | ID | Title | Source | Entity | File |
 |---|---|---|---|---|
+| FRW-2026-2029 | فروشگاه حریر پشته — تایباد، روستای پشته | Balad (نقشه و مسیریاب بلد) | فروشگاه حریر پشته | [profile.md](companies/FRW-2026-2029/profile.md) |
+| FRW-2026-2031 | شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام — بلد | Balad (نقشه و مسیریاب بلد) | شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام | [profile.md](companies/FRW-2026-2031/profile.md) |
+| FRW-2026-2033 | شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام — رسمیو | Rasmio (رسمیو) | شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام | [profile.md](companies/FRW-2026-2033/profile.md) |
 | FRW-2026-3101 | شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام | تعاونکده (Taavonkadeh) | شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام | [profile.md](companies/FRW-2026-3101/profile.md) |
 | FRW-2026-3102 | فروشگاه فرت تربت جام (اثبات بلد، میدان قدس) | نقشه بلد (Balad) | فروشگاه فرت تربت جام | [profile.md](companies/FRW-2026-3102/profile.md) |
 | FRW-2026-3103 | مجموعه آبگینه جام، تولیدکننده دست‌بافته‌های تربت جام | Aparat / rugsnet.ir network | مجموعه آبگینه جام | [profile.md](companies/FRW-2026-3103/profile.md) |

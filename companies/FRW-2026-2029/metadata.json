@@ -1,0 +1,42 @@
+{
+  "id": "FRW-2026-2029",
+  "title": "Harir Poshte shop & workshop (Balad listing) — Poshte village, Taybad",
+  "title_fa": "فروشگاه حریر پشته — تایباد، روستای پشته",
+  "type": "company_profile",
+  "category": "company-brand",
+  "language": "fa",
+  "source_url": "https://balad.ir/p/%D9%81%D8%B1%D9%88%D8%B4%DA%AF%D8%A7%D9%87-%D8%AD%D8%B1%DB%8C%D8%B2-%D9%BE%D8%B4%D8%AA%D9%87_homecraft-workshop-3IsOVIz3tiRjnE",
+  "source_name": "Balad (نقشه و مسیریاب بلد)",
+  "source_platform": "Balad",
+  "author": "",
+  "publisher": "Balad (نقشه و مسیریاب بلد)",
+  "entity_name": "فروشگاه حریر پشته",
+  "entity_type": "workshop",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© Balad (نقشه و مسیریاب بلد) — recorded for research",
+  "redistributable": false,
+  "tags": [
+    "workshop",
+    "balad",
+    "taybad",
+    "poshte",
+    "physical-shop"
+  ],
+  "description": "Balad map listing for the Harir Poshte handicraft workshop/shop in Poshte village, Taybad (category: کارگاه صنایع دستی و هنر) — the physical base of the Harir Poshte handweaving collection.",
+  "stored_path": "companies/FRW-2026-2029/profile.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "IRT",
+  "location": "خراسان رضوی، تایباد، روستای پشته",
+  "contact_info": {},
+  "notes": "Balad category 'کارگاه صنایع دستی و هنر'. JSON-LD breadcrumb oddly shows 'مشهد ریزه' (likely a Balad data quirk); address field reads خراسان رضوی تایباد روستای پشته. No phone displayed on page.",
+  "quote": "کارگاه صنایع دستی و هنر",
+  "summary_fa": "مورد بلد برای کارگاه صنایع دستی و هنر «فروشگاه حریر پشته» در روستای پشته تایباد؛ پایگاه فیزیکی مجموعه حریر پشته.",
+  "related_entities": [
+    "دستبافته‌های حریر پشته",
+    "صنایع دستی حریر پشته (روبیکا)"
+  ]
+}

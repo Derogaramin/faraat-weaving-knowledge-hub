@@ -65,14 +65,16 @@ def norm_item(raw, area, idx):
     if not isinstance(raw, dict):
         return None, "not an object"
     src = (raw.get("source_url") or "").strip()
-    if not src or not src.startswith("http"):
+    if (not src or not src.startswith("http")) and raw.get("type") != "dataset":
         return None, "missing/invalid source_url"
     title = (raw.get("title") or raw.get("title_fa") or "").strip()
     if not title:
         return None, "missing title"
+    if raw.get("type") == "playlist":
+        raw = {**raw, "type": "video", "tags": list(raw.get("tags") or []) + ["playlist"]}
     it = dict(raw)
     it["area"] = area
-    it["_source_url"] = src
+    it["_source_url"] = src or "owner-provided (see notes)"
     it["_title"] = title
     return it, None
 
@@ -339,6 +341,16 @@ class Intake:
         self.index_row("images", it, rel)
         return rel
 
+    def emit_dataset(self, it):
+        fname = (it.get("raw_file") or "").split("/")[-1] or f"{it['id']}.csv"
+        rel = f"data/{it['id']}-{slugify(it.get('title'), 'dataset')}-{fname}"
+        src = self.work / it.get("_workdir", "") / (it.get("raw_file") or "")
+        if src.exists():
+            (REPO / rel).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy(src, REPO / rel)
+        self.index_row("data", it, rel)
+        return rel
+
     # ---------- routing ----------
     def route(self, it):
         url = it["_source_url"]
@@ -349,7 +361,9 @@ class Intake:
         self.seen_urls.add(key)
         t = it.get("type")
         cat = it.get("category")
-        if t == "news" or cat == "news-press":
+        if t == "dataset":
+            stored = self.emit_dataset(it)
+        elif t == "news" or cat == "news-press":
             stored = self.emit_news(it)
         elif t in ("product_listing", "marketplace_listing") or cat in ("marketplace", "product-catalog"):
             stored = self.emit_product(it)
@@ -444,17 +458,22 @@ class Intake:
             self.write(f"{folder}/_index.md", "\n".join(lines))
 
     def build_pricing(self):
-        src = self.work / "market" / "pricing.csv"
-        if not src.exists():
+        srcs = [self.work / "market" / "pricing.csv", self.work / "market2" / "pricing.csv"]
+        rows = []
+        for src in srcs:
+            if not src.exists():
+                continue
+            with open(src, encoding="utf-8-sig") as f:
+                for row in csv.DictReader(f):
+                    rows.append(row)
+        if not rows:
             return
         dst = REPO / "pricing" / "_price-history.csv"
         dst.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy(src, dst)
-        # snapshot per platform
-        rows = []
-        with open(src, encoding="utf-8-sig") as f:
-            for row in csv.DictReader(f):
-                rows.append(row)
+        with open(dst, "w", encoding="utf-8-sig", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
+            w.writeheader()
+            w.writerows(rows)
         byplat = {}
         for r in rows:
             byplat.setdefault(slugify(r.get("platform", "other")), []).append(r)
@@ -655,8 +674,10 @@ class Intake:
 
     # ---------- main ----------
     def run(self):
-        areas = {"news": "news", "market": "market", "entities": "entity", "heritage": "heritage"}
+        areas = {"news": "news", "market": "market", "entities": "entity", "heritage": "heritage",
+                 "aparat": "aparat", "news2": "news", "market2": "market", "biographies": "biographies"}
         all_items = []
+        raw_by_id = {}
         for folder, area in areas.items():
             f = self.work / folder / "items.json"
             if not f.exists():
@@ -672,13 +693,60 @@ class Intake:
                 if it is None:
                     self.warnings.append(f"skip {folder}[{i}]: {err}")
                     continue
+                it["_workdir"] = folder
                 all_items.append(it)
+                raw_by_id[it["id"]] = it
         self._items_market = [it for it in all_items if it.get("area") == "market"]
         for it in all_items:
             try:
                 self.route(it)
             except Exception as e:
                 self.warnings.append(f"route error {it.get('id')}: {e}")
+
+        # ---- artifact pass: screenshots, bios, video files, bulk downloads ----
+        for m in self.catalog:
+            it = raw_by_id.get(m.get("id"))
+            if not it:
+                continue
+            wd = self.work / it.get("_workdir", "")
+            sp = (it.get("screenshot_path") or "").strip()
+            if sp and (wd / sp).exists():
+                parent = Path(m["stored_path"]).parent
+                dest = (parent / "screenshot.png") if parent.name == m["id"] \
+                    else (parent / "_screenshots" / f"{m['id']}.png")
+                (REPO / dest).parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy(wd / sp, REPO / dest)
+                m["screenshot_path"] = dest.as_posix()
+            rf = (it.get("raw_file") or "").strip()
+            if it.get("area") == "biographies" and rf and (wd / rf).exists():
+                parent = Path(m["stored_path"]).parent
+                if parent.name == m["id"]:
+                    shutil.copy(wd / rf, REPO / parent / "biography.md")
+            if it.get("area") == "aparat":
+                vf = ((it.get("facts") or {}).get("extra") or {}).get("video_file") or ""
+                if vf:
+                    m["notes"] = (m.get("notes") or "") + f" | video file: video/files/{Path(vf).name}"
+        bulk = {"aparat": "video/files", "news2": "docs/files", "market2": "images/product-photos"}
+        for wdir, rel_dir in bulk.items():
+            src_dir = self.work / wdir / "downloads"
+            if src_dir.exists():
+                for f in sorted(src_dir.iterdir()):
+                    if f.is_file() and f.stat().st_size <= 50 * 1024 * 1024:
+                        (REPO / rel_dir).mkdir(parents=True, exist_ok=True)
+                        shutil.copy(f, REPO / rel_dir / f.name)
+        src_dir = self.work / "aparat" / "raw"
+        if src_dir.exists():
+            for f in sorted(src_dir.glob("*.json")):
+                if f.stat().st_size < 2_000_000:
+                    (REPO / "video" / "_metadata").mkdir(parents=True, exist_ok=True)
+                    shutil.copy(f, REPO / "video" / "_metadata" / f.name)
+        for fname, rel in [("registry-merged.csv", "data/artisan-registry/registry-merged.csv"),
+                           ("registry-stats.md", "data/artisan-registry/registry-stats.md"),
+                           ("manifest.md", "metadata/manifests/biographies.md")]:
+            src = self.work / "biographies" / fname
+            if src.exists():
+                (REPO / rel).parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy(src, REPO / rel)
         self.build_ads()
         self.build_marketplace_findings()
         self.build_pricing()

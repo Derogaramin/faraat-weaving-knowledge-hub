@@ -90,7 +90,7 @@ faraat-weaving-knowledge-hub/
 ├── marketplaces/          # Marketplace listings (Digikala, Basalam, Torob, ...)
 ├── pricing/               # Price tracking data over time
 ├── news/                  # Archived news articles (with source + date)
-├ ├── market-analysis/     # Analysis reports, summaries, insights
+├── market-analysis/       # Analysis reports, summaries, insights
 ├── metadata/              # Schema, data dictionaries, provenance
 ├── sources/               # Source registry (see SOURCES.md)
 ├── scripts/               # Harvesting and validation scripts

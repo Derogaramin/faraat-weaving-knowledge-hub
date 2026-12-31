@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Faraat Weaving Knowledge Hub – Metadata Schema",
+  "description": "Minimum metadata required for any item added to the repository.",
+  "maintainer": {
+    "name": "Amin Derogar",
+    "github": "Derogaramin",
+    "profile": "https://github.com/Derogaramin"
+  },
+  "type": "object",
+  "required": [
+    "id", "title", "type", "category", "language", "source_url",
+    "source_name", "license", "date_retrieved", "date_added",
+    "stored_path", "collected_by"
+  ],
+  "properties": {
+    "id": { "type": "string", "description": "Unique identifier (e.g., FRW-2026-0001)" },
+    "title": { "type": "string" },
+    "title_fa": { "type": "string" },
+    "type": {
+      "type": "string",
+      "enum": [
+        "document", "dataset", "image", "audio", "video",
+        "reference", "glossary", "map", "news",
+        "artisan_profile", "company_profile", "competitor_profile",
+        "advertisement", "product_listing", "social_media_post",
+        "website_snapshot", "marketplace_listing", "pricing_record",
+        "interview", "market_analysis_report", "other"
+      ]
+    },
+    "category": {
+      "type": "string",
+      "description": "Classification taxonomy (see section 7.4)",
+      "enum": [
+        "heritage-research",
+        "artisan-community",
+        "company-brand",
+        "competitor",
+        "advertising",
+        "product-catalog",
+        "social-media",
+        "website-blog",
+        "marketplace",
+        "pricing",
+        "news-press",
+        "video-audio",
+        "map-geo",
+        "market-analysis",
+        "other"
+      ]
+    },
+    "language": { "type": "string", "enum": ["fa", "en", "multi"] },
+    "source_url": { "type": "string", "format": "uri" },
+    "source_name": { "type": "string" },
+    "source_platform": {
+      "type": "string",
+      "description": "e.g., IRNA, Aparat, Instagram, Digikala, Basalam, personal blog"
+    },
+    "author": { "type": "string" },
+    "publisher": { "type": "string" },
+    "entity_name": {
+      "type": "string",
+      "description": "Artisan, company, brand, or competitor name this item relates to"
+    },
+    "entity_type": {
+      "type": "string",
+      "enum": ["artisan", "workshop", "cooperative", "company", "brand", "retailer", "exporter", "competitor", "institution", "unknown"]
+    },
+    "date_created": { "type": "string", "format": "date" },
+    "date_retrieved": { "type": "string", "format": "date" },
+    "date_added": { "type": "string", "format": "date" },
+    "license": { "type": "string" },
+    "redistributable": { "type": "boolean" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "description": { "type": "string" },
+    "stored_path": { "type": "string" },
+    "checksum_sha256": { "type": "string" },
+    "collected_by": { "type": "string", "description": "GitHub username of collector" },
+    "screenshot_path": { "type": "string", "description": "Path to screenshot if applicable" },
+    "price": { "type": "number" },
+    "currency": { "type": "string" },
+    "contact_info": { "type": "object", "description": "Publicly available contact info" },
+    "location": { "type": "string" },
+    "language_original": { "type": "string" },
+    "translation": { "type": "string" },
+    "notes": { "type": "string" }
+  }
+}

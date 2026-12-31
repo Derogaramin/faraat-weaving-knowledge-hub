@@ -1,0 +1,44 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Temporary
+*.tmp
+*.bak
+*~
+.cache/
+
+# Large media temporary downloads
+*.part
+*.crdownload
+*.download
+
+# Sensitive — NEVER commit tokens or credentials
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+cookies.txt
+cookies.json
+token
+token.txt
+*.token
+access_token*

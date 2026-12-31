@@ -1,0 +1,27 @@
+# Git LFS tracking rules (per project specification, section 4.9)
+#
+# NOTE (2026-12-31): The LFS patterns below are intentionally kept COMMENTED OUT
+# until git-lfs is installed on the working machine and large media files are
+# actually added. Rationale: the files currently stored in this repository are
+# lightweight text/images that plain git handles well, and active LFS filters
+# would break `git add` on machines without git-lfs (and consume the free 1 GB
+# LFS quota).
+#
+# To enable LFS later:
+#   1. Install git-lfs and run:  git lfs install
+#   2. Uncomment the lines below
+#   3. Run:  git add .gitattributes --renormalize .
+#
+# audio/** filter=lfs diff=lfs merge=lfs -text
+# video/** filter=lfs diff=lfs merge=lfs -text
+# images/** filter=lfs diff=lfs merge=lfs -text
+# *.pdf filter=lfs diff=lfs merge=lfs -text
+# *.zip filter=lfs diff=lfs merge=lfs -text
+# *.mp3 filter=lfs diff=lfs merge=lfs -text
+# *.mp4 filter=lfs diff=lfs merge=lfs -text
+# *.wav filter=lfs diff=lfs merge=lfs -text
+# *.png filter=lfs diff=lfs merge=lfs -text
+# *.jpg filter=lfs diff=lfs merge=lfs -text
+# *.jpeg filter=lfs diff=lfs merge=lfs -text
+# *.webp filter=lfs diff=lfs merge=lfs -text
+# *.html filter=lfs diff=lfs merge=lfs -text

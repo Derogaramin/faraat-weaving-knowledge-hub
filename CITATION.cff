@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this repository in your research, please cite it as below."
+title: "Faraat Weaving Knowledge Hub"
+abstract: "A curated, offline-accessible knowledge hub, research archive, and market-intelligence resource for Faraat weaving and traditional textiles of Torbat Jam, Iran."
+type: dataset
+authors:
+  - family-names: "Derogar"
+    given-names: "Amin"
+    alias: "Derogaramin"
+    website: "https://github.com/Derogaramin"
+repository-code: "https://github.com/Derogaramin/faraat-weaving-knowledge-hub"
+license: CC-BY-4.0
+keywords:
+  - faraat-weaving
+  - traditional-textile
+  - torbat-jam
+  - cultural-heritage
+  - research-data
+  - market-intelligence
+version: 1.0.0
+date-released: "2026-12-31"

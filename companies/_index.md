@@ -1,6 +1,6 @@
 # Index — companies
 
-> 15 items. Maintained by [Amin Derogar](https://github.com/Derogaramin).
+> 24 items. Maintained by [Amin Derogar](https://github.com/Derogaramin).
 
 | ID | Title | Source | Entity | File |
 |---|---|---|---|---|
@@ -18,6 +18,15 @@
 | FRW-2026-3109 | صنایع نساجی نقشینه بافت | Search snippet of naghshinehtextile.com | صنایع نساجی نقشینه بافت | [profile.md](companies/FRW-2026-3109/profile.md) |
 | FRW-2026-3110 | کارگاه فرت‌بافی روستای ایور (کوهسرخ) | Aparat / خراسان آنلاین | کارگاه فرت‌بافی روستای ایور | [profile.md](companies/FRW-2026-3110/profile.md) |
 | FRW-2026-3111 | فروشگاه هوگون — فروشنده منسوجات دستباف و دستگاه فرت‌بافی | Hogon Shop (hogonshop.ir) | فروشگاه هوگون | [profile.md](companies/FRW-2026-3111/profile.md) |
+| FRW-2026-7001 | غرفه صنایع دست بافت فرت بافی باسلام — نیشابور | Basalam storefront | صنایع دست بافت فرت بافی | [profile.md](companies/FRW-2026-7001/profile.md) |
+| FRW-2026-7004 | صنایع دستی پریوا باسلام — تربت جام | Basalam storefront | صنایع دستی پریوا | [profile.md](companies/FRW-2026-7004/profile.md) |
+| FRW-2026-7006 | محصولات فرت بافی باسلام — تربت حیدریه | Basalam storefront | محصولات فرت بافی | [profile.md](companies/FRW-2026-7006/profile.md) |
+| FRW-2026-7026 | بازرگانی ناظمی — بازار نخ و الیاف ایران (iranyarn.ir) | iranyarn.ir | گروه بازرگانی بازار نخ و الیاف ایران (بازرگانی ناظمی) | [profile.md](companies/FRW-2026-7026/profile.md) |
+| FRW-2026-7027 | فور پیلارز — واردکننده مواد اولیه منسوجات (صفحه نخ ویسکوز، مسدود) | Four Pillars Co. | فور پیلارز | [profile.md](companies/FRW-2026-7027/profile.md) |
+| FRW-2026-7044 | غرفه ماکوبافت باسلام — کارگاه دستباف اسفراین، ۷۳ محصول | Basalam storefront | ماکوبافت (مریم رجبی) | [profile.md](companies/FRW-2026-7044/profile.md) |
+| FRW-2026-7047 | فروشگاه صنایع دستی کهرمان باسلام — تربت جام، فاطمه رمضانی | Basalam storefront | فروشگاه صنایع دستی کهرمان | [profile.md](companies/FRW-2026-7047/profile.md) |
+| FRW-2026-7049 | غرفه مهربافت (nakoodak) باسلام — بشرویه، حوله‌های دستباف و احرامی | Basalam storefront | مهربافت (نرگس) | [profile.md](companies/FRW-2026-7049/profile.md) |
+| FRW-2026-7060 | نوید بافت چهلستون — تولیدکننده نخ پنبه ویسکوز اپن‌اند | xcommerce marketplace (search snippet; fetch timeout) | نوید بافت چهلستون | [profile.md](companies/FRW-2026-7060/profile.md) |
 | — | Sellers overview (market sweep) | market sweep |  | [sellers-overview.md](companies/sellers-overview.md) |
 
 ---

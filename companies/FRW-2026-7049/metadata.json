@@ -1,0 +1,46 @@
+{
+  "id": "FRW-2026-7049",
+  "title": "Basalam vendor 'مهربافت' (nakoodak) — Boshruyeh handwoven towels incl. ihram towels; Eitaa channel",
+  "title_fa": "غرفه مهربافت (nakoodak) باسلام — بشرویه، حوله‌های دستباف و احرامی",
+  "type": "company_profile",
+  "category": "company-brand",
+  "language": "fa",
+  "source_url": "https://basalam.com/nakoodak",
+  "source_name": "Basalam storefront",
+  "source_platform": "Basalam",
+  "author": "",
+  "publisher": "",
+  "entity_name": "مهربافت (نرگس)",
+  "entity_type": "workshop",
+  "date_created": null,
+  "date_retrieved": "2027-01-01",
+  "date_added": "2026-12-31",
+  "license": "© platform/seller — recorded for research",
+  "redistributable": false,
+  "tags": [
+    "nakoodak",
+    "boshruyeh",
+    "ihram-towel",
+    "handwoven-towel",
+    "eitaa",
+    "basalam",
+    "price-point"
+  ],
+  "description": "Boshruyeh (South Khorasan) handwoven-towel workshop (id 97634, owner Narges.A, created 2020-06-04, 24 products, 3,145 followers): bath/pool/hand/cleaning towels plus ihram towels for Hajj pilgrims; viscose bath towels at 13,500,000 T; runs an Eitaa channel (joinchat/781059270C0e7887d7c3).",
+  "stored_path": "companies/FRW-2026-7049/profile.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": 13500000,
+  "currency": "IRT",
+  "location": "بشرویه، خراسان جنوبی",
+  "contact_info": {
+    "eitaa": "https://eitaa.com/joinchat/781059270C0e7887d7c3"
+  },
+  "notes": "NEW — South-Khorasan handwoven-towel workshop with an Eitaa presence; brand name coincides with IG @mehrbaft.shop (Mashhad/Torbat Jam) but no verified link.",
+  "quote": "حوله احرامی: برای لحظات معنوی حضور در خانه خدا، مناسب حجاج بیت الله",
+  "summary_fa": "کارگاه دستباف بشرویه با ۲۴ محصول و ۳۱۴۵ دنبال‌کننده: حوله حمام/استخر/دست‌وصورت/تنظیف و حوله احرامی؛ حوله ویسکوز ۱۳٫۵ میلیون تومان؛ کانال ایتا دارد.",
+  "related_entities": [
+    "ماکوبافت",
+    "تولیدی صبا"
+  ]
+}

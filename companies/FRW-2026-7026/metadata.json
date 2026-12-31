@@ -1,0 +1,47 @@
+{
+  "id": "FRW-2026-7026",
+  "title": "iranyarn.ir — بازرگانی ناظمی 'Iran yarn & fibre market' viscose/cotton yarn trader",
+  "title_fa": "بازرگانی ناظمی — بازار نخ و الیاف ایران (iranyarn.ir)",
+  "type": "company_profile",
+  "category": "company-brand",
+  "language": "fa",
+  "source_url": "https://iranyarn.ir/%D9%82%DB%8C%D9%85%D8%AA-%D9%86%D8%AE-%D9%88%DB%8C%D8%B3%DA%A9%D9%88%D8%B2",
+  "source_name": "iranyarn.ir",
+  "source_platform": "iranyarn.ir",
+  "author": "",
+  "publisher": "",
+  "entity_name": "گروه بازرگانی بازار نخ و الیاف ایران (بازرگانی ناظمی)",
+  "entity_type": "company",
+  "date_created": null,
+  "date_retrieved": "2027-01-01",
+  "date_added": "2026-12-31",
+  "license": "© platform/seller — recorded for research",
+  "redistributable": false,
+  "tags": [
+    "iranyarn",
+    "yarn",
+    "viscose",
+    "supplier",
+    "isfahan"
+  ],
+  "description": "Isfahan yarn-trading group (est. 1371/1992) supplying viscose yarns in 1/30, 1/20, 1/40 counts (ring and open-end), plus cotton, poly-cotton, spun and specialty yarns; contacts 09131158682, 031-35568099; prices on inquiry.",
+  "stored_path": "companies/FRW-2026-7026/profile.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "IRT",
+  "location": "اصفهان",
+  "contact_info": {
+    "phone": [
+      "09131158682",
+      "031-35568099"
+    ]
+  },
+  "notes": "NEW yarn supplier beyond the known list (خسروی، ایران نوبافت، حریر پشته).",
+  "quote": "برای سالیان متمادی قادر به تامین نیاز مصرف کنندگان نخ ویسکوز از بهترین برندهای داخلی و خارجی",
+  "summary_fa": "گروه بازرگانی اصفهانی از سال ۱۳۷۱: عرضه نخ ویسکوز نمره ۱/۳۰، ۱/۲۰، ۱/۴۰ (رینگ و اپن‌اند)، نخ پنبه و پلی‌استر پنبه؛ تلفن ۰۳۱-۳۵۵۶۸۰۹۹.",
+  "related_entities": [
+    "نخریسی و نساجی خسروی",
+    "ایران نوبافت"
+  ]
+}

@@ -1,6 +1,6 @@
 # فهرست چهره‌های آرشیوشده — Faces Index
 
-> **111 چهره تأییدشده (REAL_FACE)** از 183 برش استخراج‌شده — 72 رد‌شده (کارتون/مجسمه/تشخیص کاذب)، 0 در انتظار/خطا. تاریخ ساخت: ۲۰۲۶-۱۲-۳۱. روش: `scripts/detect_faces.py` + `scripts/verify_faces.py`.
+> **99 چهره تأییدشده (REAL_FACE)** از 164 برش استخراج‌شده — 65 رد‌شده (کارتون/مجسمه/تشخیص کاذب)، 0 در انتظار/خطا. تاریخ ساخت: ۲۰۲۶-۱۲-۳۱. روش: `scripts/detect_faces.py` + `scripts/verify_faces.py`.
 
 > ⚠️ شناسایی چهره‌ها فقط با گواه (کپشن مقاله/استناد عمومی) انجام می‌شود؛ در غیر این صورت چهره «ناشناسِ بافنده» ثبت می‌شود — تخمین و تطبیق حدسی ممنوع (ر.ک. `faces/README.md` و `ETHICS.md`).
 
@@ -20,18 +20,6 @@
 | [FRW-FACE-0016](crops/FRW-FACE-0016.jpg) | A middle-aged man with dark hair wearing a blue collared shirt with suspenders, appearing to be outdoors. | پیوند هنر، هویت و اقتصاد؛ از فرت‌بافی ایور تا ضرورت طراحی و تجاری‌سازی صنایع‌دستی | chtn-1405013101763-038.jpg |
 | [FRW-FACE-0017](crops/FRW-FACE-0017.jpg) | A blurry middle-aged man in a dark suit, photographed outdoors against a plain light background. | پیوند هنر، هویت و اقتصاد؛ از فرت‌بافی ایور تا ضرورت طراحی و تجاری‌سازی صنایع‌دستی | chtn-1405013101763-038.jpg |
 | [FRW-FACE-0019](crops/FRW-FACE-0019.jpg) | An older man with gray hair in a dark suit and blue tie, speaking at what appears to be a press event or microphone, against a blue backdrop. | اجرای ۸۰ برنامه در خراسان رضوی طی هفته صنایع دستی | chtn-1405031901573-039.jpg |
-| [FRW-FACE-0165](crops/FRW-FACE-0165.jpg) | An older man with gray hair and dark-rimmed glasses wearing a brown jacket over a dark turtleneck, indoors. | سفر معاون صنایع‌دستی و مدیرعامل صندوق توسعه به قم | chtn-139809282-006.jpg |
-| [FRW-FACE-0166](crops/FRW-FACE-0166.jpg) | A middle-aged man with graying hair and glasses wearing a dark suit and light shirt, photographed indoors against a warm-toned wall. | سفر معاون صنایع‌دستی و مدیرعامل صندوق توسعه به قم | chtn-139809282-006.jpg |
-| [FRW-FACE-0167](crops/FRW-FACE-0167.jpg) | A crowd of mostly elderly adults in dark winter coats, many wearing flat caps, gathered outdoors near buildings; the image is very blurry with no single clear face. | هوره؛ طنین اصالت در قلب کوزران | chtn-1399022868-011.jpg |
-| [FRW-FACE-0170](crops/FRW-FACE-0170.jpg) | A middle-aged man wearing glasses and a suit, outdoors against a blurred green background. | — | chtn-1402052401289-016.jpg |
-| [FRW-FACE-0171](crops/FRW-FACE-0171.jpg) | A middle-aged man with glasses and short dark hair, wearing a dark jacket over a collared shirt, seated indoors among other people. | کارگاه پارچه‌بافی و فرت‌بافی خیریه امام حسین (ع) نیشابور به زودی افتتاح می‌شود | chtn-1402101000483-028.jpg |
-| [FRW-FACE-0172](crops/FRW-FACE-0172.jpg) | A middle-aged man with short dark hair wearing a dark suit jacket, seated indoors among other people. | کارگاه پارچه‌بافی و فرت‌بافی خیریه امام حسین (ع) نیشابور به زودی افتتاح می‌شود | chtn-1402101000483-028.jpg |
-| [FRW-FACE-0177](crops/FRW-FACE-0177.jpg) | A middle-aged man in a dark sweater over a collared shirt, outdoors in an urban setting with other pedestrians in the background. | بازدید مدیرکل میراث‌فرهنگی خراسان رضوی از کارگاه بافت پارچه‌های سنتی فرت در روستای تاریخی محمودآباد تربت جام | chtn-1404101500978-037.jpg |
-| [FRW-FACE-0178](crops/FRW-FACE-0178.jpg) | A middle-aged man with dark hair, a mustache, and stubble beard wearing dark clothing, standing outdoors in a crowd. | بازدید مدیرکل میراث‌فرهنگی خراسان رضوی از کارگاه بافت پارچه‌های سنتی فرت در روستای تاریخی محمودآباد تربت جام | chtn-1404101500978-037.jpg |
-| [FRW-FACE-0179](crops/FRW-FACE-0179.jpg) | A middle-aged woman wearing a black headscarf, smiling, outdoors with a blurred figure in the background. | بازدید مدیرکل میراث‌فرهنگی خراسان رضوی از کارگاه بافت پارچه‌های سنتی فرت در روستای تاریخی محمودآباد تربت جام | chtn-1404101500978-037.jpg |
-| [FRW-FACE-0180](crops/FRW-FACE-0180.jpg) | A middle-aged man with dark hair wearing a blue shirt and lanyard, outdoors with another person blurred in the background. | پیوند هنر، هویت و اقتصاد؛ از فرت‌بافی ایور تا ضرورت طراحی و تجاری‌سازی صنایع‌دستی | chtn-1405013101763-038.jpg |
-| [FRW-FACE-0181](crops/FRW-FACE-0181.jpg) | A blurry adult man in a dark suit with dark hair, photographed outdoors in soft focus with another suited figure nearby. | پیوند هنر، هویت و اقتصاد؛ از فرت‌بافی ایور تا ضرورت طراحی و تجاری‌سازی صنایع‌دستی | chtn-1405013101763-038.jpg |
-| [FRW-FACE-0183](crops/FRW-FACE-0183.jpg) | An older South Asian man with white hair, wearing a dark suit and tie, speaking into a microphone at what appears to be a conference or press event. | اجرای ۸۰ برنامه در خراسان رضوی طی هفته صنایع دستی | chtn-1405031901573-039.jpg |
 
 ## چهره‌های از موج تصاویر HAR گوگل (ناشناس — احتمالاً بافندگان/مسئولان)
 

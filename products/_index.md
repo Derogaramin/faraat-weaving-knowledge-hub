@@ -1,6 +1,6 @@
 # Index — products
 
-> 31 items. Maintained by [Amin Derogar](https://github.com/Derogaramin).
+> 47 items. Maintained by [Amin Derogar](https://github.com/Derogaramin).
 
 | ID | Title | Source | Entity | File |
 |---|---|---|---|---|
@@ -35,6 +35,22 @@
 | FRW-2026-2043 | سوماک — تولیدکننده دستگاه بافت پارچه، چله‌کشی، شانه بافت و ماکو | soomak.com | سوماک (Soomak) | [FRW-2026-2043-soomak-handweaving-looms-warping-machines-combs-.md](products/FRW-2026-2043-soomak-handweaving-looms-warping-machines-combs-.md) |
 | FRW-2026-2048 | بافندگی ابراهیمی یزد — تولیدکننده حوله یزدی، تن‌پوش و شمد | ebrahimico.com | بافندگی ابراهیمی یزد | [FRW-2026-2048-ebrahimi-yazd-weaving-traditional-yazd-towel-shm.md](products/FRW-2026-2048-ebrahimi-yazd-weaving-traditional-yazd-towel-shm.md) |
 | FRW-2026-2062 | غرفه باسلام «faraat» — شرکت تعاونی نقشینه بافت تربت جام | Basalam | شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام | [FRW-2026-2062-basalam-storefront-faraat-of-the-naghshineh-baft.md](products/FRW-2026-2062-basalam-storefront-faraat-of-the-naghshineh-baft.md) |
+| FRW-2026-7002 | صنایع فرت بافی — حوله‌های فرت بافی (۱٫۰۰۰٫۰۰۰ تومان) | Basalam product page | صنایع دست بافت فرت بافی | [FRW-2026-7002-handwoven-faraat-towels-listing-1-000-000-t.md](products/FRW-2026-7002-handwoven-faraat-towels-listing-1-000-000-t.md) |
+| FRW-2026-7003 | صنایع دستی فرت بافی — نخ پنبه خالص (۱۰۰٫۰۰۰٫۰۰۰ تومان) | Basalam product page | صنایع دست بافت فرت بافی | [FRW-2026-7003-pure-cotton-faraat-towel-set-listing-100-000-000.md](products/FRW-2026-7003-pure-cotton-faraat-towel-set-listing-100-000-000.md) |
+| FRW-2026-7005 | حوله فرت بافی دستبافت با نقاشی دست — ۶۰۰٫۰۰۰ تومان | Basalam product page | صنایع دستی پریوا | [FRW-2026-7005-hand-painted-handwoven-faraat-towel-100-50-600-0.md](products/FRW-2026-7005-hand-painted-handwoven-faraat-towel-100-50-600-0.md) |
+| FRW-2026-7007 | حوله حمام فرت بافی ۲×۱۲۰ با گواهینامه ملی — ۱٫۳۰۰٫۰۰۰ تومان | Basalam product page | محصولات فرت بافی | [FRW-2026-7007-certified-handwoven-faraat-bath-towel-2-120-1-30.md](products/FRW-2026-7007-certified-handwoven-faraat-bath-towel-2-120-1-30.md) |
+| FRW-2026-7008 | قمیص فردوس — حوله دستباف دست و صورت، ۴٫۷۰۰٫۰۰۰ تومان | Basalam search API (query حوله دستباف) | قمیص فردوس | [FRW-2026-7008-towel-khorasan-handwoven-hand-face-towel-4-700-0.md](products/FRW-2026-7008-towel-khorasan-handwoven-hand-face-towel-4-700-0.md) |
+| FRW-2026-7009 | زرآفرید بیرجند — حوله دستباف استخری و حمام، ۸–۹ میلیون تومان | Basalam search API (query حوله دستباف) | زرآفرید | [FRW-2026-7009-mahsolat-khorasan-handwoven-pool-bath-towels-8-9.md](products/FRW-2026-7009-mahsolat-khorasan-handwoven-pool-bath-towels-8-9.md) |
+| FRW-2026-7010 | حوله تک بافت بیرجند — حوله‌های دستباف (۴٫۶ و ۳۶٫۷ میلیون تومان) | Basalam search API (query حوله دستباف) | حوله تک بافت | [FRW-2026-7010-takdane-handwoven-towels-birjand.md](products/FRW-2026-7010-takdane-handwoven-towels-birjand.md) |
+| FRW-2026-7011 | حوله سرای لطافت بیرجند — حوله دستباف ۲٫۸۰۰٫۰۰۰ تومان | Basalam search API (query حوله دستباف) | حوله سرای لطافت | [FRW-2026-7011-bdh-hywh888n-handwoven-towel-2-800-000-t.md](products/FRW-2026-7011-bdh-hywh888n-handwoven-towel-2-800-000-t.md) |
+| FRW-2026-7024 | آکادمی رنگباف: دار پارچه‌بافی دستی «کرچال – فرت بافی سنتی» ۲۹ میلیون تومان | آکادمی رنگباف (rangbaf.com) | آکادمی رنگباف | [FRW-2026-7024-rangbaf-academy-sells-handloom-for-29-000-000-t.md](products/FRW-2026-7024-rangbaf-academy-sells-handloom-for-29-000-000-t.md) |
+| FRW-2026-7025 | بته جقه: دستگاه پارچه‌بافی ۵۵ سانتی چهاروردی — ۱۶٫۰۰۰٫۰۰۰ تومان | بته جقه — مرجع رودوزی‌های ایران | بته جقه | [FRW-2026-7025-boteh-jegheh-55-cm-four-shaft-handloom-16-000-00.md](products/FRW-2026-7025-boteh-jegheh-55-cm-four-shaft-handloom-16-000-00.md) |
+| FRW-2026-7043 | دیجی‌کالا dkp-3862986: حوله دستبافت طرح حاشیه سنتی (کارگاه‌های فرت بافی) | Digikala (search snippet; page bot-walled) | فروشنده دیجی‌کالا (نامشخص) | [FRW-2026-7043-digikala-product-dkp-3862986-woven-by-faraat-wor.md](products/FRW-2026-7043-digikala-product-dkp-3862986-woven-by-faraat-wor.md) |
+| FRW-2026-7048 | غرفه تربت‌جامی setareh23: حوله حمام دستباف نخی تن‌پوش ۴۴۰ — ۳۵ میلیون تومان | Basalam search API (query حوله حمام دستباف) | تاج وریسه ستاره و خرازی ستاره | [FRW-2026-7048-torbat-jam-vendor-setareh23-lists-handwoven-cott.md](products/FRW-2026-7048-torbat-jam-vendor-setareh23-lists-handwoven-cott.md) |
+| FRW-2026-7050 | غرفه ابراهیمی بیرجند — حوله حمام دستباف ۱۱٫۹۹۰٫۰۰۰ تومان | Basalam search API (query حوله حمام دستباف) | صنایع دستی و محصولات خانگی ابراهیمی | [FRW-2026-7050-birjand-vendor-ebrahimi1-handwoven-bath-towel-11.md](products/FRW-2026-7050-birjand-vendor-ebrahimi1-handwoven-bath-towel-11.md) |
+| FRW-2026-7051 | کاربافی رز طلایی یزد — حوله نخی دستباف ۸۰×۱۵۰، ۴٫۷۵۰٫۰۰۰ تومان | Basalam search API (query حوله حمام دستباف) | کاربافی رز طلایی | [FRW-2026-7051-yazd-handloom-towel-weaver-80-150-handwoven-towe.md](products/FRW-2026-7051-yazd-handloom-towel-weaver-80-150-handwoven-towe.md) |
+| FRW-2026-7053 | دسته «حوله محلی» دیجی‌کالا — حوله‌های دستباف با انتساب به کارگاه‌های فرت بافی | Digikala category (search snippet; page bot-walled for curl) | فروشندگان دست‌باف دیجی‌کالا | [FRW-2026-7053-digikala-rural-towel-category-handwoven-towels-a.md](products/FRW-2026-7053-digikala-rural-towel-category-handwoven-towels-a.md) |
+| FRW-2026-7054 | دیجی‌کالا dkp-7173536: حوله دستبافت ابریشم خالص ۲۲۰×۷۰ | Digikala product (search snippet; page bot-walled) | فروشنده دیجی‌کالا (نامشخص) | [FRW-2026-7054-digikala-dkp-7173536-pure-silk-handwoven-towel-2.md](products/FRW-2026-7054-digikala-dkp-7173536-pure-silk-handwoven-towel-2.md) |
 
 ---
 *Maintained by [Amin Derogar](https://github.com/Derogaramin) — Faraat Weaving Knowledge Hub*

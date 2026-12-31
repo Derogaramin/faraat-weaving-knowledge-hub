@@ -1,6 +1,6 @@
 # Index — websites
 
-> 25 items. Maintained by [Amin Derogar](https://github.com/Derogaramin).
+> 27 items. Maintained by [Amin Derogar](https://github.com/Derogaramin).
 
 | ID | Title | Source | Entity | File |
 |---|---|---|---|---|
@@ -29,6 +29,8 @@
 | FRW-2026-3309 | سایت rugsnet.ir — شبکه دست‌بافته‌های خراسان (غیرقابل دسترس) | rugsnet.ir (search + Aparat snippets) | شبکه توسعه کمی و کیفی دست‌بافته‌های داری و دستگاهی | [notes.md](websites/FRW-2026-3309-rugsnet-ir/notes.md) |
 | FRW-2026-3310 | سایت naghshinehtextile.com — صنایع نساجی نقشینه بافت (غیرقابل دسترس) | naghshinehtextile.com (search snippet) | صنایع نساجی نقشینه بافت | [notes.md](websites/FRW-2026-3310-naghshinehtextile-com/notes.md) |
 | FRW-2026-3311 | سایت bazideraz1404.ir — خبرگزاری روستای بزد (محدود جغرافیایی) | bazideraz1404.ir (search snippet + 403 page) | خبرگزاری/سایت خبری روستای بزد | [notes.md](websites/FRW-2026-3311-bazideraz1404-ir/notes.md) |
+| FRW-2026-7021 | صفحه تعاونکده برای نقشینه بافت — خط محصول کامل، تلفن‌ها و مدرک آموزش | تعاونکده - سامانه جامع تعاون و صنوف وابسته | شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام | [notes.md](websites/FRW-2026-7021-taavonkadeh-com/notes.md) |
+| FRW-2026-7022 | آگهی برترین مشاغل: سیمرغ بافت — مدیر، دو شعبه، طرح اشتغال بانوان | برترین مشاغل (business directory) | فرت بافی سیمرغ بافت نیشابور | [notes.md](websites/FRW-2026-7022-bartarinmashaghel-com/notes.md) |
 
 ---
 *Maintained by [Amin Derogar](https://github.com/Derogaramin) — Faraat Weaving Knowledge Hub*

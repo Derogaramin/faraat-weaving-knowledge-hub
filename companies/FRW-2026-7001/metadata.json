@@ -1,0 +1,43 @@
+{
+  "id": "FRW-2026-7001",
+  "title": "Basalam vendor 'صنایع دست بافت فرت بافی' (farat-bafi) — Nishapur Faraat weaver",
+  "title_fa": "غرفه صنایع دست بافت فرت بافی باسلام — نیشابور",
+  "type": "company_profile",
+  "category": "company-brand",
+  "language": "fa",
+  "source_url": "https://basalam.com/farat-bafi",
+  "source_name": "Basalam storefront",
+  "source_platform": "Basalam",
+  "author": "",
+  "publisher": "",
+  "entity_name": "صنایع دست بافت فرت بافی",
+  "entity_type": "artisan",
+  "date_created": null,
+  "date_retrieved": "2027-01-01",
+  "date_added": "2026-12-31",
+  "license": "© platform/seller — recorded for research",
+  "redistributable": false,
+  "tags": [
+    "farat-bafi",
+    "basalam",
+    "nishapur",
+    "new-vendor",
+    "vendor-profile"
+  ],
+  "description": "New Basalam storefront (id 1179115) owned by Batoul Garmabi of Nishapur, created 2025-03-07, selling handwoven Faraat towels; 2 products, 37 followers on the platform's social layer.",
+  "stored_path": "companies/FRW-2026-7001/profile.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "IRT",
+  "location": "نیشابور، خراسان رضوی",
+  "contact_info": {},
+  "notes": "NEW — first seller located in Nishapur selling under the explicit فرت بافی name on Basalam; not in prior waves.",
+  "quote": "صنایع دست بافت فرت بافی",
+  "summary_fa": "غرفه جدید باسلام متعلق به بتول گرمابی از نیشابور، از اسفند ۱۴۰۳ فعال، تولیدکننده حوله‌های فرت بافی دستباف.",
+  "related_entities": [
+    "vahed_zaffron",
+    "صنایع دستی پریوا",
+    "محصولات فرت بافی"
+  ]
+}

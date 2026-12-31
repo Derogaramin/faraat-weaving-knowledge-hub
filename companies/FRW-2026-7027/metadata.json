@@ -1,0 +1,41 @@
+{
+  "id": "FRW-2026-7027",
+  "title": "4pillarsco.com (Four Pillars) — textile raw-material importer, viscose yarn page (bot-blocked)",
+  "title_fa": "فور پیلارز — واردکننده مواد اولیه منسوجات (صفحه نخ ویسکوز، مسدود)",
+  "type": "company_profile",
+  "category": "company-brand",
+  "language": "fa",
+  "source_url": "https://4pillarsco.com/product/%D9%86%D8%AE-%D9%88%DB%8C%D8%B3%DA%A9%D9%88%D8%B2",
+  "source_name": "Four Pillars Co.",
+  "source_platform": "4pillarsco.com",
+  "author": "",
+  "publisher": "",
+  "entity_name": "فور پیلارز",
+  "entity_type": "importer",
+  "date_created": null,
+  "date_retrieved": "2027-01-01",
+  "date_added": "2026-12-31",
+  "license": "© platform/seller — recorded for research",
+  "redistributable": false,
+  "tags": [
+    "4pillars",
+    "yarn",
+    "viscose",
+    "supplier",
+    "blocked"
+  ],
+  "description": "Importer/exporter with 39+ years in textile raw materials (cotton and viscose fibre, dyes, natural yarns); its viscose-yarn product page sits behind an anti-bot challenge ('One moment, please…'), so only search-snippet facts are recorded.",
+  "stored_path": "companies/FRW-2026-7027/profile.md",
+  "collected_by": "Derogaramin",
+  "access": "blocked",
+  "price": null,
+  "currency": "IRT",
+  "location": "ایران",
+  "contact_info": {},
+  "notes": "NEW supplier; page fetched but content is a verification shell — facts from search snippet.",
+  "quote": "",
+  "summary_fa": "واردکننده/صادرکننده با ۳۹ سال سابقه در الیاف پنبه و ویسکوز، مواد رنگرزی و نخ‌های طبیعی؛ صفحه با چالش ضدربات باز نشد.",
+  "related_entities": [
+    "FRW-2026-7026"
+  ]
+}

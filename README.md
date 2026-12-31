@@ -82,6 +82,7 @@ faraat-weaving-knowledge-hub/
 ├── glossary/              # Terminology and definitions (26 sourced terms)
 ├── maps/                  # Geographic and distribution data
 ├── artisans/              # Artisan profiles + 12 verified biographies (skills-based pipeline)
+├── officials/             # Heritage-administration stakeholder map (16 counties, evidence-cited)
 ├── companies/             # Companies, brands, producers, retailers
 ├── competitors/           # 9 competitor profiles with SWOT + comparison matrix
 ├── advertisements/        # Ads archive (41 records from captured promotional copy)

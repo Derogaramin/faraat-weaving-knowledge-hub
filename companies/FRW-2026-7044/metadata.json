@@ -1,0 +1,42 @@
+{
+  "id": "FRW-2026-7044",
+  "title": "Basalam vendor 'ماکوبافت' (hole_dastbaft_ms) — Esfarayen handwoven چادرشب/حوله workshop, 73 products",
+  "title_fa": "غرفه ماکوبافت باسلام — کارگاه دستباف اسفراین، ۷۳ محصول",
+  "type": "company_profile",
+  "category": "company-brand",
+  "language": "fa",
+  "source_url": "https://basalam.com/hole_dastbaft_ms",
+  "source_name": "Basalam storefront",
+  "source_platform": "Basalam",
+  "author": "",
+  "publisher": "",
+  "entity_name": "ماکوبافت (مریم رجبی)",
+  "entity_type": "workshop",
+  "date_created": null,
+  "date_retrieved": "2027-01-01",
+  "date_added": "2026-12-31",
+  "license": "© platform/seller — recorded for research",
+  "redistributable": false,
+  "tags": [
+    "makubaf",
+    "esfarayen",
+    "chadorshab",
+    "handwoven",
+    "basalam",
+    "price-point"
+  ],
+  "description": "Large Esfarayen (North Khorasan) handweaving storefront (id 543570, owner Maryam Rajabi, created 2022-11-30): 73 products, 1,793 followers; sells handwoven korsi چادرشب (50% wool yarn) at 14,850,000–14,950,000 T.",
+  "stored_path": "companies/FRW-2026-7044/profile.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": 14950000,
+  "currency": "IRT",
+  "location": "اسفراین، خراسان شمالی",
+  "contact_info": {},
+  "notes": "NEW — the North-Khorasan handwoven cluster deepens: Esfarayen now shows three producers (تولیدی صبا، طیبی، ماکوبافت).",
+  "quote": "جذاب ترین قسمت این کار ترکیب رنگ هاست",
+  "summary_fa": "غرفه بزرگ اسفراینی با ۷۳ محصول و ۱۷۹۳ دنبال‌کننده: چادرشب دستباف کرسی (۵۰٪ کاموا) ۱۴٫۸۵ تا ۱۴٫۹۵ میلیون تومان.",
+  "related_entities": [
+    "تولیدی صبا (سکینه طیبی)"
+  ]
+}

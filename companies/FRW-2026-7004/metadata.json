@@ -1,0 +1,42 @@
+{
+  "id": "FRW-2026-7004",
+  "title": "Basalam vendor 'صنایع دستی پریوا' (pariva_handicrafts) — Torbat Jam",
+  "title_fa": "صنایع دستی پریوا باسلام — تربت جام",
+  "type": "company_profile",
+  "category": "company-brand",
+  "language": "fa",
+  "source_url": "https://basalam.com/pariva_handicrafts",
+  "source_name": "Basalam storefront",
+  "source_platform": "Basalam",
+  "author": "",
+  "publisher": "",
+  "entity_name": "صنایع دستی پریوا",
+  "entity_type": "artisan",
+  "date_created": null,
+  "date_retrieved": "2027-01-01",
+  "date_added": "2026-12-31",
+  "license": "© platform/seller — recorded for research",
+  "redistributable": false,
+  "tags": [
+    "pariva_handicrafts",
+    "basalam",
+    "torbat-jam",
+    "new-vendor",
+    "vendor-profile"
+  ],
+  "description": "New Torbat Jam Basalam storefront (id 163652) owned by Pariva Rajabi, active since Dec 2020 with 7 products; sells hand-painted handwoven Faraat towels.",
+  "stored_path": "companies/FRW-2026-7004/profile.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "IRT",
+  "location": "تربت جام، خراسان رضوی",
+  "contact_info": {},
+  "notes": "NEW — a fourth Torbat-Jam-based Basalam فرت seller, unknown to prior waves.",
+  "quote": "صنایع دستی پریوا",
+  "summary_fa": "غرفه باسلام «صنایع دستی پریوا» به مالکیت پریوا رجبی از تربت جام، از آذر ۱۳۹۹ فعال با ۷ محصول؛ حوله‌های فرت با نقاشی دست.",
+  "related_entities": [
+    "نقشینه بافت",
+    "vahed_zaffron"
+  ]
+}

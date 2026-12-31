@@ -1,11 +1,5 @@
 [
  {
-  "file": "har-images/gimg-0000-c532312e.png",
-  "url": "https://www.google.com/tia/tia.png",
-  "mime": "image/png",
-  "bytes": 258
- },
- {
   "file": "har-images/gimg-0001-c0de101d.gif",
   "url": "https://lh3.googleusercontent.com/ogw/AF2bZygWXXAKxNaypdhRDv2jSIj9_XC9QK3tItp4uEPenGfnvQ=s32-c-mo",
   "mime": "image/gif",
@@ -102,36 +96,6 @@
   "bytes": 49206
  },
  {
-  "file": "har-images/gimg-0017-43fb3f30.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzdsvwrH4w6nff8lP3BeuKJoaDaghuFrig3S1rGE6Iqh2-BBMv2xQRxI8Z&s",
-  "mime": "image/jpeg",
-  "bytes": 1117
- },
- {
-  "file": "har-images/gimg-0018-b17da07c.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdNNR6DufxhPf4Fh3GOtbKinIHKpHdKa6O-rAFYTPTDBzzCAVemIPCKdj5&s",
-  "mime": "image/jpeg",
-  "bytes": 1449
- },
- {
-  "file": "har-images/gimg-0019-ba6147d0.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwGoZNbgAxF7xYgd7_vvMcK9-w9ztQnIe3PN-XPNA_CMyYONjfwYGMb27w&s",
-  "mime": "image/jpeg",
-  "bytes": 1527
- },
- {
-  "file": "har-images/gimg-0020-a1943672.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOmpvNH8IbwgHnnYEjzYFfNgvfa6LHg-vQ7lTjnez-fNoTExLZo0yvg8o2&s",
-  "mime": "image/jpeg",
-  "bytes": 1676
- },
- {
-  "file": "har-images/gimg-0021-6244178b.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaMQWIX1TQ09GOSrfsz_KMbTHkyOOYw-VTBh5Z1qe9pYpZnfV85yw2gptr&s",
-  "mime": "image/jpeg",
-  "bytes": 1605
- },
- {
   "file": "har-images/gimg-0022-68d61ce4.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxhwJ0RgPMnyed1M-txCaIPhnutiqNVGZ8bmuRgk5j_Q&s=10",
   "mime": "image/jpeg",
@@ -186,12 +150,6 @@
   "bytes": 21531
  },
  {
-  "file": "har-images/gimg-0031-fcb3dcde.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHpme_Exsetc_bcd3Z-LB_oJOHsq8FdS7A4_Z45qv5Ug&s=10",
-  "mime": "image/jpeg",
-  "bytes": 38578
- },
- {
   "file": "har-images/gimg-0032-8720df45.x-icon",
   "url": "https://www.gstatic.com/images/branding/searchlogo/ico/favicon.ico",
   "mime": "image/x-icon",
@@ -210,22 +168,10 @@
   "bytes": 20512
  },
  {
-  "file": "har-images/gimg-0035-5de190b7.png",
-  "url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://balad.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 371
- },
- {
   "file": "har-images/gimg-0036-aa3a2d0c.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb5egLnJVow779iLacxSU45kCeT6Yf4sQYAuO-E-6ZEg&s=10",
   "mime": "image/jpeg",
   "bytes": 38895
- },
- {
-  "file": "har-images/gimg-0037-b3f5f851.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://m2mohamad.blogfa.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 471
  },
  {
   "file": "har-images/gimg-0038-af660be2.jpg",
@@ -234,22 +180,10 @@
   "bytes": 32308
  },
  {
-  "file": "har-images/gimg-0039-59bfe9bc.png",
-  "url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.chtn.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 726
- },
- {
   "file": "har-images/gimg-0040-8828f29f.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgvDcWo6Aqjt-62m9zTxOPLoXnpsdB3OnAx7ql10zUvA&s=10",
   "mime": "image/jpeg",
   "bytes": 41303
- },
- {
-  "file": "har-images/gimg-0041-887363b9.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.aparat.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 337
  },
  {
   "file": "har-images/gimg-0042-c90d8bec.jpg",
@@ -258,58 +192,16 @@
   "bytes": 43110
  },
  {
-  "file": "har-images/gimg-0043-c3d0b953.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.instagram.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 744
- },
- {
-  "file": "har-images/gimg-0044-b4abf1eb.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdrYiex6qnjaV4ePjp8ydR6ofYdtur_SyWKqB1YGaSMA&s=10",
-  "mime": "image/jpeg",
-  "bytes": 29310
- },
- {
-  "file": "har-images/gimg-0045-f5eb52cf.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://civilica.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 390
- },
- {
   "file": "har-images/gimg-0046-f4225248.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLeT1dOSKXf_GpNHmkzJ5L_fg_iQt95OclJ3eQxrVD2Q&s=10",
   "mime": "image/jpeg",
   "bytes": 89025
  },
  {
-  "file": "har-images/gimg-0047-acdf5c6b.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://climbers.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 593
- },
- {
   "file": "har-images/gimg-0048-7aaf0086.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyGpi0l1QhHzisolAgGwNLTwLSyxheiHkgfXFyFslWHQ&s=10",
   "mime": "image/jpeg",
   "bytes": 12839
- },
- {
-  "file": "har-images/gimg-0049-fe29c101.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://golchehcarpet.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 557
- },
- {
-  "file": "har-images/gimg-0050-a01bfa49.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYIWKWVANqTMfM_SDiD_4pECJRHU13niCXD1FvRzwzoA&s=10",
-  "mime": "image/jpeg",
-  "bytes": 32116
- },
- {
-  "file": "har-images/gimg-0051-085e2abe.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.shahr24.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 765
  },
  {
   "file": "har-images/gimg-0052-6c7b2594.jpg",
@@ -330,22 +222,10 @@
   "bytes": 9946
  },
  {
-  "file": "har-images/gimg-0055-54b9a74f.png",
-  "url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://my.niazerooz.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 400
- },
- {
   "file": "har-images/gimg-0056-f0f8898d.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGBuNeWmcaOwDFjnGrFVuLOkE6VeanVL_tpbHHBBKpow&s=10",
   "mime": "image/jpeg",
   "bytes": 5524
- },
- {
-  "file": "har-images/gimg-0057-e4819bb6.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.taavonkadeh.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 304
  },
  {
   "file": "har-images/gimg-0058-b9f70a38.jpg",
@@ -358,12 +238,6 @@
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg3NFZJICM_JSzaET8foFN4z3mgH-mIbVCam6avZ0F0g&s=10",
   "mime": "image/jpeg",
   "bytes": 24949
- },
- {
-  "file": "har-images/gimg-0060-2aac296e.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.beytoote.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 828
  },
  {
   "file": "har-images/gimg-0061-51723ba5.jpg",
@@ -390,34 +264,16 @@
   "bytes": 12773
  },
  {
-  "file": "har-images/gimg-0065-b4b4ca0f.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP8H1YO79zxaAHc_X7fH46gfP9DbJq1ZjRyeF3aZcxAA&s=10",
-  "mime": "image/jpeg",
-  "bytes": 74035
- },
- {
   "file": "har-images/gimg-0066-59d982db.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFw_6yrnduyzGhaC0ignYoQczf3QQopBVG9KjTb2j-UA&s=10",
   "mime": "image/jpeg",
   "bytes": 41507
  },
  {
-  "file": "har-images/gimg-0067-9774b315.png",
-  "url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.ghatreh.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 566
- },
- {
   "file": "har-images/gimg-0068-ae354bb5.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1KMzuB3UP8B7PnoeZhbFHXpPvFZixVY52cx1dqAU1QA&s=10",
   "mime": "image/jpeg",
   "bytes": 55898
- },
- {
-  "file": "har-images/gimg-0069-d939bcd6.png",
-  "url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://3click.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 257
  },
  {
   "file": "har-images/gimg-0070-26b3e35e.jpg",
@@ -432,40 +288,16 @@
   "bytes": 58462
  },
  {
-  "file": "har-images/gimg-0072-6868dd7a.png",
-  "url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.qudsonline.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 322
- },
- {
   "file": "har-images/gimg-0073-01cb96e8.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1fwxbQ4hg1NmCpR8Rq1K7oidAer72cAmuEt1AGjG4Wg&s=10",
   "mime": "image/jpeg",
   "bytes": 41100
  },
  {
-  "file": "har-images/gimg-0074-f94982e6.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhjMu8JlE6lr-SUdMC_sEDD0ru-D9NEL9EVk21GYCULA&s=10",
-  "mime": "image/jpeg",
-  "bytes": 2613
- },
- {
-  "file": "har-images/gimg-0075-49fa3c44.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://divar.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 326
- },
- {
   "file": "har-images/gimg-0076-d3bef888.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXjJq6newQ4TeZT60zy2HCJFVf0mOJGSOCYsZqmkRYog&s=10",
   "mime": "image/jpeg",
   "bytes": 29930
- },
- {
-  "file": "har-images/gimg-0077-14865269.png",
-  "url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.buskool.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 361
  },
  {
   "file": "har-images/gimg-0078-a3912c23.jpg",
@@ -480,12 +312,6 @@
   "bytes": 15403
  },
  {
-  "file": "har-images/gimg-0080-278d6186.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxiAQ2xkk2L956xRc3uuqfj09KckCtAWOUi_hgTcHspA&s",
-  "mime": "image/jpeg",
-  "bytes": 9661
- },
- {
   "file": "har-images/gimg-0081-351b9771.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT95nzWtBXTrXHqJH1oNS5NfyXanP--h_3obEcpGKYbUw&s",
   "mime": "image/jpeg",
@@ -498,28 +324,10 @@
   "bytes": 67285
  },
  {
-  "file": "har-images/gimg-0083-89ccaa39.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://iqna.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 367
- },
- {
   "file": "har-images/gimg-0084-1ff37495.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTihKZZ9G8SteuYObkssmqxaUH6uRyjWOoMf68dJcIFQ&s=10",
   "mime": "image/jpeg",
   "bytes": 44422
- },
- {
-  "file": "har-images/gimg-0085-d4e9041f.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://dokantick.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 478
- },
- {
-  "file": "har-images/gimg-0086-a22308b0.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO6PA1H3chkLk_wBdteiihiMVDrj_HvPX2ZgAKTZkMFQ&s=10",
-  "mime": "image/jpeg",
-  "bytes": 3254
  },
  {
   "file": "har-images/gimg-0087-d41320fd.jpg",
@@ -540,28 +348,10 @@
   "bytes": 48264
  },
  {
-  "file": "har-images/gimg-0090-54bf1e7a.png",
-  "url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.irib-news.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 433
- },
- {
-  "file": "har-images/gimg-0091-a7e4ebda.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRGf5r5behShN7a3vlSn4NFb4TAO8MsNhwwR2rbUtIow&s=10",
-  "mime": "image/jpeg",
-  "bytes": 43556
- },
- {
   "file": "har-images/gimg-0092-87fb8e4c.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqfZtUqd12aZt5418_DnQUVWX3Qr5aVNey5kaYnwiiYw&s=10",
   "mime": "image/jpeg",
   "bytes": 39210
- },
- {
-  "file": "har-images/gimg-0093-dac58b47.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.mizanonline.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 338
  },
  {
   "file": "har-images/gimg-0094-cf53eaee.jpg",
@@ -582,18 +372,6 @@
   "bytes": 37085
  },
  {
-  "file": "har-images/gimg-0097-87045c53.png",
-  "url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.yjc.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 322
- },
- {
-  "file": "har-images/gimg-0098-9faa3425.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXLWEA4Rr_s29kiEIk0NWtS08WDmqq2R9japGD2QTDkA&s=10",
-  "mime": "image/jpeg",
-  "bytes": 3465
- },
- {
   "file": "har-images/gimg-0099-421704a9.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYtLZbCsKKQDNFmGrl7Xbbeb0xZU1zWnhhmTQAEU5oew&s=10",
   "mime": "image/jpeg",
@@ -610,12 +388,6 @@
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOsEHCzQCG1VVYamSJjSblJ3OLVmtvZFQoi6QLVwybuA&s=10",
   "mime": "image/jpeg",
   "bytes": 83073
- },
- {
-  "file": "har-images/gimg-0102-9379f4b6.png",
-  "url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://mashhadchehreh.shahraranews.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 212
  },
  {
   "file": "har-images/gimg-0103-b57c6e51.jpg",
@@ -690,22 +462,10 @@
   "bytes": 9372
  },
  {
-  "file": "har-images/gimg-0115-b5f6ccb4.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://torob.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 414
- },
- {
   "file": "har-images/gimg-0116-eb629ca3.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTclxhrZP-9HA3gxS3VBZ_t0TfCNGqD0CJLmTpTCKLG7A&s=10",
   "mime": "image/jpeg",
   "bytes": 43898
- },
- {
-  "file": "har-images/gimg-0117-dee12df0.jpg",
-  "url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.parnoun.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/jpeg",
-  "bytes": 387
  },
  {
   "file": "har-images/gimg-0118-1828f2ec.jpg",
@@ -738,28 +498,10 @@
   "bytes": 38046
  },
  {
-  "file": "har-images/gimg-0123-8b5e9ea8.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3PACoK2b5G7N8Mkf_a3pWuBoPIZraDviLNSJxpM-hQQ&s=10",
-  "mime": "image/jpeg",
-  "bytes": 80189
- },
- {
   "file": "har-images/gimg-0124-d2f1ebe9.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAwHmdkdfzB8JQUCzpDJy1UZkIBFjhas0sjmBB-9B5eA&s=10",
   "mime": "image/jpeg",
   "bytes": 42251
- },
- {
-  "file": "har-images/gimg-0125-e76c0c46.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3ezQXt4iV8iEp6YmPBetKqVRGLtSPls4m-LbHgCdPEQ&s",
-  "mime": "image/jpeg",
-  "bytes": 4150
- },
- {
-  "file": "har-images/gimg-0126-33b2d942.png",
-  "url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://behtarino.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 308
  },
  {
   "file": "har-images/gimg-0127-27847e27.jpg",
@@ -768,34 +510,10 @@
   "bytes": 39541
  },
  {
-  "file": "har-images/gimg-0128-dab1c98c.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.irna.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 377
- },
- {
   "file": "har-images/gimg-0129-dd0cd92e.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbgptisnSZAdv7Ji2MhNNAWE8s_130QNcQjHZf2hfyVA&s=10",
   "mime": "image/jpeg",
   "bytes": 34778
- },
- {
-  "file": "har-images/gimg-0130-1e107da5.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQo9B8Fyg7JCEAI1m8SjxvGWlktRN9ougXfvItfhD4Z4gvclSXmDy0v&s=0",
-  "mime": "image/jpeg",
-  "bytes": 976
- },
- {
-  "file": "har-images/gimg-0131-b8b0ce4f.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRemX0lSMht67ZZ9N0lHynBZNpwQwtqJz7Zrhje8Tq9KTD2Jx3Jii42&s=0",
-  "mime": "image/jpeg",
-  "bytes": 974
- },
- {
-  "file": "har-images/gimg-0132-6a0b5ed4.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoTZvw9vITo3iYyCRdLLKWZLrbx7UZwEgZG_8B5eP9&s=0",
-  "mime": "image/jpeg",
-  "bytes": 965
  },
  {
   "file": "har-images/gimg-0133-6be965fa.jpg",
@@ -816,64 +534,16 @@
   "bytes": 37448
  },
  {
-  "file": "har-images/gimg-0136-c9108044.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaUNmq4KHLhXjzlOS_hshVQdl-6-G5h9DLQzUnEZ3-vQ&s=10",
-  "mime": "image/jpeg",
-  "bytes": 2222
- },
- {
-  "file": "har-images/gimg-0137-cf37fde2.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.jooyeshgar.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 498
- },
- {
   "file": "har-images/gimg-0138-8484a20b.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXaLTe1Zo0ekwsStKECPbp2pSfko7hH5-UmycD6Or1nQ&s",
   "mime": "image/jpeg",
   "bytes": 11781
  },
  {
-  "file": "har-images/gimg-0139-3e43d716.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrMXGwz_XJTEizJsnxadNOWipWsq5A5baYXMgZY4seng&s",
-  "mime": "image/jpeg",
-  "bytes": 6572
- },
- {
-  "file": "har-images/gimg-0140-ea4f20c0.png",
-  "url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://cyrus-shop.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 325
- },
- {
   "file": "har-images/gimg-0141-3494d474.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa2oXDwA2SxK3BUOkM6ShB6cbh5GAMwwRXQ3Qh4tBZEw&s=10",
   "mime": "image/jpeg",
   "bytes": 38426
- },
- {
-  "file": "har-images/gimg-0142-5118b2e3.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyeei0e62T_62iTtjrvVhe4vXZAsm_DlKgfvsEWNG1oQ&s",
-  "mime": "image/jpeg",
-  "bytes": 5554
- },
- {
-  "file": "har-images/gimg-0143-feeecedd.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCp_rr28uPdUOLbKHY-EWLNUD8MHUFRJFcsOo_RcqXsQ&s",
-  "mime": "image/jpeg",
-  "bytes": 4586
- },
- {
-  "file": "har-images/gimg-0144-e7002487.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOY5Kyk4_VTX8M-FRmvp4AB8ujMdivcZDy012Wl9UpSg&s",
-  "mime": "image/jpeg",
-  "bytes": 3678
- },
- {
-  "file": "har-images/gimg-0145-efd889f4.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.sheypoor.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 345
  },
  {
   "file": "har-images/gimg-0146-516e20ac.jpg",
@@ -912,12 +582,6 @@
   "bytes": 52168
  },
  {
-  "file": "har-images/gimg-0152-1c51fbe7.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://shoratribune.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 339
- },
- {
   "file": "har-images/gimg-0153-5ca44c26.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRagxGMw_ficx5R4cLCMxEj-Fs-tZc6i3HE2MNXqcrHCg&s=10",
   "mime": "image/jpeg",
@@ -928,18 +592,6 @@
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOwSbT4htNYj8uLrlEpIZQh6CTBjeyrALhomfHMNQkLg&s",
   "mime": "image/jpeg",
   "bytes": 9120
- },
- {
-  "file": "har-images/gimg-0155-3a2c01b1.png",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHFh-bmByn3ugJVAL7n6m4Sd6OqVvULd90S1jCzJlk5g&s=10",
-  "mime": "image/png",
-  "bytes": 12039
- },
- {
-  "file": "har-images/gimg-0156-925f0171.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.faslesafar.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 482
  },
  {
   "file": "har-images/gimg-0157-ff3f5e8d.jpg",
@@ -972,42 +624,6 @@
   "bytes": 37214
  },
  {
-  "file": "har-images/gimg-0162-297c347a.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.kojaro.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 494
- },
- {
-  "file": "har-images/gimg-0163-1c2a6461.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7UuruzZ2ELYb9tdeuMzL8dGd5wNUxQZF04kgJ8c84_RG_IMKmqhVI&s=0",
-  "mime": "image/jpeg",
-  "bytes": 840
- },
- {
-  "file": "har-images/gimg-0164-2cd7df1c.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKdkXAjRDGO6hB6ZVoyeYVh-xT7qWA67EshOv9enXvGgpw3EMS67yw&s=0",
-  "mime": "image/jpeg",
-  "bytes": 751
- },
- {
-  "file": "har-images/gimg-0165-023c1c36.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_IVYluV0Wxhnmv0ftDXfVGIJGhQvG6RUmMYoAosOBwt5_oq0La_54&s=0",
-  "mime": "image/jpeg",
-  "bytes": 798
- },
- {
-  "file": "har-images/gimg-0166-b428af15.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8DMWqLYDWjRq_Ei-UWBc2Tf3N3elAQFCPKy4SH63mow&s=10",
-  "mime": "image/jpeg",
-  "bytes": 41537
- },
- {
-  "file": "har-images/gimg-0167-f4e3628b.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://irangaah.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 943
- },
- {
   "file": "har-images/gimg-0168-a8d6c078.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzsNj9_AePJJcYNyFK_zzEIB1RdsIx3546LvsJeI5tcg&s=10",
   "mime": "image/jpeg",
@@ -1018,18 +634,6 @@
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnUV5x4wcUu9LPDYWTbxO1NQDhjzgLNHtGlOrv9RNGNA&s=10",
   "mime": "image/jpeg",
   "bytes": 8729
- },
- {
-  "file": "har-images/gimg-0170-8381052a.png",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1vKorFT_MjR-O8AYPkLs1NNiGO23gqAywTWEiZ8uCGA&s=10",
-  "mime": "image/png",
-  "bytes": 3459
- },
- {
-  "file": "har-images/gimg-0171-b0e0a57d.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.irangan.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 225
  },
  {
   "file": "har-images/gimg-0172-f9011590.jpg",
@@ -1050,52 +654,10 @@
   "bytes": 8126
  },
  {
-  "file": "har-images/gimg-0175-44952c02.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm6JgodROuNsCP-c-8bZRX25NAUmdfSSNvX6-JIoz8wg&s=10",
-  "mime": "image/jpeg",
-  "bytes": 28050
- },
- {
-  "file": "har-images/gimg-0176-252027e3.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.tasnimnews.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 665
- },
- {
-  "file": "har-images/gimg-0177-3170f081.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlN1XRx5iF-x9OkT1kM7wz5T4vaRs4kweGl03N1Xh0&s=10",
-  "mime": "image/jpeg",
-  "bytes": 6496
- },
- {
-  "file": "har-images/gimg-0178-f86c0df7.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0qu_v9EFQeNsbXc7G-Z8smvVKBMgJjkzKPo5lJFkfQw&s=10",
-  "mime": "image/jpeg",
-  "bytes": 50752
- },
- {
-  "file": "har-images/gimg-0179-4e6bb490.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://payamema.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 305
- },
- {
   "file": "har-images/gimg-0180-1c10107e.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOXgFWlwWkdYaypVQYz54CiZSq6R1s-tEsRU9OdGn1XA&s=10",
   "mime": "image/jpeg",
   "bytes": 27547
- },
- {
-  "file": "har-images/gimg-0181-8c5d1146.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE-4zRxN1V_jIlbXXuHmigHEd853RfE3sQrxLP_Vtgtw&s=10",
-  "mime": "image/jpeg",
-  "bytes": 42186
- },
- {
-  "file": "har-images/gimg-0182-efd567f3.png",
-  "url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://rahiroo.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 347
  },
  {
   "file": "har-images/gimg-0183-b4dde19f.jpg",
@@ -1110,12 +672,6 @@
   "bytes": 4098
  },
  {
-  "file": "har-images/gimg-0185-5ac04763.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGGvZsVZL2KMR31QMU-YfGGt7qU8hR21tpX_zXfqxPCQ&s",
-  "mime": "image/jpeg",
-  "bytes": 13292
- },
- {
   "file": "har-images/gimg-0186-12c7cfb8.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmpGYQKJ6bcHaYdn0crsF8ZHtL6G6xESRfrVRp0w1EZA&s=10",
   "mime": "image/jpeg",
@@ -1128,46 +684,16 @@
   "bytes": 38055
  },
  {
-  "file": "har-images/gimg-0188-ba18fe74.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://basijnews.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 308
- },
- {
   "file": "har-images/gimg-0189-6ba344b5.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxeH3L42kqu-TRF0ydZbrW2LMzDK9ww8V6TESzmxGykA&s=10",
   "mime": "image/jpeg",
   "bytes": 26662
  },
  {
-  "file": "har-images/gimg-0190-d5de880a.png",
-  "url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.damaavand.net&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 564
- },
- {
   "file": "har-images/gimg-0191-afd0753e.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRubEneytIKxQJkTl0GOtNZjKSAy2wd-82TCoy8x5X38Q&s=10",
   "mime": "image/jpeg",
   "bytes": 16118
- },
- {
-  "file": "har-images/gimg-0192-5ae8e575.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://torshizkhan.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 285
- },
- {
-  "file": "har-images/gimg-0193-5ccbd763.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZhEw0ha98NEwuQ7Cg-6nPm5SZDLmDC3PSSMJtrekWNQ&s=10",
-  "mime": "image/jpeg",
-  "bytes": 3945
- },
- {
-  "file": "har-images/gimg-0194-f06fb73d.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWVUx3mV5bEklNBsiFWtUuv_1FCtleEpABMHn9mzBhiA&s=10",
-  "mime": "image/jpeg",
-  "bytes": 5869
  },
  {
   "file": "har-images/gimg-0195-0132b0a3.jpg",
@@ -1194,22 +720,10 @@
   "bytes": 70495
  },
  {
-  "file": "har-images/gimg-0199-f0260c8b.png",
-  "url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://sooremehr.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 286
- },
- {
   "file": "har-images/gimg-0200-1d35825c.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShk8tk0d9f7rF7RHv1s9xhC4v4n6AhPmyqck6CyDNF5w&s=10",
   "mime": "image/jpeg",
   "bytes": 31216
- },
- {
-  "file": "har-images/gimg-0201-c861788e.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLX6ak6c3UZqke6oEKQtM1O_c-i5f_GOVfflw8mZpLPw&s=10",
-  "mime": "image/jpeg",
-  "bytes": 33310
  },
  {
   "file": "har-images/gimg-0202-9f3614c5.jpg",
@@ -1218,22 +732,10 @@
   "bytes": 6436
  },
  {
-  "file": "har-images/gimg-0203-d1c5ddf2.png",
-  "url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.digikala.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 192
- },
- {
   "file": "har-images/gimg-0204-d33fbbd4.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0Bog0cmyoo2YQCKNoKOE6K_8s_ouRIrOqaT3sV7_z1w&s",
   "mime": "image/jpeg",
   "bytes": 14393
- },
- {
-  "file": "har-images/gimg-0205-c93e48e1.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://sobhtoos.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 368
  },
  {
   "file": "har-images/gimg-0206-1efaacb6.jpg",
@@ -1242,28 +744,10 @@
   "bytes": 36309
  },
  {
-  "file": "har-images/gimg-0207-2cf52c66.png",
-  "url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://farsnews.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 254
- },
- {
-  "file": "har-images/gimg-0208-b07f61ba.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb2Ig0nFeQNi42KyWrF5a_Wt4Qs7lHRNp97OqXyTOlOQ&s=10",
-  "mime": "image/jpeg",
-  "bytes": 5649
- },
- {
   "file": "har-images/gimg-0209-018715b9.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcrJBtijeLkapr-B82oIRp_zYKpfpVnN0grivmGb5slQ&s=10",
   "mime": "image/jpeg",
   "bytes": 7739
- },
- {
-  "file": "har-images/gimg-0210-29726da9.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOqbANwo8EUJrczPm5ZoErk6jxkGGng9t9n2tudsub0A&s",
-  "mime": "image/jpeg",
-  "bytes": 4581
  },
  {
   "file": "har-images/gimg-0211-9b0995b9.jpg",
@@ -1284,64 +768,16 @@
   "bytes": 10480
  },
  {
-  "file": "har-images/gimg-0214-d57bf076.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwLAFy2KGIcfNI-29SRPonf371PM4ZUFPTSnoi-MI1_w&s=10",
-  "mime": "image/jpeg",
-  "bytes": 61989
- },
- {
-  "file": "har-images/gimg-0215-82b91eeb.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0SQuFzxwo9U05UV37DrhvE-C0W8gbYoN9QFai_ujS6A&s=10",
-  "mime": "image/jpeg",
-  "bytes": 8036
- },
- {
-  "file": "har-images/gimg-0216-76f9154f.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7ALafNbWhp5mqI18UyrY0kT93eD-ex5SpTOUh6MucQg&s=10",
-  "mime": "image/jpeg",
-  "bytes": 41611
- },
- {
   "file": "har-images/gimg-0217-e4e742cc.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf9comV-56pZD1ztp0LxCXAuMiggf3YPTlGwTSf3LbMw&s=10",
   "mime": "image/jpeg",
   "bytes": 64478
  },
  {
-  "file": "har-images/gimg-0218-19de9eae.png",
-  "url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://news.emdad.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 952
- },
- {
-  "file": "har-images/gimg-0219-9de9a2a3.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5LexjPRkIsOeoLd2VGbW5wTElWIPk_EkuM9S6OfypHA&s=10",
-  "mime": "image/jpeg",
-  "bytes": 51085
- },
- {
-  "file": "har-images/gimg-0220-23499328.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqqpHIqqNXSu7dVXj1qYV3b4c3mgNumZKpZDgv3jRe0w&s",
-  "mime": "image/jpeg",
-  "bytes": 5486
- },
- {
   "file": "har-images/gimg-0221-06c65509.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS41jveYhHH7JmMhg2WCIoT44eJzuIbyCY2GQ7cVgdtpg&s=10",
   "mime": "image/jpeg",
   "bytes": 22918
- },
- {
-  "file": "har-images/gimg-0222-24f2c92f.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.threads.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 401
- },
- {
-  "file": "har-images/gimg-0223-1745e86e.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNjP90nNOjgMxdA7pNRlJGmppFKzBRJrVXRdzYDO2hcg&s=10",
-  "mime": "image/jpeg",
-  "bytes": 7530
  },
  {
   "file": "har-images/gimg-0224-8fa6e0cd.jpg",
@@ -1374,18 +810,6 @@
   "bytes": 47446
  },
  {
-  "file": "har-images/gimg-0229-6f2d23e1.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKQ7ZNDZBrb7RlmDp0byek4qBI6kpioZF49gAstJuY8A&s=10",
-  "mime": "image/jpeg",
-  "bytes": 46766
- },
- {
-  "file": "har-images/gimg-0230-92fe28ae.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.shabestan.news&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 621
- },
- {
   "file": "har-images/gimg-0231-0ddabf8c.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfabPLKLgRhPnoKFmn5qJ6QinWyPkoT1jDw42B4rlDGA&s=10",
   "mime": "image/jpeg",
@@ -1402,18 +826,6 @@
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3bwphqC9FxU80axUKHpCsCv_n8pe6wO6S5rfFnDrfIw&s=10",
   "mime": "image/jpeg",
   "bytes": 77884
- },
- {
-  "file": "har-images/gimg-0234-ad0c560c.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQEOHEGN7Edj06iGmAf7rKbiEp_znWUTSSUlzKgoG0wg&s=10",
-  "mime": "image/jpeg",
-  "bytes": 43418
- },
- {
-  "file": "har-images/gimg-0235-25996c54.png",
-  "url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://eitaa.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 398
  },
  {
   "file": "har-images/gimg-0236-e67b7f1f.jpg",
@@ -1446,12 +858,6 @@
   "bytes": 10042
  },
  {
-  "file": "har-images/gimg-0241-f9eaa859.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.khorasanpr.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 787
- },
- {
   "file": "har-images/gimg-0242-bc186ac3.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPMCqkiTFUIAWlacZ_59Ij4KHXkIxrjqfYeY3SMwNHKg&s=10",
   "mime": "image/jpeg",
@@ -1482,46 +888,10 @@
   "bytes": 48274
  },
  {
-  "file": "har-images/gimg-0247-277813ed.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSAqhBbPciEMXKerHqmkfOA3_Uwf252aqRW6TgkdnEXg&s=10",
-  "mime": "image/jpeg",
-  "bytes": 84631
- },
- {
   "file": "har-images/gimg-0248-8b232c6e.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-u4BucJ3Z_mfPJpPthM3u_9jfHwjvB2Y9kvIsfQT6Yg&s=10",
   "mime": "image/jpeg",
   "bytes": 7812
- },
- {
-  "file": "har-images/gimg-0249-740f9cce.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpO6KvKq6nveXmiTSX6A88AaF7FoD7DQ2qiG_qeA9b3A&s=10",
-  "mime": "image/jpeg",
-  "bytes": 26346
- },
- {
-  "file": "har-images/gimg-0250-dab04439.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://fa.wikipedia.org&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 372
- },
- {
-  "file": "har-images/gimg-0251-601faf77.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp_Qd0IpzZl3GElRpI1wsHO4Jy1u1dKWXSZ3XaA6f59Q&s=10",
-  "mime": "image/jpeg",
-  "bytes": 5784
- },
- {
-  "file": "har-images/gimg-0252-ce2ce909.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlXJIGcdakUZR4yOLes5420wkWT6a8phdpSM7W_RypmQ&s=10",
-  "mime": "image/jpeg",
-  "bytes": 44806
- },
- {
-  "file": "har-images/gimg-0253-b2577477.png",
-  "url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.faraketab.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 468
  },
  {
   "file": "har-images/gimg-0254-58e7b4f0.jpg",
@@ -1536,52 +906,10 @@
   "bytes": 45376
  },
  {
-  "file": "har-images/gimg-0256-1dfcca17.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRX8QLMV-nD_-nW7Uxjh21lZHD7vYalt8ll16dMbYUDA&s=10",
-  "mime": "image/jpeg",
-  "bytes": 56427
- },
- {
-  "file": "har-images/gimg-0257-9366554e.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTbW9CP9FoDYHm_XSV5DgLW1X0kW3JLB60BmVV0vJljQ&s",
-  "mime": "image/jpeg",
-  "bytes": 4582
- },
- {
-  "file": "har-images/gimg-0258-5d4225ed.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAL10v4g-Jrc_Y6er6F2ZC3SldIPMcuc7U_sIVP4Tjdw&s=10",
-  "mime": "image/jpeg",
-  "bytes": 37999
- },
- {
-  "file": "har-images/gimg-0259-1c8a9d0a.png",
-  "url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://atrafman.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 552
- },
- {
-  "file": "har-images/gimg-0260-162e748e.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoes84Jo5y0SXfcJ6xg2NFoGSpA0G2xggFVK8stH2X4Q&s",
-  "mime": "image/jpeg",
-  "bytes": 4142
- },
- {
   "file": "har-images/gimg-0261-ab5610ce.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBF1uDHR6QOv4qaRVF8jxmYPjJjYDWAEsaGjZCr8mPbw&s=10",
   "mime": "image/jpeg",
   "bytes": 32218
- },
- {
-  "file": "har-images/gimg-0262-4fb1c5be.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGiW20aeC3aqo-uRKxCQhkJwqxkl3vbCbPbXVRUJ_b9w&s",
-  "mime": "image/jpeg",
-  "bytes": 6015
- },
- {
-  "file": "har-images/gimg-0263-c063035c.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=http://www.trjums.ac.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 508
  },
  {
   "file": "har-images/gimg-0264-11351fd7.jpg",
@@ -1590,52 +918,10 @@
   "bytes": 8572
  },
  {
-  "file": "har-images/gimg-0265-83101333.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://fidibo.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 523
- },
- {
   "file": "har-images/gimg-0266-921f71e8.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6Yd081ipEpx8knZv_4DUPirE8iFRq_IZ8DsPl1MnIrw&s=10",
   "mime": "image/jpeg",
   "bytes": 39559
- },
- {
-  "file": "har-images/gimg-0267-e5867ab5.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwASiVdsp9aAt4Dqa_RuZNBSMsRqZRIU_b8CWKvvD_MQ&s",
-  "mime": "image/jpeg",
-  "bytes": 15136
- },
- {
-  "file": "har-images/gimg-0268-3b8fbfe2.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIRjeSEHyUTLfN_aIb0G9wazRa9YjO3zJOl22RIS68Mw&s",
-  "mime": "image/jpeg",
-  "bytes": 8554
- },
- {
-  "file": "har-images/gimg-0269-d41ced87.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://inoti.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 361
- },
- {
-  "file": "har-images/gimg-0270-8d8606ee.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjrksqba750NTiLf5MnwS5pzgVKCOeHm0Y7iVkSYwajQ&s=10",
-  "mime": "image/jpeg",
-  "bytes": 52211
- },
- {
-  "file": "har-images/gimg-0271-5f0b2d65.png",
-  "url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://shishdong.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 423
- },
- {
-  "file": "har-images/gimg-0272-287a3daa.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqgLCHSo-DoXRYp7INDr5Tdh5bQ13b7TdHe4xv2ARmPQ&s",
-  "mime": "image/jpeg",
-  "bytes": 4630
  },
  {
   "file": "har-images/gimg-0273-3a85fc25.jpg",
@@ -1662,24 +948,6 @@
   "bytes": 35583
  },
  {
-  "file": "har-images/gimg-0277-9c336516.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://afar.uspace.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 265
- },
- {
-  "file": "har-images/gimg-0278-bf5cc185.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyDCqqxhAPf9Go-sQfw0-zMloI1bCv016cvUnVw41hmw&s",
-  "mime": "image/jpeg",
-  "bytes": 6388
- },
- {
-  "file": "har-images/gimg-0279-744b81de.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9AALvszT_gSPLigiH3AsuhXYjH1fABwUgYHi0GZ2pZQ&s",
-  "mime": "image/jpeg",
-  "bytes": 9287
- },
- {
   "file": "har-images/gimg-0280-f4384902.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK0Pv5scdSwTKBeuIf_khKXiapoemZ_HsJ1ZfqjD9C2A&s=10",
   "mime": "image/jpeg",
@@ -1692,22 +960,10 @@
   "bytes": 10314
  },
  {
-  "file": "har-images/gimg-0282-26b4c7c0.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTieC1OeiL9fpnOwjHVUVoIVxkFu6iYhSCzKGArvYUrMA&s",
-  "mime": "image/jpeg",
-  "bytes": 3671
- },
- {
   "file": "har-images/gimg-0283-2f13f5f0.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIAOkqlvBMSUZ_hPjeul9MpZSmoEBw3si7FsBzGcGP2w&s=10",
   "mime": "image/jpeg",
   "bytes": 31682
- },
- {
-  "file": "har-images/gimg-0284-966bade3.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://arandtour.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 406
  },
  {
   "file": "har-images/gimg-0285-a2877249.jpg",
@@ -1722,12 +978,6 @@
   "bytes": 11490
  },
  {
-  "file": "har-images/gimg-0287-35a4a391.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://mindtrip.ai&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 537
- },
- {
   "file": "har-images/gimg-0288-c1273e75.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE0pwYeLNdbyAXqdlBeefSQrJDQENOOGbKnY77vgMV1g&s=10",
   "mime": "image/jpeg",
@@ -1740,28 +990,10 @@
   "bytes": 30869
  },
  {
-  "file": "har-images/gimg-0290-9b5d61ac.png",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRphyFGOm8L4iTVZaJDX5Zg4z5FFHTKU5ww07JVfikgOw&s=10",
-  "mime": "image/png",
-  "bytes": 7950
- },
- {
-  "file": "har-images/gimg-0291-59c633ba.png",
-  "url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://mohsenkhezri.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 297
- },
- {
   "file": "har-images/gimg-0292-bc2b1ab6.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfWZFmxHQbOvlgua_XdxXwNPSxMu40uv0JefZajVOacA&s=10",
   "mime": "image/jpeg",
   "bytes": 4222
- },
- {
-  "file": "har-images/gimg-0293-179ac94d.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsMCafwwwAK632YPXxSpHGOnR6qNPxirVNrb2ttfbvYA&s=10",
-  "mime": "image/jpeg",
-  "bytes": 6840
  },
  {
   "file": "har-images/gimg-0294-8d67ea40.jpg",
@@ -1788,30 +1020,6 @@
   "bytes": 10786
  },
  {
-  "file": "har-images/gimg-0298-56f14df8.png",
-  "url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://khabarfarsi.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 359
- },
- {
-  "file": "har-images/gimg-0299-b22a2edf.png",
-  "url": "https://ssl.gstatic.com/gb/images/sprites/p_2x_203a70c24154.png",
-  "mime": "image/png",
-  "bytes": 196684
- },
- {
-  "file": "har-images/gimg-0300-edb7e2d0.png",
-  "url": "https://lh3.googleusercontent.com/a/ACg8ocKdQOGumWyLBnYZv1_LFhdMKr_Wxf48zpkIXsEazKzNNCIR870=s128-b16-cc-rp-mo",
-  "mime": "image/png",
-  "bytes": 9899
- },
- {
-  "file": "har-images/gimg-0301-9f44ec86.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM1bZqbR4S4kCDpGC-9qDi1zIN1b6YSwIW0xSxKhDIug&s",
-  "mime": "image/jpeg",
-  "bytes": 7648
- },
- {
   "file": "har-images/gimg-0302-5f360c0b.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdji0MKt6wP0VZhObYRMAx-8mrOtGgzPYHkIywb8MtoA&s=10",
   "mime": "image/jpeg",
@@ -1828,12 +1036,6 @@
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbFMi8OiHDlhZ9zEmb8vnI0445TXwYvooqXy4Po3MhtA&s",
   "mime": "image/jpeg",
   "bytes": 14217
- },
- {
-  "file": "har-images/gimg-0305-ca1ad575.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQybDx_HKjH2eEViwMG00goIb4NYiiMTbtq4J8nUIsDRA&s=10",
-  "mime": "image/jpeg",
-  "bytes": 8161
  },
  {
   "file": "har-images/gimg-0306-22c32563.jpg",
@@ -1920,12 +1122,6 @@
   "bytes": 14610
  },
  {
-  "file": "har-images/gimg-0320-f89f44cb.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStRpbDOJCGoJwKcNn0WJIOlH6WylQYOK3Dp4uCvKqLDg&s=10",
-  "mime": "image/jpeg",
-  "bytes": 9940
- },
- {
   "file": "har-images/gimg-0321-4e9cb9a6.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHfVsXrFVaFMAwA4XzIn2FZwJY_JbzEXTXjAg5hEaIsg&s=10",
   "mime": "image/jpeg",
@@ -1962,40 +1158,16 @@
   "bytes": 47578
  },
  {
-  "file": "har-images/gimg-0327-d4af850b.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS--7TsZDU32MkFpeYMjFKW2iovJtCjZOIzIAxi9QH_xw&s",
-  "mime": "image/jpeg",
-  "bytes": 8712
- },
- {
-  "file": "har-images/gimg-0328-e768b067.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9rRE3h8MCzOOMRy-E0xFryKZWK78k4N0j18a6MZrHlQ&s",
-  "mime": "image/jpeg",
-  "bytes": 6144
- },
- {
   "file": "har-images/gimg-0329-3b16ad48.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfY3uNJLP_CCJjEbtCjArgO9LWUIPS1A0zOQFaIGS1Ig&s=10",
   "mime": "image/jpeg",
   "bytes": 31799
  },
  {
-  "file": "har-images/gimg-0330-e883b136.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDNFxXVh81R87SbNXUUHJN5C2A5mOC6CIjp8ncgn2ofg&s",
-  "mime": "image/jpeg",
-  "bytes": 7086
- },
- {
   "file": "har-images/gimg-0331-3d98a84e.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeooJ4g-K-mS3w6_CPYIrUzr4Nz1hTtFjmyU3mJdftUw&s=10",
   "mime": "image/jpeg",
   "bytes": 28011
- },
- {
-  "file": "har-images/gimg-0332-79deaf11.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3FhF4d4TNq0ym_bHjecHukYfKaySXI6SIO2kjJ8_x3A&s",
-  "mime": "image/jpeg",
-  "bytes": 9620
  },
  {
   "file": "har-images/gimg-0333-d606e837.jpg",
@@ -2062,12 +1234,6 @@
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLOr_lANUPmtHO8M97P9lPrFzGoyPck6T2hw4NgXRwYw&s=10",
   "mime": "image/jpeg",
   "bytes": 43995
- },
- {
-  "file": "har-images/gimg-0344-05261cb7.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_MnimEooO9S4rUUUrALuLB1-StvM1TLfe9rCmhU3L4g&s=10",
-  "mime": "image/jpeg",
-  "bytes": 9303
  },
  {
   "file": "har-images/gimg-0345-25bce669.jpg",
@@ -2148,18 +1314,6 @@
   "bytes": 70027
  },
  {
-  "file": "har-images/gimg-0358-7b09d4f9.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuh-e3PeC9UKt4tcwk5IJkproIitKq8C9Dq-aTgxKJbA&s",
-  "mime": "image/jpeg",
-  "bytes": 7667
- },
- {
-  "file": "har-images/gimg-0359-bd2d1dbc.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ0EYbxA3gZrBRTn8hKP2nY_-GwNrfxUFivhzxs3AkRw&s=10",
-  "mime": "image/jpeg",
-  "bytes": 5633
- },
- {
   "file": "har-images/gimg-0360-72fba6d0.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRLfafTVNUrMpiJ7vZ8FDvjE9rSH0K9Ju0S16myD2REA&s=10",
   "mime": "image/jpeg",
@@ -2208,52 +1362,16 @@
   "bytes": 19511
  },
  {
-  "file": "har-images/gimg-0368-90dbc174.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5Ii1Ru5jJFbWUGm5ODLujUb1VlqAhODIAiSkhzUwTIA&s",
-  "mime": "image/jpeg",
-  "bytes": 4864
- },
- {
   "file": "har-images/gimg-0369-91d99040.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF3UxqtHWfTDkOWiOwlGG-pL8H965LOvotbPWBvJtVLA&s",
   "mime": "image/jpeg",
   "bytes": 15419
  },
  {
-  "file": "har-images/gimg-0370-a526e77a.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThyKK1UM1rWyyJIECHrM9BCorhZuEcuZa3IiIT1FmFzQ&s",
-  "mime": "image/jpeg",
-  "bytes": 5817
- },
- {
-  "file": "har-images/gimg-0371-c13835e3.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSMq1scuJn-wVjue3ukKGm0MPBjdq3-7svkx5LDcUm3BZTWG2reoGI&s=0",
-  "mime": "image/jpeg",
-  "bytes": 1171
- },
- {
-  "file": "har-images/gimg-0372-f8e29a9e.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEx4KnBjeScXOqCGArJrflqjQTSMrlmgwSn00ld9E_YTLKK1GX2dQq&s=0",
-  "mime": "image/jpeg",
-  "bytes": 783
- },
- {
-  "file": "har-images/gimg-0373-187eef43.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjbc-G2SJZxac3ifB5NmrAEh50C8_iTzJvIPV_AQkF2pkxtXmoSJQO&s=0",
-  "mime": "image/jpeg",
-  "bytes": 1152
- },
- {
   "file": "har-images/gimg-0374-331e9b38.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH_N4FP133g7BcwmOOvWsFB6bITnp1lV0qSGqd5wGgiA&s=10",
   "mime": "image/jpeg",
   "bytes": 29712
- },
- {
-  "file": "har-images/gimg-0375-008127b6.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvb2LLS6_IHTJZ52nTYaEm0EM49cd_Bj8dpd42xYoKZQ&s",
-  "mime": "image/jpeg",
-  "bytes": 8103
  },
  {
   "file": "har-images/gimg-0376-d3ce1be0.jpg",
@@ -2274,12 +1392,6 @@
   "bytes": 17910
  },
  {
-  "file": "har-images/gimg-0379-89fd2991.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBMVSFc5G6y-y-uZCDU6hl3Fz6Up2DkDD5I8YwNfZQEg&s",
-  "mime": "image/jpeg",
-  "bytes": 8819
- },
- {
   "file": "har-images/gimg-0380-3a8ec7e7.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiX9lttS1eINPmUas92hZCLBTAqmzA1WlfTTIHQv3UYw&s",
   "mime": "image/jpeg",
@@ -2296,12 +1408,6 @@
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqmCsrARITY4-cNyenQ3_0d9K93zErQ3JjpI74akKA7A&s=10",
   "mime": "image/jpeg",
   "bytes": 45641
- },
- {
-  "file": "har-images/gimg-0383-8dbd199c.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2Sq6zBaKoBCJbk-fKkfgLTwhMpgGuknCPaKKr8fiU7g&s",
-  "mime": "image/jpeg",
-  "bytes": 5685
  },
  {
   "file": "har-images/gimg-0384-658bff65.jpg",
@@ -2328,12 +1434,6 @@
   "bytes": 46093
  },
  {
-  "file": "har-images/gimg-0388-7be8d495.png",
-  "url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://respina24.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 325
- },
- {
   "file": "har-images/gimg-0389-4181f0a0.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr6zSgCYDPfgXmalW0Qewyt2hNaMw3c8mHPKDJpb_6bA&s=10",
   "mime": "image/jpeg",
@@ -2352,18 +1452,6 @@
   "bytes": 40876
  },
  {
-  "file": "har-images/gimg-0392-bad789f7.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6WzhwXFQv8JqNOnudlUmTVIE0LZX5IrJ9BErzyga67A&s",
-  "mime": "image/jpeg",
-  "bytes": 9537
- },
- {
-  "file": "har-images/gimg-0393-54644f2f.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbDJBuBm3QAsxMhsbqaj_AVvnwqy2krpk_2nzRubYaZA&s",
-  "mime": "image/jpeg",
-  "bytes": 6945
- },
- {
   "file": "har-images/gimg-0394-3a99dac9.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvRlPOooACsDZoS3-YkN4CMFeIcZOytVPO5tJe2dpE3A&s=10",
   "mime": "image/jpeg",
@@ -2374,18 +1462,6 @@
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDK4Nw2DMmrwbdxo_hpoke50ErjZCWwy0TIOXilQ5A3g&s=10",
   "mime": "image/jpeg",
   "bytes": 60579
- },
- {
-  "file": "har-images/gimg-0396-6aac1bf9.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://seeiran.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 575
- },
- {
-  "file": "har-images/gimg-0397-39dce4b2.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-OiDJKxILoSOaNxZAlmbhPYwh1UUX_tZYH_FEznnOaA&s=10",
-  "mime": "image/jpeg",
-  "bytes": 8356
  },
  {
   "file": "har-images/gimg-0398-19ac7ce0.jpg",
@@ -2406,34 +1482,10 @@
   "bytes": 27388
  },
  {
-  "file": "har-images/gimg-0401-ec96280f.png",
-  "url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.alaedin.travel&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 468
- },
- {
-  "file": "har-images/gimg-0402-3878f402.png",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYZmkknLXXWbU2K46-c9ciZh5azQu5zTbk383qUTZRzw&s=10",
-  "mime": "image/png",
-  "bytes": 9743
- },
- {
-  "file": "har-images/gimg-0403-2bd63930.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLgSfRUxiqzdDI5OB9sppqaGF34NB9jeRvxDTBqmti3A&s",
-  "mime": "image/jpeg",
-  "bytes": 2816
- },
- {
   "file": "har-images/gimg-0404-9e7ecb71.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL4qbCSvQuuSp9n1DcKC7nJMzCOBrLTSO_lTQckjVWIw&s=10",
   "mime": "image/jpeg",
   "bytes": 20979
- },
- {
-  "file": "har-images/gimg-0405-26ef0923.png",
-  "url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.nabzevatan.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 437
  },
  {
   "file": "har-images/gimg-0406-2caa2b4f.jpg",
@@ -2454,34 +1506,16 @@
   "bytes": 40090
  },
  {
-  "file": "har-images/gimg-0409-b9f59f32.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYKAdX5Hrg5N6S9l5pV0JRy7Buw1IGCOoMPWduSwbp4w&s",
-  "mime": "image/jpeg",
-  "bytes": 9894
- },
- {
   "file": "har-images/gimg-0410-8ca86c3a.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSws0Il2Htja9YhDt0nUOIp90H6wdGNgNg4vVt_UEcyqw&s=10",
   "mime": "image/jpeg",
   "bytes": 29666
  },
  {
-  "file": "har-images/gimg-0411-d0dca6cd.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ46LuFU3Xd8G_N2wUndskEMLIF2sP_KEMMj8irvBp5zg&s",
-  "mime": "image/jpeg",
-  "bytes": 7460
- },
- {
   "file": "har-images/gimg-0412-f8354b8a.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1_MMwm3QB1j9q98S5jxB4A-4e5NP-rfR_2On4Ypzoaw&s",
   "mime": "image/jpeg",
   "bytes": 14662
- },
- {
-  "file": "har-images/gimg-0413-e1f23afd.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSPGLiBsbTyXPh8xjVj7EEVXFftDGvKwCan4bdfrVCpg&s=10",
-  "mime": "image/jpeg",
-  "bytes": 6609
  },
  {
   "file": "har-images/gimg-0414-c1360626.jpg",
@@ -2494,12 +1528,6 @@
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTncSj49HcRyMOL1rbXH1r55viV5eJzJZZZUeSplqylMw&s=10",
   "mime": "image/jpeg",
   "bytes": 35876
- },
- {
-  "file": "har-images/gimg-0416-8f125e80.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://mahoor.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 818
  },
  {
   "file": "har-images/gimg-0417-8f74e9a9.jpg",
@@ -2544,12 +1572,6 @@
   "bytes": 22780
  },
  {
-  "file": "har-images/gimg-0424-63c7fffb.png",
-  "url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 274
- },
- {
   "file": "har-images/gimg-0425-78453a7d.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzbL6QuP3L7SkyNv7co6YG8F0ubBMRfsoTYwq_8kfuYA&s",
   "mime": "image/jpeg",
@@ -2580,12 +1602,6 @@
   "bytes": 33306
  },
  {
-  "file": "har-images/gimg-0430-00b38774.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToRixac_tu69AVsErUbE8BLhk94C6o6Zwfnxik5I8BBA&s=10",
-  "mime": "image/jpeg",
-  "bytes": 5136
- },
- {
   "file": "har-images/gimg-0431-91c09d6b.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmNoRg67-i-lBhh2ecQgeyKAKHQFHVH-1v01w-nnzHfw&s=10",
   "mime": "image/jpeg",
@@ -2598,34 +1614,16 @@
   "bytes": 49327
  },
  {
-  "file": "har-images/gimg-0433-d4e711e0.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://bashgahfarhangian.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 331
- },
- {
   "file": "har-images/gimg-0434-17e6bbb5.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwUdKR_xP2Hjw4kDZtf8-_BTzJ-gOfaWKLSeME6wDHnA&s=10",
   "mime": "image/jpeg",
   "bytes": 85025
  },
  {
-  "file": "har-images/gimg-0435-05b9866a.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbB-gH1n66Xmy0Ih4jrxQ6WLRnYYUi_VwEQU12nAFYkQ&s",
-  "mime": "image/jpeg",
-  "bytes": 6406
- },
- {
   "file": "har-images/gimg-0436-b79f7f18.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqjU1z2_lbZSvGzpRD18a7YgLL4UCbHdB-apwQdoxU7w&s=10",
   "mime": "image/jpeg",
   "bytes": 46769
- },
- {
-  "file": "har-images/gimg-0437-b672b9a4.png",
-  "url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://pmnet.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 533
  },
  {
   "file": "har-images/gimg-0438-0e75760a.jpg",
@@ -2652,28 +1650,10 @@
   "bytes": 17812
  },
  {
-  "file": "har-images/gimg-0442-3d23e521.png",
-  "url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://taaghche.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 226
- },
- {
-  "file": "har-images/gimg-0443-0a0cf447.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDVWflUNukiOrH-bWb622zF8yGox5URW6xgYR1MBWjpw&s",
-  "mime": "image/jpeg",
-  "bytes": 9730
- },
- {
   "file": "har-images/gimg-0444-d695e8cc.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz7EhwSOxJi9zIA5KYK4_izObbAUY6_A_eh3JAbmN-Lg&s=10",
   "mime": "image/jpeg",
   "bytes": 47325
- },
- {
-  "file": "har-images/gimg-0445-fab22186.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsKt7ydCNDjVe_yewswAA5hI2kIl8oPpN7rFU7wINuRw&s=10",
-  "mime": "image/jpeg",
-  "bytes": 7077
  },
  {
   "file": "har-images/gimg-0446-eaa07336.jpg",
@@ -2682,28 +1662,10 @@
   "bytes": 49112
  },
  {
-  "file": "har-images/gimg-0447-d4ae1c5a.png",
-  "url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://wikijoo.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 793
- },
- {
   "file": "har-images/gimg-0448-c1897171.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbgBOZ1WNOu62ot4qmTicoz5JIzN7pVb3wuOEWzXcFPg&s=10",
   "mime": "image/jpeg",
   "bytes": 31053
- },
- {
-  "file": "har-images/gimg-0449-bc04bb8b.png",
-  "url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://fa.icro.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 333
- },
- {
-  "file": "har-images/gimg-0450-2feb2cd0.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2XdrykKxYNs2Rfwm-xngBcLiDvwsccyvGHNIIffQklg&s=10",
-  "mime": "image/jpeg",
-  "bytes": 3181
  },
  {
   "file": "har-images/gimg-0451-931b4e38.jpg",
@@ -2718,12 +1680,6 @@
   "bytes": 67102
  },
  {
-  "file": "har-images/gimg-0453-1c3a69bc.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.otaghak.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 294
- },
- {
   "file": "har-images/gimg-0454-8bce825d.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwr8bW45SLXLxRRy0hrFRAqD_vMir3gbS1MfgCEYWM6w&s=10",
   "mime": "image/jpeg",
@@ -2736,22 +1692,10 @@
   "bytes": 12878
  },
  {
-  "file": "har-images/gimg-0456-14d7525c.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ZE6U1qDTDZCzMHGIi9-762_ztFZ56v0SclbXkqSlxQ&s",
-  "mime": "image/jpeg",
-  "bytes": 6878
- },
- {
   "file": "har-images/gimg-0457-c1be70bc.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREHPPnmFn3PeA9H1Zg7rQdCcIh2V8fqDCqA8kZ1uuIQg&s=10",
   "mime": "image/jpeg",
   "bytes": 41805
- },
- {
-  "file": "har-images/gimg-0458-fd7664b2.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://sarasari.khorasanonline.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 367
  },
  {
   "file": "har-images/gimg-0459-e0a71c2e.jpg",
@@ -2814,12 +1758,6 @@
   "bytes": 20428
  },
  {
-  "file": "har-images/gimg-0469-8d351ffc.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://ozhangasht.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 569
- },
- {
   "file": "har-images/gimg-0470-50c406e3.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmDjX4MgY_2tQueDD_tDjK_rcsjzF4LEGbGJo-uSEWuQ&s=10",
   "mime": "image/jpeg",
@@ -2830,12 +1768,6 @@
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRR7mU_NTxrVlZztABeRsk0le9lmjHUmnlKEekZkTt0w&s=10",
   "mime": "image/jpeg",
   "bytes": 45134
- },
- {
-  "file": "har-images/gimg-0472-0a811780.png",
-  "url": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.kenso.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 308
  },
  {
   "file": "har-images/gimg-0473-2d3b8f98.jpg",
@@ -2850,34 +1782,16 @@
   "bytes": 42694
  },
  {
-  "file": "har-images/gimg-0475-e057c754.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.jabama.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 473
- },
- {
   "file": "har-images/gimg-0476-5c2695f0.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSemPYZTIRbM5Dd3EYwbYnr4NabWxMstbJEHb9UUEMtg&s=10",
   "mime": "image/jpeg",
   "bytes": 35363
  },
  {
-  "file": "har-images/gimg-0477-a012bb5d.png",
-  "url": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.iranbomgardi.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 318
- },
- {
   "file": "har-images/gimg-0478-40876a0d.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhTeLxIk3mGEwtQCSac6KosH7Q-IoPxJE6Es46kwsohg&s=10",
   "mime": "image/jpeg",
   "bytes": 17852
- },
- {
-  "file": "har-images/gimg-0479-9f2586a2.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://emalls.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 234
  },
  {
   "file": "har-images/gimg-0480-d556b730.jpg",
@@ -2934,34 +1848,10 @@
   "bytes": 45473
  },
  {
-  "file": "har-images/gimg-0489-07986a36.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTduVv6T8GN1zG8XoynT3eW7LKOsZfikNEVNQMgxxYftg&s",
-  "mime": "image/jpeg",
-  "bytes": 7336
- },
- {
   "file": "har-images/gimg-0490-26aa9be9.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSisjXpULXoAevkcMnvJikXSuj0Q6GMWz2IublywRwOA&s=10",
   "mime": "image/jpeg",
   "bytes": 39248
- },
- {
-  "file": "har-images/gimg-0491-4b416a86.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://taropod.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 491
- },
- {
-  "file": "har-images/gimg-0492-9b26fa92.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_c45s_dEQYdoJa1PgJ5q6S_h588Z22-HUXQlDy3ZK4Q&s",
-  "mime": "image/jpeg",
-  "bytes": 8719
- },
- {
-  "file": "har-images/gimg-0493-479bcf95.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8_IjMkzcomU9Mz3RRcqkFU4kVflXlc_STT5LU2Rjw_g&s",
-  "mime": "image/jpeg",
-  "bytes": 8894
  },
  {
   "file": "har-images/gimg-0494-01d18d97.jpg",
@@ -2976,22 +1866,10 @@
   "bytes": 63361
  },
  {
-  "file": "har-images/gimg-0496-2ecb78cc.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.jimbo.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 207
- },
- {
   "file": "har-images/gimg-0497-a679b20c.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCuxsej5pm98tasVuBAP-5xbF7uahW6bfFgwi3cODhOQ&s=10",
   "mime": "image/jpeg",
   "bytes": 53814
- },
- {
-  "file": "har-images/gimg-0498-3791cd91.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://chamedankhabar.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 289
  },
  {
   "file": "har-images/gimg-0499-7c2888c4.jpg",
@@ -3024,12 +1902,6 @@
   "bytes": 41492
  },
  {
-  "file": "har-images/gimg-0504-228f49c2.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj7COg_LyL6-TWIpXYGVPCMTOAjmxmir9cEdJxsBByQw&s",
-  "mime": "image/jpeg",
-  "bytes": 8891
- },
- {
   "file": "har-images/gimg-0505-356ebfe7.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT51LBJwmLeJ_kiDKPyYWhYO5SDHAUvnGhK-fiYx8LHSw&s=10",
   "mime": "image/jpeg",
@@ -3046,12 +1918,6 @@
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO4qtVzz0vVHkJoAJyQJzTcWXDI7x06n8Rb_LUd18oxg&s=10",
   "mime": "image/jpeg",
   "bytes": 13400
- },
- {
-  "file": "har-images/gimg-0508-1225a707.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuzE7JVdRduaeXnVyOC5kg11hlIy_f6sO0vn3753ZlrA&s",
-  "mime": "image/jpeg",
-  "bytes": 4016
  },
  {
   "file": "har-images/gimg-0509-6cc464fd.jpg",
@@ -3084,12 +1950,6 @@
   "bytes": 49634
  },
  {
-  "file": "har-images/gimg-0514-73335514.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLuREWizjMst98bHnDaAOK8FS2Let5V9ULno9dLYNJyA&s",
-  "mime": "image/jpeg",
-  "bytes": 8077
- },
- {
   "file": "har-images/gimg-0515-274c7828.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcBVSNDsbzEKkEwXVRInrJbOszMRfdXX9ElCwiCYCzkg&s=10",
   "mime": "image/jpeg",
@@ -3112,12 +1972,6 @@
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRULaZqdtKTtrYCHPcxFl00xUXGSduteabxXOJVWPzew&s=10",
   "mime": "image/jpeg",
   "bytes": 42184
- },
- {
-  "file": "har-images/gimg-0519-9507c778.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLuRkpN3za1u6ru79fTXONdAOaLFpVQjeroCqKkOQCkw&s=10",
-  "mime": "image/jpeg",
-  "bytes": 5980
  },
  {
   "file": "har-images/gimg-0520-c7d7d046.jpg",
@@ -3166,12 +2020,6 @@
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4QNyacuXjEbUDrEw8mTP6wJvQgnX4dmAmrcdJGdfvEw&s",
   "mime": "image/jpeg",
   "bytes": 17833
- },
- {
-  "file": "har-images/gimg-0528-46de471d.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://fa.tripyar.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 435
  },
  {
   "file": "har-images/gimg-0529-230276a0.jpg",
@@ -3234,12 +2082,6 @@
   "bytes": 45357
  },
  {
-  "file": "har-images/gimg-0539-fd3e8798.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://neshan.org&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 489
- },
- {
   "file": "har-images/gimg-0540-bab09735.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX5yKEiKmhTIPBS70ddSsjcFeJQUiFu3H8HLHJ2Ho2wQ&s=10",
   "mime": "image/jpeg",
@@ -3270,28 +2112,10 @@
   "bytes": 11267
  },
  {
-  "file": "har-images/gimg-0545-f2dd89b8.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk9htTtbO_TZC2psWVMZ5GDh1erbsnfUtNMtcj5bRM0A&s",
-  "mime": "image/jpeg",
-  "bytes": 7966
- },
- {
-  "file": "har-images/gimg-0546-c5618db8.png",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVa1vb3CMljF_YxisitXrjrKiiegmK85omLUSsabO-OQ&s=10",
-  "mime": "image/png",
-  "bytes": 289
- },
- {
   "file": "har-images/gimg-0547-d520d62f.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ5kUWHAFMqLL4M7uYY3uHc7pMLl8kXYsJbI6GsK8L1Q&s=10",
   "mime": "image/jpeg",
   "bytes": 74576
- },
- {
-  "file": "har-images/gimg-0548-d88c7a63.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI_QxESyu6XxQ_551f4mDt8AclT4c5ebpzMqz9eBoyepNRMK-lvxkKS7o&s=10",
-  "mime": "image/jpeg",
-  "bytes": 8836
  },
  {
   "file": "har-images/gimg-0549-a89ceeeb.jpg",
@@ -3304,12 +2128,6 @@
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4Drkk7Oi8h974eqXuTwqkWxPd_gZGo0AyV35VTADh0A&s=10",
   "mime": "image/jpeg",
   "bytes": 51725
- },
- {
-  "file": "har-images/gimg-0551-aaa82774.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdvWe2Hbu43xmsuc33qQZGXjZxidgx8xWhKeBHYjJ-Q&s",
-  "mime": "image/jpeg",
-  "bytes": 9080
  },
  {
   "file": "har-images/gimg-0552-e4daeb28.jpg",
@@ -3330,12 +2148,6 @@
   "bytes": 43668
  },
  {
-  "file": "har-images/gimg-0555-b86ff028.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://farahancarpet.com&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 295
- },
- {
   "file": "har-images/gimg-0556-b5e1fa92.png",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHc-9ZJB3CYU7XIISDjUvsq1q1gKbY7E0wnPJoWj_MfA&s=10",
   "mime": "image/png",
@@ -3354,28 +2166,10 @@
   "bytes": 34757
  },
  {
-  "file": "har-images/gimg-0559-77e036f7.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlGrkdeaHjXhHqntDFh-uN0AUEw5V_D1q2vAh0NUqPMA&s",
-  "mime": "image/jpeg",
-  "bytes": 8158
- },
- {
-  "file": "har-images/gimg-0560-bc7dbe0b.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStb6Y8Le0S581wq8NGfxyMVk_sAva02ho13uHevXMLsQ&s",
-  "mime": "image/jpeg",
-  "bytes": 9522
- },
- {
   "file": "har-images/gimg-0561-fe6678e9.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyTOu8aj4Y5Xp39Tg2gAgTU0Y6nyCOe6grw1AG196Qr-qicDVNcc6ay7U&s=10",
   "mime": "image/jpeg",
   "bytes": 13832
- },
- {
-  "file": "har-images/gimg-0562-bc0acd2c.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZgjzdX8jkezcOzIseywSCJwjW3zBsepkfdF9twAir4g&s",
-  "mime": "image/jpeg",
-  "bytes": 6798
  },
  {
   "file": "har-images/gimg-0563-4b0fd0a5.jpg",
@@ -3414,18 +2208,6 @@
   "bytes": 27182
  },
  {
-  "file": "har-images/gimg-0569-f3597c3b.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbx7sN-aGGbhA4T5UsKpKzponvmxzc-vAdjLE4-i2tCQ&s=10",
-  "mime": "image/jpeg",
-  "bytes": 8155
- },
- {
-  "file": "har-images/gimg-0570-0d38174b.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrLa0qlPAwNL6C55d55UzEbptmCiz3TEzxJG-5h70zqw&s",
-  "mime": "image/jpeg",
-  "bytes": 7766
- },
- {
   "file": "har-images/gimg-0571-b1b213dd.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTBHoYNjDeZ75YuNeqHy52RsCh9vSudvmfDBIChxhTUg&s=10",
   "mime": "image/jpeg",
@@ -3436,12 +2218,6 @@
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqkE7KVwt3ePygo564_15o6kt139g8eIrS6eP44mAgsQ&s=10",
   "mime": "image/jpeg",
   "bytes": 10525
- },
- {
-  "file": "har-images/gimg-0573-08be5d40.png",
-  "url": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://lendo.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 270
  },
  {
   "file": "har-images/gimg-0574-a74f837e.jpg",
@@ -3460,12 +2236,6 @@
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH4AedykU3jMk8Pn_yRvo4MDbnpZHVITVnDXz2cb_fVw&s=10",
   "mime": "image/jpeg",
   "bytes": 26928
- },
- {
-  "file": "har-images/gimg-0577-8b608cb1.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ7tAk3ZZYWbXYMLeowWkqRC3UcjHitbgKjvvq8tVMgg&s=10",
-  "mime": "image/jpeg",
-  "bytes": 5883
  },
  {
   "file": "har-images/gimg-0578-982ca585.jpg",
@@ -3534,12 +2304,6 @@
   "bytes": 31464
  },
  {
-  "file": "har-images/gimg-0589-7a44153a.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6J1yt_Cw0P4cu4F1hM-IbtIGf1uBc6kRgqfwCIbDGIg&s",
-  "mime": "image/jpeg",
-  "bytes": 9237
- },
- {
   "file": "har-images/gimg-0590-60eeefad.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpQjXNIanzs5XqF9ak4kFJQEvxCyCFAr4bQxelahx_PQ&s=10",
   "mime": "image/jpeg",
@@ -3568,12 +2332,6 @@
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKhBLCqp2DIp5D2UFGT01c-8OyR4PiV9llnXH7tIyV4Q&s=10",
   "mime": "image/jpeg",
   "bytes": 43350
- },
- {
-  "file": "har-images/gimg-0595-f7b943a6.png",
-  "url": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://ghalamchionline.ir&client=IMAGE_SEARCH&size=16&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-  "mime": "image/png",
-  "bytes": 460
  },
  {
   "file": "har-images/gimg-0596-e7e3325a.jpg",
@@ -3622,12 +2380,6 @@
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx0r_O-WFXc3uT7patfkHUB4ce3sFu_TA4dPL66nxLbg&s=10",
   "mime": "image/jpeg",
   "bytes": 27379
- },
- {
-  "file": "har-images/gimg-0604-ee58cfaa.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC7-TkIf_sIrF8nD_ME04cjg-Ke3_4E56bz2oFJIBtVw&s",
-  "mime": "image/jpeg",
-  "bytes": 9449
  },
  {
   "file": "har-images/gimg-0605-e5ce2dcf.jpg",
@@ -3834,12 +2586,6 @@
   "bytes": 13235
  },
  {
-  "file": "har-images/gimg-0639-3a98cd56.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-C6jLNl9HVSTd3s-4KC_9KfYxT4VknR_uCyzhxEiptw&s=10",
-  "mime": "image/jpeg",
-  "bytes": 7833
- },
- {
   "file": "har-images/gimg-0640-e181770b.jpg",
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFv60jcYv8pCc9i9lq0A2h2MEwIK-TRMjXKHptqaHyiA&s=10",
   "mime": "image/jpeg",
@@ -3850,12 +2596,6 @@
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsaxk4ivNCNvuvofCIJ5Hnt-GNEL3WKc9kP3MdHwgSZQ&s=10",
   "mime": "image/jpeg",
   "bytes": 27277
- },
- {
-  "file": "har-images/gimg-0642-e309f9ed.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5_MbhPqx4Bh0bhMW9yxeVQRgt0ptitRaDNmhl5bKKjw&s",
-  "mime": "image/jpeg",
-  "bytes": 5475
  },
  {
   "file": "har-images/gimg-0643-68c30e9c.jpg",
@@ -3886,11 +2626,5 @@
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFLjS-wQXldTmmO7ehbLaORY1Uqctc52a3MHFO2y4gEQ&s=10",
   "mime": "image/jpeg",
   "bytes": 33826
- },
- {
-  "file": "har-images/gimg-0648-9ef99a77.jpg",
-  "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYfttizXEWXPtuboHGPwPlPJKx5PUzUieMeRMWMKoUqA&s",
-  "mime": "image/jpeg",
-  "bytes": 7141
  }
 ]

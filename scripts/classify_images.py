@@ -47,7 +47,7 @@ def vlm_classify(img: Path):
             for cat in ("PERSON", "FARAT_TEXTILE", "LOOM_TOOL", "ICON_JUNK"):
                 if cat in first:
                     desc = " ".join(content.strip().splitlines()[1:])[:160]
-                    time.sleep(1.5)
+                    time.sleep(4)
                     return cat, desc
             return "ICON_JUNK", "unparseable"
         except subprocess.CalledProcessError:

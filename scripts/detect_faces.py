@@ -82,8 +82,9 @@ def detect_folder(folder: Path, crops_dir: Path, rows: list, min_size: int, seen
             if crop.size == 0:
                 continue
             import hashlib
-            hsh = hashlib.sha256(crop.tobytes()).hexdigest()[:12]
-            if hsh in seen_hashes:
+            ok, buf = cv2.imencode('.jpg', crop, [cv2.IMWRITE_JPEG_QUALITY, 90])
+            hsh = hashlib.sha256(buf.tobytes()).hexdigest()[:16]
+            if hsh in seen_hashes or hsh in globals().get("KNOWN_HASHES", set()):
                 continue
             seen_hashes.add(hsh)
             FACE_COUNTER += 1
@@ -94,7 +95,7 @@ def detect_folder(folder: Path, crops_dir: Path, rows: list, min_size: int, seen
                 "face_id": fid, "file": f"crops/{fid}.jpg",
                 "parent_image": str(img_path), "source_url": src_map.get(img_path.name, ""),
                 "face_w": int(w), "face_h": int(h),
-                "identified_as": "", "notes": "",
+                "identified_as": "", "notes": "", "crop_hash": hsh,
             })
     return len(images)
 
@@ -113,22 +114,29 @@ def main():
 
     rows = []
     seen_hashes = set()
-    # resume support: load existing csv (preserve ALL existing columns)
+    # resume support: load existing csv (preserve ALL existing columns) + cross-run dedupe
     csv_path = out_dir / "_faces.csv"
     fieldnames = None
+    known_hashes = set()
     if csv_path.exists():
         with open(csv_path, encoding="utf-8-sig") as f:
             reader = csv.DictReader(f)
             fieldnames = list(reader.fieldnames or [])
             for r in reader:
                 rows.append(r)
+                if r.get("crop_hash"):
+                    known_hashes.add(r["crop_hash"])
         globals()["FACE_COUNTER"] = len(rows)
     base_fields = ["face_id", "file", "parent_image", "source_url", "face_w", "face_h",
-                   "identified_as", "notes"]
+                   "identified_as", "notes", "crop_hash"]
     fieldnames = fieldnames or base_fields
-    for col in ("vlm_status", "vlm_description"):
+    for col in ("vlm_status", "vlm_description", "crop_hash"):
         if col not in fieldnames:
             fieldnames.append(col)
+            if col == "crop_hash":
+                for r in rows:
+                    r[col] = ""
+    globals()["KNOWN_HASHES"] = known_hashes
 
     srcs = [REPO / s for s in args.src] if args.src else [REPO / "images" / "har-sweep"]
     scanned = 0

@@ -736,7 +736,8 @@ class Intake:
                 vf = ((it.get("facts") or {}).get("extra") or {}).get("video_file") or ""
                 if vf:
                     m["notes"] = (m.get("notes") or "") + f" | video file: video/files/{Path(vf).name}"
-        bulk = {"aparat": "video/files", "news2": "docs/files", "market2": "images/product-photos"}
+        bulk = {"aparat": "video/files", "news2": "docs/files", "market2": "images/product-photos",
+                "market3": "images/product-photos"}
         for wdir, rel_dir in bulk.items():
             src_dir = self.work / wdir / "downloads"
             if src_dir.exists():

@@ -42,21 +42,26 @@ This file tracks **every source** researched and harvested by the AI agent and m
 
 | Source | URL | Type | Category | Status | License / Access | First Harvested | Notes |
 |---|---|---|---|---|---|---|---|
-| Aparat | https://www.aparat.com/v/d17fdac | — | artisan-community | harvested | per-item | 2026-12-31 | 62 items |
+| Aparat | https://www.aparat.com/v/d17fdac | — | artisan-community | harvested | per-item | 2026-12-31 | 70 items |
 | CHTN / Mirath Arya News Agency | https://www.chtn.ir/news/1405032301949/ | — | news-press | harvested | per-item | 2026-12-31 | 18 items |
 | Basalam | https://basalam.com/vahed_zaffron/product/935735 | — | marketplace | harvested | per-item | 2026-12-31 | 13 items |
+| Instagram (search snippet) | https://www.instagram.com/faraat.ir | — | social-media | harvested | per-item | 2026-12-31 | 11 items |
 | news reports + razavi.mcth.ir (blocked) | https://www.chtn.ir/news/1405032301949/ | — | other | harvested | per-item | 2026-12-31 | 11 items |
 | Aparat (API) | https://www.aparat.com/taavonkadeh.com | — | social-media | harvested | per-item | 2026-12-31 | 10 items |
 | ISNA | https://www.isna.ir/news/1402042415252/ | — | news-press | harvested | per-item | 2026-12-31 | 7 items |
+| Instagram (search snippets) | https://www.instagram.com/mehrbaft.shop | — | social-media | harvested | per-item | 2026-12-31 | 7 items |
 | Instagram | https://www.instagram.com/reel/CidYkhUjUpR/ | — | social-media | harvested | per-item | 2026-12-31 | 6 items |
+| Basalam storefront | https://basalam.com/farat-bafi | — | company-brand | harvested | per-item | 2026-12-31 | 6 items |
 | chap.roshd.ir (Ministry of Education textbook portal) | http://chap.roshd.ir/books/14567 | — | heritage-research | harvested | per-item | 2026-12-31 | 5 items |
-| Instagram (search snippet) | https://www.instagram.com/faraat.ir | — | social-media | harvested | per-item | 2026-12-31 | 4 items |
 | Meidoun (میدون) | https://meidoun.ir/home/connectionitem/30660 | — | other | harvested | per-item | 2026-12-31 | 4 items |
+| Basalam product page | https://basalam.com/farat-bafi/product/20772791 | — | product-catalog | harvested | per-item | 2026-12-31 | 4 items |
+| Basalam search API (query حوله دستباف) | https://basalam.com/towel_khorasan | — | marketplace | harvested | per-item | 2026-12-31 | 4 items |
 | Esam | https://esam.ir/item/39416463/ | — | marketplace | harvested | per-item | 2026-12-31 | 3 items |
 | Jooyeshgar | https://www.jooyeshgar.com/product/det-463622 | — | product-catalog | harvested | per-item | 2026-12-31 | 3 items |
 | CHTN (Miras Arya) | https://www.chtn.ir/news/1404051801089/ | — | news-press | harvested | per-item | 2026-12-31 | 3 items |
 | Balad (نقشه و مسیریاب بلد) | https://balad.ir/p/%D9%81%D8%B1%D9%88%D8%B4%DA%AF%D8%A7%D9%87-%D8%AD%D8%B1%DB%8C%D8%B2-%D9%BE%D8%B4%D8%AA%D9%87_homecraft-workshop-3IsOVIz3tiRjnE | — | company-brand | harvested | per-item | 2026-12-31 | 3 items |
 | Hogonshop (هوگون شاپ) | https://hogonshop.ir/%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C/ | — | website-blog | harvested | per-item | 2026-12-31 | 3 items |
+| Basalam search API (query حوله حمام دستباف) | https://basalam.com/setareh23 | — | marketplace | harvested | per-item | 2026-12-31 | 3 items |
 | Digikala | https://www.digikala.com/search/?q=%D9%81%D8%B1%D8%AA | — | marketplace | harvested | per-item | 2026-12-31 | 2 items |
 | Aparat / rugsnet.ir network | https://www.aparat.com/v/i009516 | — | artisan-community | harvested | per-item | 2026-12-31 | 2 items |
 | Wikipedia | https://fa.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A8%D8%AA_%D8%AC%D8%A7%D9%85 | — | website-blog | harvested | per-item | 2026-12-31 | 2 items |
@@ -165,3 +170,17 @@ This file tracks **every source** researched and harvested by the AI agent and m
 | لینکا — صفحهٔ سوابق شرکتی ام‌البنین قربانی هفت‌سوئی (قطعهٔ جست‌وجو) | https://linka.ir/person/1269967/%D8%A7%D9%85-%D8%A7%D9%84%D8%A8%D9%86%DB%8C%D9%86-%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C-%D9%87%D9%81%D8%AA-%D8%B3%D9%88%D8%A6%DB%8C | — | artisan-community | harvested | per-item | 2026-12-31 | 1 items |
 | Owner-provided registries A (673 rows), B (713 rows), C (317 rows) | owner-provided (see notes) | — | artisan-community | harvested | per-item | 2026-12-31 | 1 items |
 | razavi.mcth.ir (blocked) + news | https://razavi.mcth.ir | — | other | harvested | per-item | 2026-12-31 | 1 items |
+| Aparat (official channel mcth) | https://www.aparat.com/v/a50c277 | — | social-media | harvested | per-item | 2026-12-31 | 1 items |
+| تعاونکده - سامانه جامع تعاون و صنوف وابسته | http://www.taavonkadeh.com/makoo | — | website-blog | harvested | per-item | 2026-12-31 | 1 items |
+| برترین مشاغل (business directory) | https://bartarinmashaghel.com/product/fert-bafi-simorgh-baft-nyshabur/ | — | website-blog | harvested | per-item | 2026-12-31 | 1 items |
+| آکادمی رنگباف (rangbaf.com) | https://www.rangbaf.com/shop/product/hand-weaving-loom-traditional | — | product-catalog | harvested | per-item | 2026-12-31 | 1 items |
+| بته جقه — مرجع رودوزی‌های ایران | https://www.botehjegheh.com/handloom | — | product-catalog | harvested | per-item | 2026-12-31 | 1 items |
+| iranyarn.ir | https://iranyarn.ir/%D9%82%DB%8C%D9%85%D8%AA-%D9%86%D8%AE-%D9%88%DB%8C%D8%B3%DA%A9%D9%88%D8%B2 | — | company-brand | harvested | per-item | 2026-12-31 | 1 items |
+| Four Pillars Co. | https://4pillarsco.com/product/%D9%86%D8%AE-%D9%88%DB%8C%D8%B3%DA%A9%D9%88%D8%B2 | — | company-brand | harvested | per-item | 2026-12-31 | 1 items |
+| Eitah public channel preview | https://eitaa.com/simorgh_baft | — | social-media | harvested | per-item | 2026-12-31 | 1 items |
+| Eitaa public channel preview | https://eitaa.com/torbatjam | — | social-media | harvested | per-item | 2026-12-31 | 1 items |
+| Digikala (search snippet; page bot-walled) | https://www.digikala.com/product/dkp-3862986/ | — | product-catalog | harvested | per-item | 2026-12-31 | 1 items |
+| Bale (Iranian messenger) public channel | https://ble.ir/faraat | — | social-media | harvested | per-item | 2026-12-31 | 1 items |
+| Digikala category (search snippet; page bot-walled for curl) | https://www.digikala.com/search/category-rural-towel | — | marketplace | harvested | per-item | 2026-12-31 | 1 items |
+| Digikala product (search snippet; page bot-walled) | https://www.digikala.com/product/dkp-7173536/ | — | product-catalog | harvested | per-item | 2026-12-31 | 1 items |
+| xcommerce marketplace (search snippet; fetch timeout) | https://xcommerce.ir/products/19500/%D9%86%D8%AE-%D9%BE%D9%86%D8%A8%D9%87-%D9%88%DB%8C%D8%B3%DA%A9%D9%88%D8%B2-%D8%A7%D9%BE%D9%86-%D8%A7%D9%86%D8%AF | — | company-brand | harvested | per-item | 2026-12-31 | 1 items |

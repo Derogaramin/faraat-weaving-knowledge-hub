@@ -1,0 +1,42 @@
+{
+  "id": "FRW-2026-7006",
+  "title": "Basalam vendor 'محصولات فرت بافی' (faratbafi) — Torbat Heydariyeh",
+  "title_fa": "محصولات فرت بافی باسلام — تربت حیدریه",
+  "type": "company_profile",
+  "category": "company-brand",
+  "language": "fa",
+  "source_url": "https://basalam.com/faratbafi",
+  "source_name": "Basalam storefront",
+  "source_platform": "Basalam",
+  "author": "",
+  "publisher": "",
+  "entity_name": "محصولات فرت بافی",
+  "entity_type": "retailer",
+  "date_created": null,
+  "date_retrieved": "2027-01-01",
+  "date_added": "2026-12-31",
+  "license": "© platform/seller — recorded for research",
+  "redistributable": false,
+  "tags": [
+    "faratbafi",
+    "basalam",
+    "torbat-heydariyeh",
+    "new-vendor",
+    "vendor-profile"
+  ],
+  "description": "Basalam storefront (id 242933) from Torbat Heydariyeh, created 2021-04-30, owner 'AmirAli', 4 products; sells certified handwoven Faraat bath towels.",
+  "stored_path": "companies/FRW-2026-7006/profile.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "IRT",
+  "location": "تربت حیدریه، خراسان رضوی",
+  "contact_info": {},
+  "notes": "NEW — distinct from farat-bafi (Nishapur, id 1179115); slug without hyphen; a third new Basalam فرت vendor.",
+  "quote": "محصولات فرت بافی",
+  "summary_fa": "غرفه باسلام «محصولات فرت بافی» از تربت حیدریه، اردیبهشت ۱۴۰۰ ساخته شده، ۴ محصول دارد و حوله‌های فرت دارای گواهینامه ملی می‌فروشد.",
+  "related_entities": [
+    "farat-bafi",
+    "pariva_handicrafts"
+  ]
+}

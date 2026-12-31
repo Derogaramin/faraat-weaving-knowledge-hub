@@ -307,7 +307,16 @@ class Intake:
         iid = it["id"]
         slug = slugify(it.get("title") or it.get("title_fa"))
         t = it.get("type")
-        folder = "references" if t == "reference" else ("video" if t == "video" else ("audio" if t == "audio" else "docs"))
+        if it.get("area") == "officials":
+            folder = "officials"
+        elif t == "reference":
+            folder = "references"
+        elif t == "video":
+            folder = "video"
+        elif t == "audio":
+            folder = "audio"
+        else:
+            folder = "docs"
         rel = f"{folder}/{iid}-{slug}.md"
         raw = (it.get("raw_file") or "").strip()
         if raw and "search" not in raw:
@@ -387,7 +396,7 @@ class Intake:
             stored = self.emit_doclike(it)
         else:
             stored = self.emit_doclike(it)
-            self.warnings.append(f"routed unknown type/category to docs: {it.get('id')} ({t}/{cat})")
+            self.warnings.append(f"routed via doclike (folder by area): {it.get('id')} ({t}/{cat})")
         if stored:
             self.catalog.append(catalog_meta(it, stored, self.date_added))
         return stored
@@ -445,7 +454,7 @@ class Intake:
 
     def build_indexes(self):
         for folder, rows in self.indexes.items():
-            if folder in ("docs", "references", "video", "audio"):
+            if folder in ("docs", "references", "video", "audio", "officials"):
                 continue
             lines = [f"# Index — {folder}", "",
                      f"> {len(rows)} items. Maintained by [Amin Derogar](https://github.com/Derogaramin).",
@@ -675,7 +684,8 @@ class Intake:
     # ---------- main ----------
     def run(self):
         areas = {"news": "news", "market": "market", "entities": "entity", "heritage": "heritage",
-                 "aparat": "aparat", "news2": "news", "market2": "market", "biographies": "biographies"}
+                 "aparat": "aparat", "news2": "news", "market2": "market", "biographies": "biographies",
+                 "officials": "officials", "market3": "market"}
         all_items = []
         raw_by_id = {}
         for folder, area in areas.items():
@@ -747,6 +757,13 @@ class Intake:
             if src.exists():
                 (REPO / rel).parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy(src, REPO / rel)
+        src = self.work / "officials" / "urls-blocked.txt"
+        if src.exists():
+            (REPO / "officials").mkdir(parents=True, exist_ok=True)
+            shutil.copy(src, REPO / "officials" / "_blocked-urls.txt")
+        src = self.work / "officials" / "manifest.md"
+        if src.exists():
+            shutil.copy(src, REPO / "metadata" / "manifests" / "officials.md")
         self.build_ads()
         self.build_marketplace_findings()
         self.build_pricing()

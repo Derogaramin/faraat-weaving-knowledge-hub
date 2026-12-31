@@ -45,6 +45,7 @@ This file tracks **every source** researched and harvested by the AI agent and m
 | Aparat | https://www.aparat.com/v/d17fdac | — | artisan-community | harvested | per-item | 2026-12-31 | 62 items |
 | CHTN / Mirath Arya News Agency | https://www.chtn.ir/news/1405032301949/ | — | news-press | harvested | per-item | 2026-12-31 | 18 items |
 | Basalam | https://basalam.com/vahed_zaffron/product/935735 | — | marketplace | harvested | per-item | 2026-12-31 | 13 items |
+| news reports + razavi.mcth.ir (blocked) | https://www.chtn.ir/news/1405032301949/ | — | other | harvested | per-item | 2026-12-31 | 11 items |
 | Aparat (API) | https://www.aparat.com/taavonkadeh.com | — | social-media | harvested | per-item | 2026-12-31 | 10 items |
 | ISNA | https://www.isna.ir/news/1402042415252/ | — | news-press | harvested | per-item | 2026-12-31 | 7 items |
 | Instagram | https://www.instagram.com/reel/CidYkhUjUpR/ | — | social-media | harvested | per-item | 2026-12-31 | 6 items |
@@ -134,6 +135,7 @@ This file tracks **every source** researched and harvested by the AI agent and m
 | Parnoun (پرنون handicrafts e-shop) | https://www.parnoun.com/blog/art/textile | — | other | harvested | per-item | 2026-12-31 | 1 items |
 | Yazd Memento blog | https://yazdmemento.com/what-is-zari-bafi-a-complete-introduction-to-the-art-of-zarbaft/ | — | other | harvested | per-item | 2026-12-31 | 1 items |
 | Asr Iran | https://www.asriran.com/fa/news/662889/ | — | news-press | harvested | per-item | 2026-12-31 | 1 items |
+| CHTN / Mirath Arya | https://www.chtn.ir/news/1405100900488/ | — | news-press | harvested | per-item | 2026-12-31 | 1 items |
 | Behtarino | https://behtarino.com/r/%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%DA%86%D9%87/%D8%AA%D8%B1%D8%A8%D8%AA-%D8%AC%D8%A7%D9%85 | — | marketplace | harvested | per-item | 2026-12-31 | 1 items |
 | Senf.ir | https://senf.ir/ListCompany/255/%D8%AA%D8%B1%D8%A8%D8%AA-%D8%AC%D8%A7%D9%85 | — | marketplace | harvested | per-item | 2026-12-31 | 1 items |
 | Rasmio (رسمیو) | https://rasmio.com/company/10980120989/ | — | company-brand | harvested | per-item | 2026-12-31 | 1 items |
@@ -162,3 +164,4 @@ This file tracks **every source** researched and harvested by the AI agent and m
 | «هنر فرت بافی روستای کهن بزد تربت جام ثبت ملی می‌شود» — خبرگزاری میراث آریا | https://www.chtn.ir/news/1405032301949/ | — | artisan-community | harvested | per-item | 2026-12-31 | 1 items |
 | لینکا — صفحهٔ سوابق شرکتی ام‌البنین قربانی هفت‌سوئی (قطعهٔ جست‌وجو) | https://linka.ir/person/1269967/%D8%A7%D9%85-%D8%A7%D9%84%D8%A8%D9%86%DB%8C%D9%86-%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C-%D9%87%D9%81%D8%AA-%D8%B3%D9%88%D8%A6%DB%8C | — | artisan-community | harvested | per-item | 2026-12-31 | 1 items |
 | Owner-provided registries A (673 rows), B (713 rows), C (317 rows) | owner-provided (see notes) | — | artisan-community | harvested | per-item | 2026-12-31 | 1 items |
+| razavi.mcth.ir (blocked) + news | https://razavi.mcth.ir | — | other | harvested | per-item | 2026-12-31 | 1 items |

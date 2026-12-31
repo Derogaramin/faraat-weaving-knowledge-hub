@@ -1,0 +1,30 @@
+# razavi.mcth.ir — official Ministry of Cultural Heritage portal, Razavi Khorasan province
+# STATUS: UNREACHABLE from the research sandbox (connection timeout — Iran-only routing);
+# no Wayback Machine snapshots exist for these pages as of 2027-01-01.
+# Re-harvest from an unblocked network. County officials pages (مدیر و کارشناسان):
+https://razavi.mcth.ir/صفحه-اصلی/شهرستانها/تربت-جام/مدیر-و-کارشناسان-تربت-جام
+https://razavi.mcth.ir/صفحه-اصلی/شهرستانها/تایباد/مدیر-و-کارشناسان-تایباد
+https://razavi.mcth.ir/modiran/agentType/View/PropertyID/49
+https://razavi.mcth.ir/صفحه-اصلی/شهرستانها/ترقبه-شاندیز/مدیر-و-کارشناسان-ترقبه-شاندیز
+https://razavi.mcth.ir/صفحه-اصلی/شهرستانها/فیروزه/مدیر-و-کارشناسان-فیروزه
+https://razavi.mcth.ir/صفحه-اصلی/شهرستانها/قوچان/مدیر-و-کارشناسان-قوچان
+https://razavi.mcth.ir/صفحه-اصلی/شهرستانها/کاشمر/مدیر-و-کارشناسان-کاشمر
+https://razavi.mcth.ir/modiran/agentType/View/PropertyID/39
+https://razavi.mcth.ir/modiran/agentType/View/PropertyID/1813
+https://razavi.mcth.ir/صفحه-اصلی/شهرستانها/گناباد/مدیر-و-کارشناسان-گناباد
+https://razavi.mcth.ir/صفحه-اصلی/شهرستانها/مشهد/مدیر-و-کارشناسان
+https://razavi.mcth.ir/modiran/agentType/View/PropertyID/1814
+https://razavi.mcth.ir/صفحه-اصلی/شهرستانها/نیشابور/مدیر-و-کارشناسان-نیشابور
+https://razavi.mcth.ir/modiran/agentType/View/PropertyID/1402
+https://razavi.mcth.ir/صفحه-اصلی/شهرستانها/بردسکن/مدیر-و-کارشناسان-بردسکن
+https://razavi.mcth.ir/صفحه-اصلی/شهرستانها/تربت-حیدریه/مدیر-و-کارشناسان-تربت-حیدریه
+https://razavi.mcth.ir/modiran/agentType/View/PropertyID/46
+https://razavi.mcth.ir/صفحه-اصلی/شهرستانها/چناران/مدیر-و-کارشناسان-چناران
+https://razavi.mcth.ir/صفحه-اصلی/شهرستانها/خلیل-آباد/مدیر-و-کارشناسان-خلیل-آباد
+https://razavi.mcth.ir/صفحه-اصلی/شهرستانها/خواف/مدیر-و-کارشناسان-خواف
+https://razavi.mcth.ir/modiran/agentType/View/PropertyID/50
+https://razavi.mcth.ir/modiran/agentType/View/PropertyID/34
+https://razavi.mcth.ir/modiran/agentType/View/PropertyID/622
+https://razavi.mcth.ir/modiran/agentType/View/PropertyID/51
+https://razavi.mcth.ir/modiran/agentType/View/PropertyID/48
+https://razavi.mcth.ir/صفحه-اصلی/شهرستانها/سرخس/مدیر-و-کارشناسان-سرخس

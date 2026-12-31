@@ -482,7 +482,7 @@ class Intake:
             text = credits.read_text(encoding="utf-8")
             lines = text.splitlines()
             for ln in lines:
-                if ln.strip().startswith("|") and ".jpg" in ln.lower() or ".png" in ln.lower() or ".jpeg" in ln.lower() or ".webp" in ln.lower() or ".svg" in ln.lower() or ".tif" in ln.lower():
+                if ln.strip().startswith("|") and any(ext in ln.lower() for ext in (".jpg", ".jpeg", ".png", ".webp", ".svg", ".tif", ".tiff", ".gif")):
                     parts = [p.strip() for p in ln.strip().strip("|").split("|")]
                     if parts and len(parts) >= 2:
                         fname = parts[0]

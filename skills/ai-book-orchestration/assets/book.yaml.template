@@ -1,0 +1,55 @@
+# قالب بریف کل کتاب (book.yaml)
+# این فایل را در project-memory/book.yaml کپی و فیلدها را با اطلاعات کتاب خود پر کنید.
+# هر یک از شش ایجنت به این فایل به‌عنوان مرجع اصلی پیکربندی ارجاع می‌دهد.
+
+book_title: "عنوان کتاب شما"
+book_topic: "موضوع اصلی کتاب در یک جمله"
+audience: "مخاطب هدف کتاب (مانند: مدیران کسب‌وکار کوچک بدون پیش‌زمینه فنی)"
+
+# پروفایل لحن — پنج پارامتر مستقل که تعیین می‌کنند متن چگونه بنوشته شود
+tone_profile:
+  formality_level: "صمیمی-تخصصی"  # آکادمیک | اجرایی | صمیمی-تخصصی
+  technical_depth: "میان‌مایه"    # مقدماتی | میان‌مایه | تخصصی
+  example_orientation: "تجاری"   # تجاری | آموزشی | پژوهشی
+  narrative_weight: "تعادلی"      # روایت‌محور | تعادلی | تحلیل‌محور
+  reader_address: "مستقیم"       # مستقیم (شما) | غیرمستقیم (خواننده) | نامشخص
+  # خلاصه یک‌خطی برای استفاده در پرامپت‌ها:
+  summary: "صمیمی اما تخصصی؛ جمله‌های کوتاه؛ مثال‌محور"
+
+# استایل ارجاع — یکی از دو گزینه استاندارد
+citation_style: "APA-7"  # APA-7 | Chicago-Note
+
+# سیاست‌های نگارشی — در کل کتاب یکنواخت اعمال می‌شوند
+writing_policies:
+  target_words_per_chapter: 5000
+  max_direct_quote_per_chapter_percent: 10  # سقف نقل مستقیم
+  persian_digit_in_text: true                # ارقام فارسی در متن اصلی
+  he_ya_miyaneh: "with_ya"                   # with_ya (خانه‌ی ما) | without_ya (خانه ما)
+  decimal_separator: "persian"              # persian (٫) | latin (.)
+
+# منابع ممنوعه — ارجاع به فهرست کلیشه‌های ممنوعه و حشو
+forbidden_phrases_ref: "references/04-writing-rules.md#فهرست-ممنوعه"
+persian_padding_ref: "references/05-persian-editing-rules.md#۵-۴-حشو-و-عبارات-اداری"
+
+# واژه‌نامه اختصاصی پروژه
+glossary_project_path: "project-memory/glossary-project.md"
+glossary_master_ref: "references/10-glossary.md"
+
+# مدیریت پروژه
+project_policies:
+  edit_loop_max: 2  # سقف دورهای بازنویسی Editor به Drafter
+  chunk_max_words: 1200  # حداکثر واژه هر زیربخش برای جلوگیری از فرسایش پنجره متن
+  fan_out_research: true  # آیا پژوهش فصل بعدی هنگام نگارش فصل جاری انجام شود؟
+
+# حساسیت‌ها — موضوعاتی که در صورت بروز باید به انسان ارجاع شود
+escalation_flags:
+  - "موضوع حقوقی یا تنظیمی"
+  - "ادعای حساس درباره سلامت یا مالی"
+  - "نقل از منابع طبقه‌بندی‌شده"
+
+# فراداده نشر (اختیاری)
+metadata:
+  version: "1.0.0"
+  status: "draft"  # draft | review | stable
+  created_at: "2026-10-25"
+  language: "fa"

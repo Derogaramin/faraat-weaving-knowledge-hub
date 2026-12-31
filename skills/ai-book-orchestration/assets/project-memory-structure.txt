@@ -1,0 +1,46 @@
+# ساختار پوشه حافظه پروژه (Project Memory)
+# این ساختار را در مسیر پروژه خود کپی کنید. هیچ ایجنتی حق ندارد داده‌ای
+# خارج از این ساختار تولید کند یا اطلاعات را فقط در حافظه مکالمه نگه دارد.
+# همه فایل‌ها روی دیسک نوشته می‌شوند — این، مرجع واحد حقیقت است.
+
+project-memory/
+├── book.yaml                  # بریف کل کتاب — از assets/book.yaml.template کپی شود
+├── decisions.md               # دفتر تصمیم‌ها و دلیل هر تصمیم (Orchestrator)
+├── glossary-project.md        # واژه‌نامه اختصاصی کتاب — از references/10-glossary.md مشتق شود
+│
+├── sources/                   # کارت‌های منبع به تفکیک فصل
+│   ├── ch01/
+│   │   ├── ch01-s01.yaml       # هر کارت در یک فایل YAML مستقل
+│   │   ├── ch01-s02.yaml
+│   │   └── ...
+│   ├── ch02/
+│   └── ch03/
+│
+├── chapters/                  # فصل‌ها به تفکیک شماره
+│   └── chNN/                  # NN = شماره فصل (مثلاً ch03)
+│       ├── outline.md          # اوت‌لاین فصل از Architect
+│       ├── brief.md            # بریف نگارشی فصل (لحن، سقف واژه، نکات کلیدی)
+│       │
+│       ├── draft-v1.md         # پیش‌نویس خام اول (Drafter، دور ۱)
+│       ├── draft-v2.md         # پیش‌نویس پس از بازخورد Editor (دور ۲)
+│       ├── draft-v3.md         # اگر نیاز به دور سوم بود (نادر)
+│       │
+│       ├── edited-v1.md        # ویراسته Editor، دور ۱
+│       ├── edited-v2.md        # ویراسته Editor، دور ۲ (اگر بازخورد داده شد)
+│       │
+│       ├── final.md            # نسخه نهایی صیقل‌خورده (Humanizer) — تصویب‌شده
+│       ├── style-report.yaml   # گزارش تغییرات سبکی Humanizer
+│       └── qa-report.yaml      # گزارش کنترل کیفیت Orchestrator (گام ۷)
+│
+└── logs/                      # لاگ‌های اجرایی
+    ├── message-log.jsonl      # پیام‌های قراردادی بین ایجنت‌ها (هر خط یک JSON)
+    ├── gate-decisions.md      # تصمیمات دروازه‌های کیفیت (G1..G6)
+    └── human-escalations.md   # ارجاع‌ها به سرپرست انسانی
+
+# وضعیت‌های ممکن برای هر فصل:
+#   raw       — پیش‌نویس خام نوشته شده، هنوز ویرایش نشده
+#   reviewed  — Editor بررسی کرده (PASS یا REVISE)
+#   polished  — Humanizer صیقل کرده
+#   approved  — Orchestrator پذیرفته و qa-report.yaml امضا کرده
+#
+# هر گذار وضعیت باید در decisions.md با تاریخ و دلیل ثبت شود.

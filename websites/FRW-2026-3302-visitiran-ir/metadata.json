@@ -1,0 +1,43 @@
+{
+  "id": "FRW-2026-3302",
+  "title": "VisitIran encyclopedia: Farat weaving (Ton-bafi)",
+  "title_fa": "ویزیت‌ایران: مدخل فَرَت‌بافی (تُن‌بافی)",
+  "type": "website_snapshot",
+  "category": "website-blog",
+  "language": "fa",
+  "source_url": "https://visitiran.ir/index.php/fa/handicraft/%D9%81%D9%8E%D8%B1%D9%8E%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C-%28%D8%AA%D9%8F%D9%86-%D8%A8%D8%A7%D9%81%DB%8C%29",
+  "source_name": "VisitIran",
+  "source_platform": "visitiran.ir",
+  "author": "",
+  "publisher": "وزارت میراث فرهنگی، گردشگری و صنایع دستی",
+  "entity_name": "وزارت میراث فرهنگی (ویزیت‌ایران)",
+  "entity_type": "institution",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© respective owner — public profile data recorded for research",
+  "redistributable": false,
+  "tags": [
+    "website",
+    "farat-weaving",
+    "encyclopedia",
+    "ministry",
+    "seed-url",
+    "fetched"
+  ],
+  "description": "The Ministry-run VisitIran travel encyclopedia entry on farat weaving (ton-bafi): a silk cloth woven mostly on four-heddle looms, with Torbat Jam as its main center; women dominate the craft and its products include towels, shawls, scarves, bundles, bed-curtains, pajamas and shrouds.",
+  "stored_path": "websites/FRW-2026-3302-visitiran-ir/notes.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "",
+  "location": "Iran / Khorasan Razavi",
+  "contact_info": {},
+  "notes": "Entry cites Farbod & Rezaeian (1392) and two CHTN links. Notes that in Neishabur farat weaving is called \"فردبافی\". Snapshot saved.",
+  "quote": "«مرکز عمده فرت‌بافی تربت جام است»",
+  "summary_fa": "مدخل دانشنامه سفر ویزیت‌ایران (متعلق به وزارت میراث فرهنگی) درباره فرت‌بافی: پارچه‌ای ابریشمی که بیشتر با دستگاه چهاروردی بافته می‌شود، مرکز عمده آن تربت جام است و بیشتر زنان به بافت آن اشتغال دارند.",
+  "related_entities": [
+    "محمد صادق فربد (FRW-2026-3012)",
+    "عالیه رضاییان (FRW-2026-3013)"
+  ]
+}

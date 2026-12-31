@@ -1,9 +1,12 @@
 # Index — companies
 
-> 8 items. Maintained by [Amin Derogar](https://github.com/Derogaramin).
+> 11 items. Maintained by [Amin Derogar](https://github.com/Derogaramin).
 
 | ID | Title | Source | Entity | File |
 |---|---|---|---|---|
+| FRW-2026-3101 | شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام | تعاونکده (Taavonkadeh) | شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام | [profile.md](companies/FRW-2026-3101/profile.md) |
+| FRW-2026-3102 | فروشگاه فرت تربت جام (اثبات بلد، میدان قدس) | نقشه بلد (Balad) | فروشگاه فرت تربت جام | [profile.md](companies/FRW-2026-3102/profile.md) |
+| FRW-2026-3103 | مجموعه آبگینه جام، تولیدکننده دست‌بافته‌های تربت جام | Aparat / rugsnet.ir network | مجموعه آبگینه جام | [profile.md](companies/FRW-2026-3103/profile.md) |
 | FRW-2026-3104 | سیمرغ بافت نیشابور، مرکز آموزش فرت‌بافی پیشرفته | Aparat / برترین مشاغل ad | سیمرغ بافت نیشابور | [profile.md](companies/FRW-2026-3104/profile.md) |
 | FRW-2026-3105 | اقامتگاه بوم‌گردی پلکان موفقیت جام | Aparat @Pelekan1395 | اقامتگاه بوم‌گردی و گردشگری پلکان موفقیت جام | [profile.md](companies/FRW-2026-3105/profile.md) |
 | FRW-2026-3106 | شبکه توسعه کمی و کیفی دست‌بافته‌های داری و دستگاهی خراسان رضوی | Aparat @rugsnet.ir | شبکه توسعه کمی و کیفی دست‌بافته‌های داری و دستگاهی | [profile.md](companies/FRW-2026-3106/profile.md) |

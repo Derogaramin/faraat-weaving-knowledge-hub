@@ -1,0 +1,42 @@
+{
+  "id": "FRW-2026-3305",
+  "title": "Balad map listing — Farat Torbat Jam shop",
+  "title_fa": "ثبت نقشه بلد — فروشگاه فرت تربت جام",
+  "type": "website_snapshot",
+  "category": "website-blog",
+  "language": "fa",
+  "source_url": "https://balad.ir/p/%D9%85%D8%B1%DA%A9%D8%B2-%D8%AE%D8%B1%DB%8C%D8%AF-%D9%81%D8%B1%D9%88%D8%B4-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D9%88-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1-%D8%A2%D9%84%D8%A7%D8%AA-%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C-torbat-jam_shopping-mall-2xEeugEpRc5951",
+  "source_name": "نقشه بلد",
+  "source_platform": "balad.ir",
+  "author": "",
+  "publisher": "Balad",
+  "entity_name": "فروشگاه فرت تربت جام",
+  "entity_type": "retailer",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© respective owner — public profile data recorded for research",
+  "redistributable": false,
+  "tags": [
+    "website",
+    "maps",
+    "retailer",
+    "farat-weaving",
+    "seed-url",
+    "fetched"
+  ],
+  "description": "The Balad map listing for the \"Farat Torbat Jam\" shop: address at Qods Square/Eqbal Lahouri St. no. 125, four public phone numbers, opening hours (Sat-Thu 8-20, closed Fridays), one 5-star user review, and faraat.ir listed as its website.",
+  "stored_path": "websites/FRW-2026-3305-balad-ir/notes.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "",
+  "location": "تربت‌جام، میدان قدس، خیابان اقبال لاهوری، پلاک ۱۲۵",
+  "contact_info": {},
+  "notes": "Snapshot saved. Review dated \"۴ سال پیش\" (about 4 years before retrieval).",
+  "quote": "«تمامی محصولات نخی و دستباف با انواع رنگ‌بندی»",
+  "summary_fa": "ثبت فروشگاه «فرت تربت جام» در نقشه بلد شامل نشانی در میدان قدس، چهار شماره تماس عمومی، ساعات کاری شنبه تا پنجشنبه ۸ تا ۲۰، یک نظر پنج‌ستاره و سایت faraat.ir.",
+  "related_entities": [
+    "فروشگاه فرت تربت جام (FRW-2026-3102)"
+  ]
+}

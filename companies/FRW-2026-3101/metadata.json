@@ -1,0 +1,53 @@
+{
+  "id": "FRW-2026-3101",
+  "title": "Naghshineh Baft Torbat Jam Handicrafts Production Cooperative",
+  "title_fa": "شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام",
+  "type": "company_profile",
+  "category": "company-brand",
+  "language": "fa",
+  "source_url": "https://www.taavonkadeh.com/makoo",
+  "source_name": "تعاونکده (Taavonkadeh)",
+  "source_platform": "taavonkadeh.com",
+  "author": "",
+  "publisher": "تعاونکده",
+  "entity_name": "شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام",
+  "entity_type": "cooperative",
+  "date_created": "2020-12-14",
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© respective owner — public profile data recorded for research",
+  "redistributable": false,
+  "tags": [
+    "farat-weaving",
+    "cooperative",
+    "torbat-jam",
+    "national-quality-mark",
+    "seed-entity",
+    "company-brand"
+  ],
+  "description": "The Torbat Jam Textile Handicrafts Production Cooperative Co. (\"Naghshineh Baft\", brand فرات) is the first cooperative specialized in farat weaving and the first holder of the national product-quality mark from the Ministry of Cultural Heritage; it produces handwoven farat towels and textiles and accepts trainees in cooperation with the heritage office and technical-vocational authority.",
+  "stored_path": "companies/FRW-2026-3101/profile.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "",
+  "location": "تربت جام، میدان قدس، خیابان اقبال لاهوری، بین اقبال ۲۳ و ۲۵، پلاک ۱۲۵",
+  "contact_info": {
+    "phone_public": [
+      "09159298796",
+      "09159281328",
+      "09158138219",
+      "05152533458"
+    ],
+    "address": "تربت جام، میدان قدس، خیابان اقبال لاهوری، بین اقبال ۲۳ و ۲۵، پلاک ۱۲۵",
+    "website": "https://www.faraat.ir"
+  },
+  "notes": "jooyeshgar member since 1399/9/24, 1-10 staff, private producer (verified user, 2126 profile views). iran-banner.com ad snippet gives شماره ثبت ۱۲۰۸، کد تعاون ۱۲۹۷۱ (fetch blocked, snippet-only). Own website faraat.ir was unreachable from the research environment (curl timeout; converter error). Trainees may receive a production permit (پروانه تولید) from the heritage office and a skill card from fani-va-herfei.",
+  "quote": "«اولین شرکت تعاونی به صورت تخصصی در رشته فرت بافی»",
+  "summary_fa": "شرکت تعاونی نقشینه بافت تربت جام نخستین تعاونی تخصصی فرت‌بافی و نخستین دارنده نشان ملی مرغوبیت کالا از سازمان میراث فرهنگی است؛ محصولات حوله و پارچه‌های دست‌بافت فرت تولید می‌کند و با هماهنگی میراث فرهنگی و فنی و حرفه‌ای هنرجو می‌پذیرد.",
+  "related_entities": [
+    "امید دروگر (FRW-2026-3008)",
+    "فروشگاه فرت تربت جام (FRW-2026-3102)",
+    "Instagram @faraat.ir (FRW-2026-3201)"
+  ]
+}

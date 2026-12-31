@@ -1,0 +1,43 @@
+{
+  "id": "FRW-2026-3303",
+  "title": "Jooyeshgar B2B profile — Naghshineh Baft cooperative",
+  "title_fa": "پروفایل جویشگر — شرکت تعاونی نقشینه بافت",
+  "type": "website_snapshot",
+  "category": "website-blog",
+  "language": "multi",
+  "source_url": "https://www.jooyeshgar.com/en/company/det-28910",
+  "source_name": "Jooyeshgar",
+  "source_platform": "jooyeshgar.com",
+  "author": "",
+  "publisher": "جویشگر",
+  "entity_name": "شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام",
+  "entity_type": "cooperative",
+  "date_created": "2020-12-14",
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© respective owner — public profile data recorded for research",
+  "redistributable": false,
+  "tags": [
+    "website",
+    "b2b",
+    "cooperative",
+    "farat-weaving",
+    "seed-url",
+    "fetched"
+  ],
+  "description": "The cooperative's verified company profile on the Jooyeshgar B2B marketplace (Persian, English, Arabic): private producer, 1-10 staff, member since Dec 2020, offering farat-woven towels and handwoven fabrics, with Omid Darougar as contact.",
+  "stored_path": "websites/FRW-2026-3303-jooyeshgar-com/notes.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "",
+  "location": "خراسان رضوی، تربت جام، خیابان اقبال لاهوری، نبش اقبال لاهوری ۲۵، پلاک ۱۲۵",
+  "contact_info": {},
+  "notes": "FA snapshot also saved (raw/jooyeshgar-naghshineh-fa.html). Category tags listed: فرت بافی, انواع حوله دست وصورت, حوله حمام, حوله استخری. Product description mentions the national quality-mark certificate.",
+  "quote": "«فروش محصولات فرت بافی»",
+  "summary_fa": "پروفایل شرکتی تعاونی نقشینه بافت در بازارگاه B2B جویشگر به سه زبان فارسی، انگلیسی و عربی: تولیدکننده خصوصی با ۱ تا ۱۰ نیرو، عضو از آذر ۱۳۹۹، با فروش پیشنهادی محصولات فرت‌بافی و رابطی به نام امید دروگر.",
+  "related_entities": [
+    "شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام (FRW-2026-3101)",
+    "امید دروگر (FRW-2026-3008)"
+  ]
+}

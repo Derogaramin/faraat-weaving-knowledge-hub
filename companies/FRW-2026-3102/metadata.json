@@ -1,0 +1,51 @@
+{
+  "id": "FRW-2026-3102",
+  "title": "Farat Torbat Jam shop (Balad listing, Qods Sq.)",
+  "title_fa": "فروشگاه فرت تربت جام (اثبات بلد، میدان قدس)",
+  "type": "company_profile",
+  "category": "company-brand",
+  "language": "fa",
+  "source_url": "https://balad.ir/p/%D9%85%D8%B1%DA%A9%D8%B2-%D8%AE%D8%B1%DB%8C%D8%AF-%D9%81%D8%B1%D9%88%D8%B4-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D9%88-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1-%D8%A2%D9%84%D8%A7%D8%AA-%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C-torbat-jam_shopping-mall-2xEeugEpRc5951",
+  "source_name": "نقشه بلد (Balad)",
+  "source_platform": "balad.ir",
+  "author": "",
+  "publisher": "Balad",
+  "entity_name": "فروشگاه فرت تربت جام",
+  "entity_type": "retailer",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© respective owner — public profile data recorded for research",
+  "redistributable": false,
+  "tags": [
+    "farat-weaving",
+    "retailer",
+    "torbat-jam",
+    "physical-shop",
+    "balad",
+    "seed-entity"
+  ],
+  "description": "The \"Farat Torbat Jam\" retail shop listed on the Balad map service at Qods Square, Eqbal Lahouri St., no. 125 — the same address and phone numbers as the Naghshineh Baft cooperative, i.e. its physical storefront; open Sat-Thu 8:00-20:00, rated 5.0 by one user.",
+  "stored_path": "companies/FRW-2026-3102/profile.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "",
+  "location": "تربت‌جام، میدان قدس، خیابان اقبال لاهوری، نرسیده به اقبال لاهوری ۲۵، سمت راست، پلاک ۱۲۵",
+  "contact_info": {
+    "phone_public": [
+      "05152533458",
+      "09158138219",
+      "09159298796",
+      "09159281328"
+    ],
+    "address": "تربت‌جام، میدان قدس، خیابان اقبال لاهوری، نرسیده به اقبال لاهوری ۲۵، سمت راست، پلاک ۱۲۵",
+    "website": "faraat.ir"
+  },
+  "notes": "The user review (4 years ago, 5/5) says all products are cotton and handwoven with various colorways. Balad lists faraat.ir as the shop website, tying the shop to the cooperative.",
+  "quote": "«تمامی محصولات نخی و دستباف با انواع رنگ‌بندی»",
+  "summary_fa": "فروشگاه «فرت تربت جام» در نقشه بلد ثبت شده است؛ نشانی و شماره‌های آن همان دفتر شرکت تعاونی نقشینه بافت است و به همین دلیل به‌عنوان ویترین فروش حضوری همین تعاونی شناسایی می‌شود.",
+  "related_entities": [
+    "شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام (FRW-2026-3101)"
+  ]
+}

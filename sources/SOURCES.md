@@ -43,11 +43,12 @@ This file tracks **every source** researched and harvested by the AI agent and m
 | Source | URL | Type | Category | Status | License / Access | First Harvested | Notes |
 |---|---|---|---|---|---|---|---|
 | CHTN / Mirath Arya News Agency | https://www.chtn.ir/news/1405032301949/ | — | news-press | harvested | per-item | 2026-12-31 | 18 items |
-| Aparat (API) | https://www.aparat.com/taavonkadeh.com | — | social-media | harvested | per-item | 2026-12-31 | 9 items |
+| Aparat (API) | https://www.aparat.com/taavonkadeh.com | — | social-media | harvested | per-item | 2026-12-31 | 10 items |
 | Basalam | https://basalam.com/vahed_zaffron/product/935735 | — | marketplace | harvested | per-item | 2026-12-31 | 4 items |
 | Instagram (search snippet) | https://www.instagram.com/faraat.ir | — | social-media | harvested | per-item | 2026-12-31 | 4 items |
 | Esam | https://esam.ir/item/39416463/ | — | marketplace | harvested | per-item | 2026-12-31 | 3 items |
-| Jooyeshgar | https://www.jooyeshgar.com/product/det-463622 | — | product-catalog | harvested | per-item | 2026-12-31 | 2 items |
+| Jooyeshgar | https://www.jooyeshgar.com/product/det-463622 | — | product-catalog | harvested | per-item | 2026-12-31 | 3 items |
+| Aparat / rugsnet.ir network | https://www.aparat.com/v/i009516 | — | artisan-community | harvested | per-item | 2026-12-31 | 2 items |
 | Aparat | https://www.aparat.com/v/d17fdac | — | artisan-community | harvested | per-item | 2026-12-31 | 2 items |
 | Wikipedia | https://fa.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A8%D8%AA_%D8%AC%D8%A7%D9%85 | — | website-blog | harvested | per-item | 2026-12-31 | 2 items |
 | خبرگزاری میراث آریا | https://www.chtn.ir/news/1405091701343/ | — | news-press | harvested | per-item | 2026-12-31 | 2 items |
@@ -66,10 +67,11 @@ This file tracks **every source** researched and harvested by the AI agent and m
 | Aparat / پیشه (سامانه جامع خدمات کسب و کار پیشه) | https://www.aparat.com/v/k247muw | — | artisan-community | harvested | per-item | 2026-12-31 | 1 items |
 | Aparat / مکتب اسلامی | https://www.aparat.com/v/njb7337 | — | artisan-community | harvested | per-item | 2026-12-31 | 1 items |
 | روزنامه خراسان (khorasannews.com) | https://khorasannews.com/news/39297 | — | artisan-community | harvested | per-item | 2026-12-31 | 1 items |
-| Aparat / rugsnet.ir network | https://www.aparat.com/v/i009516 | — | artisan-community | harvested | per-item | 2026-12-31 | 1 items |
 | Jooyeshgar B2B directory | https://www.jooyeshgar.com/en/company/det-28910 | — | artisan-community | harvested | per-item | 2026-12-31 | 1 items |
 | خبرگزاری میراث آریا (CHTN) | https://www.chtn.ir/news/1405032301949/%D9%87%D9%86%D8%B1-%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%DB%8C-%DA%A9%D9%87%D9%86-%D8%A8%D8%B2%D8%AF-%D8%AA%D8%B1%D8%A8%D8%AA-%D8%AC%D8%A7%D9%85-%D8%AB%D8%A8%D8%AA-%D9%85%D9%84%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF | — | artisan-community | harvested | per-item | 2026-12-31 | 1 items |
 | VisitIran (وزارت میراث فرهنگی) | https://visitiran.ir/index.php/fa/handicraft/%D9%81%D9%8E%D8%B1%D9%8E%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C-%28%D8%AA%D9%8F%D9%86-%D8%A8%D8%A7%D9%81%DB%8C%29 | — | artisan-community | harvested | per-item | 2026-12-31 | 1 items |
+| تعاونکده (Taavonkadeh) | https://www.taavonkadeh.com/makoo | — | company-brand | harvested | per-item | 2026-12-31 | 1 items |
+| نقشه بلد (Balad) | https://balad.ir/p/%D9%85%D8%B1%DA%A9%D8%B2-%D8%AE%D8%B1%DB%8C%D8%AF-%D9%81%D8%B1%D9%88%D8%B4-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D9%88-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1-%D8%A2%D9%84%D8%A7%D8%AA-%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C-torbat-jam_shopping-mall-2xEeugEpRc5951 | — | company-brand | harvested | per-item | 2026-12-31 | 1 items |
 | Aparat / برترین مشاغل ad | https://www.aparat.com/v/qcgp8xk | — | company-brand | harvested | per-item | 2026-12-31 | 1 items |
 | Aparat @Pelekan1395 | https://www.aparat.com/v/lcc06p5 | — | company-brand | harvested | per-item | 2026-12-31 | 1 items |
 | Aparat @rugsnet.ir | https://www.aparat.com/rugsnet.ir | — | company-brand | harvested | per-item | 2026-12-31 | 1 items |
@@ -80,12 +82,18 @@ This file tracks **every source** researched and harvested by the AI agent and m
 | Telegram public preview | https://t.me/s/faraat_ir | — | social-media | harvested | per-item | 2026-12-31 | 1 items |
 | Instagram handle cited in Simorgh Baft Aparat ad | https://www.instagram.com/simorgh_baft99 | — | social-media | harvested | per-item | 2026-12-31 | 1 items |
 | faraat.ir | https://www.faraat.ir | — | website-blog | harvested | per-item | 2026-12-31 | 1 items |
+| VisitIran | https://visitiran.ir/index.php/fa/handicraft/%D9%81%D9%8E%D8%B1%D9%8E%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C-%28%D8%AA%D9%8F%D9%86-%D8%A8%D8%A7%D9%81%DB%8C%29 | — | website-blog | harvested | per-item | 2026-12-31 | 1 items |
+| تعاونکده | https://www.taavonkadeh.com/makoo | — | website-blog | harvested | per-item | 2026-12-31 | 1 items |
+| نقشه بلد | https://balad.ir/p/%D9%85%D8%B1%DA%A9%D8%B2-%D8%AE%D8%B1%DB%8C%D8%AF-%D9%81%D8%B1%D9%88%D8%B4-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D9%88-%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1-%D8%A2%D9%84%D8%A7%D8%AA-%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C-torbat-jam_shopping-mall-2xEeugEpRc5951 | — | website-blog | harvested | per-item | 2026-12-31 | 1 items |
 | شهرداری تربت جام | https://torbatjam.ir | — | website-blog | harvested | per-item | 2026-12-31 | 1 items |
 | rugsnet.ir (search + Aparat snippets) | https://rugsnet.ir | — | website-blog | harvested | per-item | 2026-12-31 | 1 items |
+| naghshinehtextile.com (search snippet) | https://naghshinehtextile.com | — | website-blog | harvested | per-item | 2026-12-31 | 1 items |
 | bazideraz1404.ir (search snippet + 403 page) | https://bazideraz1404.ir/index.php/news/242806/%D9%81%D8%B1%D8%AA-%D8%A8%D8%A7%D9%81%DB%8C-%D9%87%D9%86%D8%B1%DB%8C-%D8%B2%D9%86%D8%AF%D9%87-%D8%A8%D8%A7-%DB%B4%DB%B0%DB%B0-%D8%B3%D8%A7%D9%84-%D9%82%D8%AF%D9%85%D8%AA-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%DB%8C-%D8%A8%D8%B2%D8%AF-%D8%AA%D8%B1%D8%A8%D8%AA-%D8%AC%D8%A7%D9%85 | — | website-blog | harvested | per-item | 2026-12-31 | 1 items |
 | نشریه علمی هنرهای صناعی خراسان بزرگ | https://hgj.imamreza.ac.ir/article_214706.html | — | heritage-research | harvested | per-item | 2026-12-31 | 1 items |
 | فصلنامه مطالعات فرهنگی اجتماعی خراسان | http://www.farhangekhorasan.ir/article_154662.html | — | heritage-research | harvested | per-item | 2026-12-31 | 1 items |
 | خبرگزاری صدا و سیما (IRIB) | https://www.irib-news.ir/fa/news/5823300/ | — | news-press | harvested | per-item | 2026-12-31 | 1 items |
+| Wikipedia (English) | https://en.wikipedia.org/wiki/Torbat-e_Jam | — | other | harvested | per-item | 2026-12-31 | 1 items |
+| ویکی‌پدیای فارسی | https://fa.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A8%D8%AA_%D8%AC%D8%A7%D9%85 | — | other | harvested | per-item | 2026-12-31 | 1 items |
 | سیویلیکا (Civilica) | https://civilica.com/doc/2235299 | — | heritage-research | harvested | per-item | 2026-12-31 | 1 items |
 | نورمگز (NoorMags) | https://www.noormags.ir/view/fa/articlepage/2333055/بررسی-نقوش-در-قدیفه-بافی-تربت-جام | — | heritage-research | harvested | per-item | 2026-12-31 | 1 items |
 | YouTube (channel: FromEveryWhere) | https://www.youtube.com/watch?v=fq1uVmGgW-Q | — | video-audio | harvested | per-item | 2026-12-31 | 1 items |

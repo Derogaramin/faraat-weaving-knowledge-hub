@@ -270,14 +270,20 @@ class Intake:
         return rel
 
     def emit_website(self, it):
-        slug = slugify(it.get("entity_name") or it.get("title"))
+        try:
+            from urllib.parse import urlparse
+            dom = urlparse(it["_source_url"]).netloc.replace("www.", "")
+        except Exception:
+            dom = ""
+        slug = slugify(dom) or slugify(it.get("entity_name") or it.get("title"))
         folder = f"websites/{it['id']}-{slug}"
         raw = (it.get("raw_file") or "").strip()
         snap_rel = None
         if raw:
             src = Path(raw) if Path(raw).is_absolute() else (self.work / it["area"] / raw)
             if src.exists() and src.stat().st_size < 2_000_000:
-                snap_rel = f"{folder}/snapshot.html"
+                ext = src.suffix or ".html"
+                snap_rel = f"{folder}/snapshot{ext}"
                 p = REPO / snap_rel
                 p.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy(src, p)
@@ -329,10 +335,11 @@ class Intake:
     # ---------- routing ----------
     def route(self, it):
         url = it["_source_url"]
-        if url in self.seen_urls:
+        key = (url, it.get("type") or "")
+        if key in self.seen_urls:
             self.duplicates.append((it.get("id"), url))
             return None
-        self.seen_urls.add(url)
+        self.seen_urls.add(key)
         t = it.get("type")
         cat = it.get("category")
         if t == "news" or cat == "news-press":

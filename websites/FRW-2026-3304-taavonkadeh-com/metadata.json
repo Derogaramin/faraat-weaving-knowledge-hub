@@ -1,0 +1,42 @@
+{
+  "id": "FRW-2026-3304",
+  "title": "Taavonkadeh — Naghshineh Baft page (makoo)",
+  "title_fa": "تعاونکده — صفحه نقشینه بافت (makoo)",
+  "type": "website_snapshot",
+  "category": "website-blog",
+  "language": "fa",
+  "source_url": "https://www.taavonkadeh.com/makoo",
+  "source_name": "تعاونکده",
+  "source_platform": "taavonkadeh.com",
+  "author": "",
+  "publisher": "تعاونکده — سامانه جامع تعاون و صنوف",
+  "entity_name": "شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام",
+  "entity_type": "cooperative",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© respective owner — public profile data recorded for research",
+  "redistributable": false,
+  "tags": [
+    "website",
+    "cooperative",
+    "directory",
+    "farat-weaving",
+    "seed-url",
+    "fetched"
+  ],
+  "description": "The cooperative's page on the Taavonkadeh cooperatives portal, with the fullest public description of its products (farat towels of all kinds, kitchen towels, bed-curtains, tablecloths, bed sets, travel blankets, shawls, fabric), retail and wholesale terms, training-acceptance policy, address and four public phone numbers.",
+  "stored_path": "websites/FRW-2026-3304-taavonkadeh-com/notes.md",
+  "collected_by": "Derogaramin",
+  "access": "fetched",
+  "price": null,
+  "currency": "",
+  "location": "تربت جام، میدان قدس، خیابان اقبال لاهوری، پلاک ۱۲۵",
+  "contact_info": {},
+  "notes": "Training note: trainees accepted in coordination with heritage office and fani-va-herfei; graduates receive a production permit (پروانه تولید) and skill card. Snapshot saved.",
+  "quote": "«تمامی محصولات دست بافت می باشند»",
+  "summary_fa": "صفحه تعاونی نقشینه بافت در سامانه تعاونکده با کامل‌ترین توصیف عمومی محصولات فرت، شرایط فروش جزئی و کلی، پذیرش هنرجو، نشانی و شماره‌های تماس عمومی.",
+  "related_entities": [
+    "شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام (FRW-2026-3101)"
+  ]
+}

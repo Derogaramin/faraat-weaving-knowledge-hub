@@ -1,0 +1,41 @@
+{
+  "id": "FRW-2026-3310",
+  "title": "naghshinehtextile.com — Naghshineh Baft textile site (unreachable)",
+  "title_fa": "سایت naghshinehtextile.com — صنایع نساجی نقشینه بافت (غیرقابل دسترس)",
+  "type": "website_snapshot",
+  "category": "website-blog",
+  "language": "fa",
+  "source_url": "https://naghshinehtextile.com",
+  "source_name": "naghshinehtextile.com (search snippet)",
+  "source_platform": "web",
+  "author": "",
+  "publisher": "",
+  "entity_name": "صنایع نساجی نقشینه بافت",
+  "entity_type": "company",
+  "date_created": null,
+  "date_retrieved": "2026-12-31",
+  "date_added": "2026-12-31",
+  "license": "© respective owner — public profile data recorded for research",
+  "redistributable": false,
+  "tags": [
+    "website",
+    "textile-company",
+    "snippet-only",
+    "name-similarity-note"
+  ],
+  "description": "Site of \"Naghshineh Baft Textile Industries\" — per its search snippet it has long worked on design and production of artistic, custom-made textiles; direct fetch failed, and its relationship to the Torbat Jam cooperative of the same name is unverified.",
+  "stored_path": "websites/FRW-2026-3310-naghshinehtextile-com/notes.md",
+  "collected_by": "Derogaramin",
+  "access": "snippet-only",
+  "price": null,
+  "currency": "",
+  "location": "Iran (unspecified)",
+  "contact_info": {},
+  "notes": "BLOCKED (connection failure, https and www variants tried). Follow-up needed to confirm or deny identity with the cooperative.",
+  "quote": "«در طراحی و تولید به زیبایی می‌اندیشد»",
+  "summary_fa": "سایت «صنایع نساجی نقشینه بافت» که بر پایه قطعه جستجو سال‌ها در طراحی و تولید سفارشی منسوجات هنرمندانه فعال بوده؛ دریافت مستقیم ناموفق بود و پیوند آن با تعاونی هم‌نام تربت جام بررسی‌نشده است.",
+  "related_entities": [
+    "شرکت تعاونی تولیدی صنایع دستی نقشینه بافت تربت جام (FRW-2026-3101)",
+    "صنایع نساجی نقشینه بافت (FRW-2026-3109)"
+  ]
+}

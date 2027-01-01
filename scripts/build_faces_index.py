@@ -40,6 +40,12 @@ def named_personas():
     return out
 
 
+def _clusters_note(n_faces, n_persons, n_multi_img):
+    return (f"{n_faces} چهره در {n_persons} شخص بیومتریک خوشه‌بندی شد؛ "
+            f"{n_multi_img} خوشه بیش از یک منبع تصویری دارند (افراد بازگشتی آرشیو). "
+            f"تاریخ اجرا: ۲۰۲۷-۰۱-۰۱.")
+
+
 def main():
     rows = list(csv.DictReader(open(CSV_PATH, encoding="utf-8-sig")))
     caps = parent_captions()
@@ -86,6 +92,40 @@ def main():
                   "> چهره‌های این اشخاص در صورت وجود در مجموعه فوق، با استناد به کپشن/گزارش منبع در ستون "
                   "«شناسایی» همان ردیف علامت‌گذاری می‌شوند؛ در این گردآوری هیچ کپشن نام‌دار مستقیمی برای "
                   "چهره‌های تأییدشده یافت نشد، بنابراین همه چهره‌های این فهرست بدون گواه، «ناشناس» می‌مانند."]
+
+    # biometric clusters section (from face-id-kit export, if present)
+    clusters_csv = REPO / "faces" / "_clusters.csv"
+    if clusters_csv.exists():
+        import csv as _csv
+        from collections import Counter as _Counter
+        crows = list(_csv.DictReader(open(clusters_csv, encoding="utf-8-sig")))
+        per_person = _Counter(r["person"] for r in crows)
+        multi = {p: n for p, n in per_person.items() if n > 1}
+        multi_img = 0
+        imgs_by_person = {}
+        for r in crows:
+            key = (r["person"], r["parent_image"] or r["face_id"])
+            if key not in imgs_by_person:
+                imgs_by_person[key] = 1
+        seen = set()
+        for r in crows:
+            p = r["person"]
+            if p in multi and p not in seen:
+                seen.add(p)
+        # count persons spanning >1 distinct source
+        src_by_person = {}
+        for r in crows:
+            src_by_person.setdefault(r["person"], set()).add(r["parent_image"] or r["face_id"])
+        multi_img = sum(1 for p, s in src_by_person.items() if len(s) > 1)
+        lines += ["", "## خوشه‌های بیومتریک (face-id-kit)", "",
+                  f"> {_clusters_note(len(crows), len(per_person), multi_img)}",
+                  "> جدول کامل: [_clusters.csv](_clusters.csv) — ابزار: [face-id-kit](https://github.com/Derogaramin/face-id-kit) (آستانه ۰.۵۵).",
+                  "", "**خوشه‌های چندمنبعی (فرد بازگشتی در بیش از یک تصویر):**", ""]
+        for p in sorted(multi, key=lambda x: -per_person[x]):
+            if len(src_by_person[p]) > 1:
+                members = [r["face_id"] or r["parent_image"] for r in crows if r["person"] == p]
+                lines.append(f"- `{p}` — {per_person[p]} چهره از {len(src_by_person[p])} منبع: " +
+                             ", ".join(f"`{m}`" for m in members[:8]) + ("…" if len(members) > 8 else ""))
 
     lines += ["", "---", MAINT]
     (REPO / "faces" / "_index.md").write_text("\n".join(lines), encoding="utf-8")

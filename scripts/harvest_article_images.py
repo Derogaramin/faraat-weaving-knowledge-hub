@@ -78,6 +78,14 @@ def download(url, dest: Path, max_bytes=50 * 1024 * 1024):
         if not code.startswith("2") or dest.stat().st_size < 500 or dest.stat().st_size > max_bytes:
             dest.unlink(missing_ok=True)
             return False
+        # validate magic bytes — some CDNs return HTML error pages with HTTP 200
+        head = dest.read_bytes()[:16]
+        is_jpeg = head.startswith(b"\xff\xd8")
+        is_png = head.startswith(b"\x89PNG")
+        is_webp = len(head) >= 12 and head[8:12] == b"WEBP"
+        if not (is_jpeg or is_png or is_webp):
+            dest.unlink(missing_ok=True)
+            return False
         return True
     except Exception:
         dest.unlink(missing_ok=True)
